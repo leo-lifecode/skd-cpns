@@ -1,0 +1,299 @@
+[
+  {
+    "id": "twk-contoh-001",
+    "subtest": "TWK",
+    "kategori": "UUD 1945",
+    "difficulty": 1,
+    "body": "Pasal 1 ayat (2) UUD NRI Tahun 1945 menyatakan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketetapan MPR"
+      },
+      {
+        "key": "B",
+        "text": "Undang-Undang"
+      },
+      {
+        "key": "C",
+        "text": "Undang-Undang Dasar"
+      },
+      {
+        "key": "D",
+        "text": "Keputusan Presiden"
+      },
+      {
+        "key": "E",
+        "text": "Peraturan Pemerintah"
+      }
+    ],
+    "answer": "C",
+    "explanation": "**Jawaban: C**\n\n**Dasar:** Pasal 1 ayat (2) UUD NRI Tahun 1945 berbunyi kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.\n\n**Kenapa bukan yang lain?** TAP MPR, UU, Keputusan Presiden, dan PP semuanya berada di bawah UUD, jadi tidak menjadi dasar pelaksanaan kedaulatan rakyat.\n\n> **Trik cepat:** hafal pasangan *rakyat → UUD*. Pada soal Pasal 1 ayat (2), opsi yang memuat kata Undang-Undang Dasar hampir pasti benar."
+  },
+  {
+    "id": "twk-contoh-002",
+    "subtest": "TWK",
+    "kategori": "Sejarah pergerakan nasional",
+    "difficulty": 1,
+    "body": "Sumpah Pemuda diikrarkan pada tanggal ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "20 Mei 1908"
+      },
+      {
+        "key": "B",
+        "text": "17 Agustus 1945"
+      },
+      {
+        "key": "C",
+        "text": "1 Juni 1945"
+      },
+      {
+        "key": "D",
+        "text": "28 Oktober 1928"
+      },
+      {
+        "key": "E",
+        "text": "18 Agustus 1945"
+      }
+    ],
+    "answer": "D",
+    "explanation": "**Jawaban: D**\n\n**Peta tanggal yang sering tertukar:**\n\n| Tanggal | Peristiwa |\n|---|---|\n| 20 Mei 1908 | Kebangkitan Nasional (berdirinya Budi Utomo) |\n| 28 Oktober 1928 | Sumpah Pemuda (Kongres Pemuda II) |\n| 1 Juni 1945 | Pidato Soekarno tentang dasar negara (hari lahir Pancasila) |\n| 17 Agustus 1945 | Proklamasi Kemerdekaan |\n| 18 Agustus 1945 | Pengesahan UUD 1945 oleh PPKI |\n\n> **Trik cepat:** ingat urutan tahun **08 → 28 → 45**. Kebangkitan Nasional 1908, Sumpah Pemuda 1928 (20 tahun kemudian), kemerdekaan 1945."
+  },
+  {
+    "id": "twk-contoh-003",
+    "subtest": "TWK",
+    "kategori": "Bahasa Indonesia",
+    "difficulty": 1,
+    "body": "Penulisan kata baku yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "aktivitas"
+      },
+      {
+        "key": "B",
+        "text": "aktifitas"
+      },
+      {
+        "key": "C",
+        "text": "aktipitas"
+      },
+      {
+        "key": "D",
+        "text": "ativitas"
+      },
+      {
+        "key": "E",
+        "text": "aktivites"
+      }
+    ],
+    "answer": "A",
+    "explanation": "**Jawaban: A**\n\n**Aturannya:** kata serapan dari *activity* ditulis **aktivitas**. Huruf *v* dipertahankan, bukan diganti *f* atau *p*.\n\n> **Trik cepat:** kata berakhiran *-ity* dalam bahasa Inggris menjadi *-itas* dalam bahasa Indonesia, dan huruf *v* tetap *v*: *activity → aktivitas*, *productivity → produktivitas*, *objectivity → objektivitas*."
+  },
+  {
+    "id": "tiu-contoh-001",
+    "subtest": "TIU",
+    "kategori": "Deret angka",
+    "difficulty": 2,
+    "body": "Tentukan angka berikutnya dari deret: 3, 6, 11, 18, 27, ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "36"
+      },
+      {
+        "key": "B",
+        "text": "37"
+      },
+      {
+        "key": "C",
+        "text": "38"
+      },
+      {
+        "key": "D",
+        "text": "39"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "C",
+    "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Hitung selisih antar suku.\n\n| Suku | 3 | 6 | 11 | 18 | 27 | ? |\n|---|---|---|---|---|---|---|\n| Selisih | +3 | +5 | +7 | +9 | +11 | |\n\n2. Selisihnya naik 2 setiap langkah (3, 5, 7, 9, **11**).\n3. Suku berikutnya adalah 27 + 11 = **38**.\n\n> **Trik cepat:** kalau selisihnya bertambah tetap, bandingkan dengan bilangan kuadrat. 3 = 1 + 2, 6 = 4 + 2, 11 = 9 + 2, 18 = 16 + 2, 27 = 25 + 2. Jadi suku ke-6 adalah 6² + 2 = 36 + 2 = **38**, tanpa menghitung selisih satu per satu."
+  },
+  {
+    "id": "tiu-contoh-002",
+    "subtest": "TIU",
+    "kategori": "Berhitung",
+    "difficulty": 2,
+    "body": "Harga sebuah buku Rp80.000 mendapat diskon 25%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp52.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp54.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp56.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp58.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp60.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "**Jawaban: B**\n\n**Langkah:**\n\n| Tahap | Hitungan | Hasil |\n|---|---|---|\n| Harga awal | | Rp80.000 |\n| Diskon 25% | 80.000 × 75% | Rp60.000 |\n| Diskon 10% dari harga baru | 60.000 × 90% | Rp54.000 |\n\n**Jebakan:** diskon beruntun tidak boleh dijumlahkan. 25% + 10% = 35% akan memberi Rp52.000 (opsi A). Rp60.000 (opsi E) hanya diskon pertama.\n\n> **Trik cepat:** ubah diskon menjadi pengali lalu kalikan: 0,75 × 0,9 = 0,675. Harga akhir = 80.000 × 0,675 = **54.000**. Diskon totalnya 32,5%, bukan 35%."
+  },
+  {
+    "id": "tiu-contoh-003",
+    "subtest": "TIU",
+    "kategori": "Silogisme",
+    "difficulty": 1,
+    "body": "Semua analis data memahami statistika. Semua yang memahami statistika dapat membaca grafik.\n\nKesimpulan yang pasti benar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua yang dapat membaca grafik adalah analis data"
+      },
+      {
+        "key": "B",
+        "text": "Sebagian analis data tidak memahami statistika"
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada analis data yang dapat membaca grafik"
+      },
+      {
+        "key": "D",
+        "text": "Semua yang memahami statistika adalah analis data"
+      },
+      {
+        "key": "E",
+        "text": "Semua analis data dapat membaca grafik"
+      }
+    ],
+    "answer": "E",
+    "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Susun menjadi rantai: analis data → memahami statistika → dapat membaca grafik.\n2. Dua premis berbentuk *semua* yang bersambung selalu menghasilkan kesimpulan *semua* dari ujung ke ujung: **semua analis data dapat membaca grafik**.\n\n**Kenapa opsi lain salah?**\n\n| Opsi | Alasan |\n|---|---|\n| A dan D | Arahnya dibalik. Premis hanya berlaku dari analis data ke kemampuan, bukan sebaliknya. |\n| B | Bertentangan dengan premis pertama. |\n| C | Bertentangan dengan kesimpulan yang pasti benar. |\n\n> **Trik cepat:** bayangkan lingkaran kecil di dalam lingkaran sedang di dalam lingkaran besar. Pilih pernyataan yang hanya bergerak dari lingkaran kecil ke yang lebih besar."
+  },
+  {
+    "id": "tkp-contoh-001",
+    "subtest": "TKP",
+    "kategori": "Pelayanan publik",
+    "difficulty": 2,
+    "body": "Menjelang jam tutup layanan, seorang warga datang dengan berkas yang kurang satu dokumen. Warga itu marah karena sudah datang dari jauh. Sikap Anda adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyampaikan bahwa layanan sudah akan tutup dan meminta warga datang kembali besok."
+      },
+      {
+        "key": "B",
+        "text": "Membalas dengan nada tinggi karena warga lebih dulu marah."
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan dengan sopan dokumen yang kurang, lalu menyarankan warga datang kembali setelah melengkapinya."
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan yang lebih senior menangani warga tersebut agar tidak terjadi perdebatan."
+      },
+      {
+        "key": "E",
+        "text": "Menenangkan warga, menjelaskan dokumen yang kurang, membantu mengecek apakah bisa dilengkapi hari itu, dan bila tidak, memberi daftar tertulis serta jadwal layanan berikutnya."
+      }
+    ],
+    "tkp_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** jawaban terbaik tetap mengikuti prosedur, ramah, dan membantu mencari jalan keluar sampai warga tahu langkah berikutnya.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menolak tanpa membantu, warga tetap bingung. |\n| B | 1 | Emosi dibalas emosi, merusak pelayanan. |\n| C | 4 | Sopan dan benar prosedurnya, tetapi tidak membantu lebih jauh. |\n| D | 3 | Tidak merusak suasana, tetapi melempar tanggung jawab. |\n| E | 5 | Tenang, sesuai prosedur, dan memberi solusi serta informasi tertulis. |"
+  },
+  {
+    "id": "tkp-contoh-002",
+    "subtest": "TKP",
+    "kategori": "Profesionalisme dan integritas",
+    "difficulty": 2,
+    "body": "Anda mengetahui seorang rekan membagikan data pribadi masyarakat melalui grup obrolan pribadi agar pekerjaan lebih cepat selesai. Sikap Anda adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diam-diam menghapus pesan di grup tanpa memberi tahu rekan maupun atasan."
+      },
+      {
+        "key": "B",
+        "text": "Mengingatkan rekan secara pribadi tentang risiko kebocoran data dan aturan yang berlaku, mengusulkan sarana resmi, dan melapor ke atasan bila terulang."
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan karena tujuan rekan adalah menyelesaikan pekerjaan lebih cepat."
+      },
+      {
+        "key": "D",
+        "text": "Ikut memakai grup tersebut karena terbukti mempercepat pekerjaan."
+      },
+      {
+        "key": "E",
+        "text": "Langsung melaporkan ke atasan tanpa menegur rekan terlebih dahulu."
+      }
+    ],
+    "tkp_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** jawaban terbaik melindungi data, mengedukasi rekan lebih dulu, memberi alternatif yang sah, dan tetap eskalasi bila pelanggaran berulang.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Masalah tersembunyi, rekan tidak belajar dan atasan tidak tahu. |\n| B | 5 | Mengingatkan, memberi solusi resmi, dan eskalasi bertahap. |\n| C | 2 | Membiarkan pelanggaran perlindungan data. |\n| D | 1 | Ikut melanggar aturan. |\n| E | 4 | Benar secara aturan, tetapi melewatkan kesempatan membina rekan. |"
+  },
+  {
+    "id": "tkp-contoh-003",
+    "subtest": "TKP",
+    "kategori": "Jejaring kerja dan kerja sama",
+    "difficulty": 2,
+    "body": "Dalam tim lintas unit, seorang rekan beberapa kali terlambat menyerahkan bagiannya sehingga tenggat tim terancam. Sikap Anda adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengerjakan bagian rekan tersebut sendirian tanpa memberi tahu siapa pun."
+      },
+      {
+        "key": "B",
+        "text": "Mengeluhkan keterlambatan rekan itu kepada anggota tim lain agar mereka ikut menekannya."
+      },
+      {
+        "key": "C",
+        "text": "Berbicara langsung dengan rekan itu untuk mengetahui kendalanya, menawarkan bantuan, menyepakati jadwal baru, dan melapor ke ketua tim bila tetap terlambat."
+      },
+      {
+        "key": "D",
+        "text": "Melaporkan ke atasan hari itu juga tanpa berbicara dengan rekan tersebut."
+      },
+      {
+        "key": "E",
+        "text": "Mengingatkan lewat pesan singkat dan meminta rekan itu menyerahkan secepatnya."
+      }
+    ],
+    "tkp_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** jawaban terbaik mencari akar masalah lebih dulu, menawarkan bantuan, membuat kesepakatan jelas, dan baru eskalasi bila perlu.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Tugas selesai, tetapi masalah tidak terlihat dan bisa terulang. |\n| B | 1 | Menggunjing, merusak kerja sama tim. |\n| C | 5 | Mencari akar masalah, membantu, menyepakati jadwal, eskalasi bertahap. |\n| D | 2 | Melompati komunikasi langsung. |\n| E | 4 | Mengingatkan, tetapi tanpa memahami kendala. |"
+  }
+]
