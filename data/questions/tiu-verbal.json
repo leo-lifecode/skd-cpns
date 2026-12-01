@@ -1,0 +1,1388 @@
+[
+ {
+  "id": "tiu-silogisme-001",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua petani adalah orang yang tekun.\n2. Semua orang yang tekun adalah orang yang berpenghasilan tetap.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada petani yang merupakan orang yang berpenghasilan tetap"
+   },
+   {
+    "key": "B",
+    "text": "Tidak ada orang yang tekun yang merupakan orang yang berpenghasilan tetap"
+   },
+   {
+    "key": "C",
+    "text": "Semua petani adalah orang yang berpenghasilan tetap"
+   },
+   {
+    "key": "D",
+    "text": "Semua orang yang berpenghasilan tetap adalah petani"
+   },
+   {
+    "key": "E",
+    "text": "Sebagian orang yang berpenghasilan tetap bukan petani"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua petani adalah orang yang tekun.\n   - Semua orang yang tekun adalah orang yang berpenghasilan tetap.\n2. Gabungkan kedua premis: petani seluruhnya termasuk orang yang tekun, dan orang yang tekun seluruhnya termasuk orang yang berpenghasilan tetap. Jadi petani otomatis termasuk orang yang berpenghasilan tetap (rantai).\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti benar | petani seluruhnya termasuk orang yang tekun, dan orang yang tekun seluruhnya termasuk orang yang berpenghasilan tetap. Jadi petani otomatis termasuk orang yang berpenghasilan tetap (rantai). |\n| D | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang berpenghasilan tetap, tetapi bukan petani maupun orang yang tekun; ada yang termasuk petani, orang yang tekun sekaligus orang yang berpenghasilan tetap. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk petani, orang yang tekun sekaligus orang yang berpenghasilan tetap. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-002",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua orang yang dihormati warga adalah relawan.\n2. Tidak ada relawan yang merupakan orang yang peduli.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada orang yang dihormati warga yang merupakan orang yang peduli"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian orang yang peduli adalah relawan"
+   },
+   {
+    "key": "C",
+    "text": "Semua orang yang dihormati warga adalah orang yang peduli"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian orang yang peduli adalah orang yang dihormati warga"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang peduli adalah orang yang dihormati warga"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua orang yang dihormati warga adalah relawan.\n   - Tidak ada relawan yang merupakan orang yang peduli.\n2. Gabungkan kedua premis: orang yang dihormati warga seluruhnya berada di dalam relawan, sedangkan relawan sama sekali tidak beririsan dengan orang yang peduli. Jadi orang yang dihormati warga pun tidak beririsan dengan orang yang peduli.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti benar | orang yang dihormati warga seluruhnya berada di dalam relawan, sedangkan relawan sama sekali tidak beririsan dengan orang yang peduli. Jadi orang yang dihormati warga pun tidak beririsan dengan orang yang peduli. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-003",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua orang yang disukai murid adalah orang yang sabar.\n2. Tidak ada orang yang sabar yang merupakan guru.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada orang yang disukai murid yang merupakan orang yang sabar"
+   },
+   {
+    "key": "B",
+    "text": "Tidak ada orang yang sabar yang merupakan orang yang disukai murid"
+   },
+   {
+    "key": "C",
+    "text": "Semua orang yang disukai murid adalah guru"
+   },
+   {
+    "key": "D",
+    "text": "Tidak ada orang yang disukai murid yang merupakan guru"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang sabar adalah orang yang disukai murid"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua orang yang disukai murid adalah orang yang sabar.\n   - Tidak ada orang yang sabar yang merupakan guru.\n2. Gabungkan kedua premis: orang yang disukai murid seluruhnya termasuk orang yang sabar, dan orang yang sabar tidak beririsan dengan guru. Jadi orang yang disukai murid tidak beririsan dengan guru.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti benar | orang yang disukai murid seluruhnya termasuk orang yang sabar, dan orang yang sabar tidak beririsan dengan guru. Jadi orang yang disukai murid tidak beririsan dengan guru. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang sabar, tetapi bukan guru maupun orang yang disukai murid; ada yang hanya termasuk guru, tetapi bukan orang yang sabar maupun orang yang disukai murid; ada yang termasuk orang yang sabar sekaligus orang yang disukai murid, tetapi bukan guru. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-004",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Tidak ada orang yang teliti yang merupakan orang yang menguasai data.\n2. Semua analis adalah orang yang menguasai data.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian analis adalah orang yang teliti"
+   },
+   {
+    "key": "B",
+    "text": "Semua orang yang teliti adalah analis"
+   },
+   {
+    "key": "C",
+    "text": "Tidak ada analis yang merupakan orang yang teliti"
+   },
+   {
+    "key": "D",
+    "text": "Semua analis adalah orang yang teliti"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang teliti adalah orang yang menguasai data"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Ringkas premis:\n   - Tidak ada orang yang teliti yang merupakan orang yang menguasai data.\n   - Semua analis adalah orang yang menguasai data.\n2. Gabungkan kedua premis: analis seluruhnya termasuk orang yang menguasai data, dan orang yang menguasai data tidak beririsan dengan orang yang teliti. Jadi analis tidak beririsan dengan orang yang teliti.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti benar | analis seluruhnya termasuk orang yang menguasai data, dan orang yang menguasai data tidak beririsan dengan orang yang teliti. Jadi analis tidak beririsan dengan orang yang teliti. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-005",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua orang yang cermat adalah orang yang kritis.\n2. Sebagian peneliti adalah orang yang cermat.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian orang yang kritis bukan peneliti"
+   },
+   {
+    "key": "B",
+    "text": "Semua peneliti adalah orang yang cermat"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian peneliti bukan orang yang cermat"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian peneliti adalah orang yang kritis"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang cermat adalah peneliti"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua orang yang cermat adalah orang yang kritis.\n   - Sebagian peneliti adalah orang yang cermat.\n2. Gabungkan kedua premis: Ada peneliti yang termasuk orang yang cermat, dan semua orang yang cermat termasuk orang yang kritis. Jadi ada peneliti yang termasuk orang yang kritis.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang cermat, orang yang kritis sekaligus peneliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk peneliti, tetapi bukan orang yang cermat maupun orang yang kritis; ada yang termasuk orang yang cermat, orang yang kritis sekaligus peneliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| C | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang cermat, orang yang kritis sekaligus peneliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| D | Pasti benar | Ada peneliti yang termasuk orang yang cermat, dan semua orang yang cermat termasuk orang yang kritis. Jadi ada peneliti yang termasuk orang yang kritis. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang cermat sekaligus orang yang kritis, tetapi bukan peneliti; ada yang termasuk orang yang cermat, orang yang kritis sekaligus peneliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-006",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua orang yang kreatif adalah penulis.\n2. Sebagian orang yang gemar membaca adalah orang yang kreatif.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian orang yang gemar membaca adalah penulis"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian penulis bukan orang yang gemar membaca"
+   },
+   {
+    "key": "C",
+    "text": "Semua orang yang gemar membaca adalah penulis"
+   },
+   {
+    "key": "D",
+    "text": "Semua penulis adalah orang yang gemar membaca"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang kreatif adalah orang yang gemar membaca"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua orang yang kreatif adalah penulis.\n   - Sebagian orang yang gemar membaca adalah orang yang kreatif.\n2. Gabungkan kedua premis: Ada orang yang gemar membaca yang termasuk orang yang kreatif, dan semua orang yang kreatif termasuk penulis. Jadi ada orang yang gemar membaca yang termasuk penulis.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti benar | Ada orang yang gemar membaca yang termasuk orang yang kreatif, dan semua orang yang kreatif termasuk penulis. Jadi ada orang yang gemar membaca yang termasuk penulis. |\n| B | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang gemar membaca, orang yang kreatif sekaligus penulis. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| C | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang gemar membaca, tetapi bukan orang yang kreatif maupun penulis; ada yang termasuk orang yang gemar membaca, orang yang kreatif sekaligus penulis. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| D | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk penulis, tetapi bukan orang yang gemar membaca maupun orang yang kreatif; ada yang termasuk orang yang gemar membaca, orang yang kreatif sekaligus penulis. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang kreatif sekaligus penulis, tetapi bukan orang yang gemar membaca; ada yang termasuk orang yang gemar membaca, orang yang kreatif sekaligus penulis. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-007",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Sebagian orang yang berani bukan orang yang tangguh.\n2. Semua nelayan adalah orang yang tangguh.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semua nelayan adalah orang yang berani"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian orang yang berani bukan nelayan"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian nelayan bukan orang yang berani"
+   },
+   {
+    "key": "D",
+    "text": "Tidak ada nelayan yang merupakan orang yang tangguh"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang berani adalah nelayan"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ringkas premis:\n   - Sebagian orang yang berani bukan orang yang tangguh.\n   - Semua nelayan adalah orang yang tangguh.\n2. Gabungkan kedua premis: Ada orang yang berani yang bukan orang yang tangguh. Karena semua nelayan termasuk orang yang tangguh, orang yang berani itu pasti bukan nelayan.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk nelayan sekaligus orang yang tangguh, tetapi bukan orang yang berani; ada yang hanya termasuk orang yang berani, tetapi bukan nelayan maupun orang yang tangguh. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti benar | Ada orang yang berani yang bukan orang yang tangguh. Karena semua nelayan termasuk orang yang tangguh, orang yang berani itu pasti bukan nelayan. |\n| C | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang berani, tetapi bukan nelayan maupun orang yang tangguh; ada yang termasuk nelayan, orang yang tangguh sekaligus orang yang berani. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-008",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Sebagian orang yang selamat sampai tujuan adalah orang yang waspada.\n2. Tidak ada orang yang waspada yang merupakan pengemudi.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian pengemudi adalah orang yang selamat sampai tujuan"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian orang yang selamat sampai tujuan bukan pengemudi"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian orang yang waspada bukan orang yang selamat sampai tujuan"
+   },
+   {
+    "key": "D",
+    "text": "Tidak ada orang yang waspada yang merupakan orang yang selamat sampai tujuan"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ada orang yang selamat sampai tujuan yang merupakan orang yang waspada"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ringkas premis:\n   - Sebagian orang yang selamat sampai tujuan adalah orang yang waspada.\n   - Tidak ada orang yang waspada yang merupakan pengemudi.\n2. Gabungkan kedua premis: Ada orang yang selamat sampai tujuan yang termasuk orang yang waspada, dan orang yang waspada tidak beririsan dengan pengemudi. Jadi ada orang yang selamat sampai tujuan yang bukan pengemudi.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk pengemudi, tetapi bukan orang yang waspada maupun orang yang selamat sampai tujuan; ada yang termasuk orang yang waspada sekaligus orang yang selamat sampai tujuan, tetapi bukan pengemudi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti benar | Ada orang yang selamat sampai tujuan yang termasuk orang yang waspada, dan orang yang waspada tidak beririsan dengan pengemudi. Jadi ada orang yang selamat sampai tujuan yang bukan pengemudi. |\n| C | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk pengemudi, tetapi bukan orang yang waspada maupun orang yang selamat sampai tujuan; ada yang termasuk orang yang waspada sekaligus orang yang selamat sampai tujuan, tetapi bukan pengemudi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-009",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua arsitek adalah orang yang imajinatif.\n2. Semua orang yang imajinatif adalah orang yang dihargai klien.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada orang yang dihargai klien yang merupakan orang yang imajinatif"
+   },
+   {
+    "key": "B",
+    "text": "Semua arsitek adalah orang yang dihargai klien"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian arsitek bukan orang yang dihargai klien"
+   },
+   {
+    "key": "D",
+    "text": "Semua orang yang dihargai klien adalah arsitek"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ada arsitek yang merupakan orang yang dihargai klien"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua arsitek adalah orang yang imajinatif.\n   - Semua orang yang imajinatif adalah orang yang dihargai klien.\n2. Gabungkan kedua premis: arsitek seluruhnya termasuk orang yang imajinatif, dan orang yang imajinatif seluruhnya termasuk orang yang dihargai klien. Jadi arsitek otomatis termasuk orang yang dihargai klien (rantai).\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Pasti benar | arsitek seluruhnya termasuk orang yang imajinatif, dan orang yang imajinatif seluruhnya termasuk orang yang dihargai klien. Jadi arsitek otomatis termasuk orang yang dihargai klien (rantai). |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang dihargai klien, tetapi bukan arsitek maupun orang yang imajinatif; ada yang termasuk arsitek, orang yang imajinatif sekaligus orang yang dihargai klien. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-010",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua koki adalah orang yang kreatif.\n2. Tidak ada orang yang kreatif yang merupakan orang yang gemar mencoba.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada koki yang merupakan orang yang gemar mencoba"
+   },
+   {
+    "key": "B",
+    "text": "Semua orang yang gemar mencoba adalah koki"
+   },
+   {
+    "key": "C",
+    "text": "Semua koki adalah orang yang gemar mencoba"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian orang yang gemar mencoba adalah koki"
+   },
+   {
+    "key": "E",
+    "text": "Sebagian orang yang kreatif bukan koki"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua koki adalah orang yang kreatif.\n   - Tidak ada orang yang kreatif yang merupakan orang yang gemar mencoba.\n2. Gabungkan kedua premis: koki seluruhnya berada di dalam orang yang kreatif, sedangkan orang yang kreatif sama sekali tidak beririsan dengan orang yang gemar mencoba. Jadi koki pun tidak beririsan dengan orang yang gemar mencoba.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti benar | koki seluruhnya berada di dalam orang yang kreatif, sedangkan orang yang kreatif sama sekali tidak beririsan dengan orang yang gemar mencoba. Jadi koki pun tidak beririsan dengan orang yang gemar mencoba. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk koki sekaligus orang yang kreatif, tetapi bukan orang yang gemar mencoba; ada yang hanya termasuk orang yang gemar mencoba, tetapi bukan koki maupun orang yang kreatif. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-011",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Tidak ada pembaca buku yang merupakan orang yang berwawasan luas.\n2. Semua siswa adalah pembaca buku.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semua pembaca buku adalah siswa"
+   },
+   {
+    "key": "B",
+    "text": "Tidak ada siswa yang merupakan orang yang berwawasan luas"
+   },
+   {
+    "key": "C",
+    "text": "Semua orang yang berwawasan luas adalah siswa"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian pembaca buku bukan siswa"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ada pembaca buku yang merupakan siswa"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ringkas premis:\n   - Tidak ada pembaca buku yang merupakan orang yang berwawasan luas.\n   - Semua siswa adalah pembaca buku.\n2. Gabungkan kedua premis: siswa seluruhnya termasuk pembaca buku, dan pembaca buku tidak beririsan dengan orang yang berwawasan luas. Jadi siswa tidak beririsan dengan orang yang berwawasan luas.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk pembaca buku, tetapi bukan orang yang berwawasan luas maupun siswa; ada yang hanya termasuk orang yang berwawasan luas, tetapi bukan pembaca buku maupun siswa; ada yang termasuk pembaca buku sekaligus siswa, tetapi bukan orang yang berwawasan luas. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti benar | siswa seluruhnya termasuk pembaca buku, dan pembaca buku tidak beririsan dengan orang yang berwawasan luas. Jadi siswa tidak beririsan dengan orang yang berwawasan luas. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang berwawasan luas, tetapi bukan pembaca buku maupun siswa; ada yang termasuk pembaca buku sekaligus siswa, tetapi bukan orang yang berwawasan luas. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| E | Pasti salah | Bertentangan dengan premis. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-012",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Tidak ada orang yang jujur yang merupakan orang yang dipercaya pembeli.\n2. Semua pedagang adalah orang yang dipercaya pembeli.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semua orang yang jujur adalah pedagang"
+   },
+   {
+    "key": "B",
+    "text": "Semua orang yang dipercaya pembeli adalah orang yang jujur"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian orang yang jujur adalah pedagang"
+   },
+   {
+    "key": "D",
+    "text": "Semua pedagang adalah orang yang jujur"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ada pedagang yang merupakan orang yang jujur"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Ringkas premis:\n   - Tidak ada orang yang jujur yang merupakan orang yang dipercaya pembeli.\n   - Semua pedagang adalah orang yang dipercaya pembeli.\n2. Gabungkan kedua premis: pedagang seluruhnya termasuk orang yang dipercaya pembeli, dan orang yang dipercaya pembeli tidak beririsan dengan orang yang jujur. Jadi pedagang tidak beririsan dengan orang yang jujur.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Pasti benar | pedagang seluruhnya termasuk orang yang dipercaya pembeli, dan orang yang dipercaya pembeli tidak beririsan dengan orang yang jujur. Jadi pedagang tidak beririsan dengan orang yang jujur. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-013",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Sebagian musisi adalah orang yang peka.\n2. Semua orang yang peka adalah orang yang ekspresif.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian musisi bukan orang yang peka"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian musisi adalah orang yang ekspresif"
+   },
+   {
+    "key": "C",
+    "text": "Semua orang yang peka adalah musisi"
+   },
+   {
+    "key": "D",
+    "text": "Semua orang yang ekspresif adalah orang yang peka"
+   },
+   {
+    "key": "E",
+    "text": "Sebagian orang yang peka bukan musisi"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ringkas premis:\n   - Sebagian musisi adalah orang yang peka.\n   - Semua orang yang peka adalah orang yang ekspresif.\n2. Gabungkan kedua premis: Ada musisi yang termasuk orang yang peka, dan semua orang yang peka termasuk orang yang ekspresif. Jadi ada musisi yang termasuk orang yang ekspresif.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang peka, orang yang ekspresif sekaligus musisi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti benar | Ada musisi yang termasuk orang yang peka, dan semua orang yang peka termasuk orang yang ekspresif. Jadi ada musisi yang termasuk orang yang ekspresif. |\n| C | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang peka sekaligus orang yang ekspresif, tetapi bukan musisi; ada yang termasuk orang yang peka, orang yang ekspresif sekaligus musisi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| D | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang ekspresif, tetapi bukan orang yang peka maupun musisi; ada yang termasuk orang yang peka, orang yang ekspresif sekaligus musisi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang peka, orang yang ekspresif sekaligus musisi. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-014",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Semua dokter adalah orang yang teliti.\n2. Sebagian orang yang disiplin adalah dokter.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sebagian orang yang disiplin bukan orang yang teliti"
+   },
+   {
+    "key": "B",
+    "text": "Tidak ada orang yang teliti yang merupakan orang yang disiplin"
+   },
+   {
+    "key": "C",
+    "text": "Tidak ada orang yang disiplin yang merupakan dokter"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian orang yang disiplin adalah orang yang teliti"
+   },
+   {
+    "key": "E",
+    "text": "Semua orang yang teliti adalah orang yang disiplin"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Ringkas premis:\n   - Semua dokter adalah orang yang teliti.\n   - Sebagian orang yang disiplin adalah dokter.\n2. Gabungkan kedua premis: Ada orang yang disiplin yang termasuk dokter, dan semua dokter termasuk orang yang teliti. Jadi ada orang yang disiplin yang termasuk orang yang teliti.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang disiplin, dokter sekaligus orang yang teliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti benar | Ada orang yang disiplin yang termasuk dokter, dan semua dokter termasuk orang yang teliti. Jadi ada orang yang disiplin yang termasuk orang yang teliti. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang teliti, tetapi bukan orang yang disiplin maupun dokter; ada yang termasuk orang yang disiplin, dokter sekaligus orang yang teliti. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-015",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Sebagian programmer bukan orang yang cermat.\n2. Semua orang yang logis adalah orang yang cermat.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semua orang yang logis adalah programmer"
+   },
+   {
+    "key": "B",
+    "text": "Tidak ada orang yang logis yang merupakan orang yang cermat"
+   },
+   {
+    "key": "C",
+    "text": "Sebagian programmer bukan orang yang logis"
+   },
+   {
+    "key": "D",
+    "text": "Semua programmer adalah orang yang logis"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ada programmer yang merupakan orang yang logis"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Ringkas premis:\n   - Sebagian programmer bukan orang yang cermat.\n   - Semua orang yang logis adalah orang yang cermat.\n2. Gabungkan kedua premis: Ada programmer yang bukan orang yang cermat. Karena semua orang yang logis termasuk orang yang cermat, programmer itu pasti bukan orang yang logis.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang termasuk orang yang logis sekaligus orang yang cermat, tetapi bukan programmer; ada yang hanya termasuk programmer, tetapi bukan orang yang logis maupun orang yang cermat. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| B | Pasti salah | Bertentangan dengan premis. |\n| C | Pasti benar | Ada programmer yang bukan orang yang cermat. Karena semua orang yang logis termasuk orang yang cermat, programmer itu pasti bukan orang yang logis. |\n| D | Pasti salah | Bertentangan dengan premis. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk programmer, tetapi bukan orang yang logis maupun orang yang cermat; ada yang termasuk orang yang logis, orang yang cermat sekaligus programmer. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-silogisme-016",
+  "subtest": "TIU",
+  "kategori": "Silogisme",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan premis-premis berikut.\n\n1. Sebagian pegawai adalah orang yang dipercaya atasan.\n2. Tidak ada orang yang dipercaya atasan yang merupakan orang yang tepat waktu.\n\nKesimpulan yang pasti benar adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak ada pegawai yang merupakan orang yang dipercaya atasan"
+   },
+   {
+    "key": "B",
+    "text": "Sebagian pegawai bukan orang yang dipercaya atasan"
+   },
+   {
+    "key": "C",
+    "text": "Tidak ada orang yang dipercaya atasan yang merupakan pegawai"
+   },
+   {
+    "key": "D",
+    "text": "Sebagian pegawai bukan orang yang tepat waktu"
+   },
+   {
+    "key": "E",
+    "text": "Sebagian pegawai adalah orang yang tepat waktu"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Ringkas premis:\n   - Sebagian pegawai adalah orang yang dipercaya atasan.\n   - Tidak ada orang yang dipercaya atasan yang merupakan orang yang tepat waktu.\n2. Gabungkan kedua premis: Ada pegawai yang termasuk orang yang dipercaya atasan, dan orang yang dipercaya atasan tidak beririsan dengan orang yang tepat waktu. Jadi ada pegawai yang bukan orang yang tepat waktu.\n3. Uji setiap pilihan (anggap tiap kelompok punya anggota):\n\n| Opsi | Status | Alasan |\n|---|---|---|\n| A | Pasti salah | Bertentangan dengan premis. |\n| B | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang tepat waktu, tetapi bukan orang yang dipercaya atasan maupun pegawai; ada yang termasuk orang yang dipercaya atasan sekaligus pegawai, tetapi bukan orang yang tepat waktu. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n| C | Pasti salah | Bertentangan dengan premis. |\n| D | Pasti benar | Ada pegawai yang termasuk orang yang dipercaya atasan, dan orang yang dipercaya atasan tidak beririsan dengan orang yang tepat waktu. Jadi ada pegawai yang bukan orang yang tepat waktu. |\n| E | Belum tentu | Contoh keadaan yang cocok dengan semua premis: ada yang hanya termasuk orang yang tepat waktu, tetapi bukan orang yang dipercaya atasan maupun pegawai; ada yang termasuk orang yang dipercaya atasan sekaligus pegawai, tetapi bukan orang yang tepat waktu. Pada keadaan ini pernyataan tersebut salah, jadi belum tentu benar. |\n\n> **Trik cepat:** gambar lingkaran untuk tiap kelompok. Kata *semua* dan *tidak ada* menjamin hubungan penuh, sedangkan *sebagian* hanya menjamin ada irisan. Jebakan paling umum adalah membalik arah (semua A adalah B tidak berarti semua B adalah A)."
+ },
+ {
+  "id": "tiu-induktif-001",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nSelama tiga bulan berturut-turut, kantor layanan di Kecamatan A, B, dan C yang menambah satu loket pada jam makan siang mencatat antrean yang lebih pendek pada jam tersebut dibandingkan bulan sebelumnya.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Penambahan loket pada jam makan siang cenderung memperpendek antrean di kantor layanan sejenis."
+   },
+   {
+    "key": "B",
+    "text": "Kantor di Kecamatan A, B, dan C menambah satu loket."
+   },
+   {
+    "key": "C",
+    "text": "Antrean memendek sepenuhnya karena loket tambahan, bukan faktor lain."
+   },
+   {
+    "key": "D",
+    "text": "Semua kantor layanan pasti bebas antrean jika loketnya ditambah."
+   },
+   {
+    "key": "E",
+    "text": "Warga lebih suka mengurus layanan pada jam makan siang."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Tandai cakupan data: tiga kantor layanan, tiga bulan, antrean jam makan siang.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Penambahan loket pada jam makan siang cenderung memperpendek antrean di kantor layanan sejenis. | Sebatas data dan memakai kata kecenderungan. |\n| B | Kantor di Kecamatan A, B, dan C menambah satu loket. | Hanya mengulang fakta, bukan generalisasi. |\n| C | Antrean memendek sepenuhnya karena loket tambahan, bukan faktor lain. | Melompat ke satu sebab; data tidak menyingkirkan faktor lain. |\n| D | Semua kantor layanan pasti bebas antrean jika loketnya ditambah. | Terlalu mutlak: kata semua dan pasti melampaui tiga kantor. |\n| E | Warga lebih suka mengurus layanan pada jam makan siang. | Di luar data: soal tidak membahas preferensi warga. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-002",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nEmpat pegawai yang memperbarui kata sandi setiap tiga bulan tidak pernah mengalami akun diretas selama dua tahun. Dua pegawai yang tidak pernah memperbarui kata sandi masing-masing mengalami satu kali peretasan akun.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semua peretasan terjadi karena kata sandi lama."
+   },
+   {
+    "key": "B",
+    "text": "Akun yang kata sandinya diperbarui berkala tidak mungkin diretas."
+   },
+   {
+    "key": "C",
+    "text": "Pembaruan kata sandi berkala kemungkinan berkaitan dengan lebih rendahnya risiko peretasan akun."
+   },
+   {
+    "key": "D",
+    "text": "Pegawai yang tidak memperbarui kata sandi pasti akan diretas."
+   },
+   {
+    "key": "E",
+    "text": "Dua pegawai mengalami peretasan akun."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Tandai cakupan data: enam pegawai, dua tahun, perbandingan dua kelompok.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Semua peretasan terjadi karena kata sandi lama. | Melompat ke satu sebab untuk semua kasus. |\n| B | Akun yang kata sandinya diperbarui berkala tidak mungkin diretas. | Terlalu mutlak: tidak mungkin tidak didukung enam pegawai. |\n| C | Pembaruan kata sandi berkala kemungkinan berkaitan dengan lebih rendahnya risiko peretasan akun. | Hanya menyatakan keterkaitan yang mungkin, sesuai jumlah data yang kecil. |\n| D | Pegawai yang tidak memperbarui kata sandi pasti akan diretas. | Terlalu mutlak dan memprediksi di luar data. |\n| E | Dua pegawai mengalami peretasan akun. | Hanya mengulang sebagian fakta. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-003",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nPetani di tiga desa mencoba pupuk organik X pada sebagian lahannya. Di ketiga desa itu, petak yang diberi pupuk X menghasilkan panen 10 sampai 15 persen lebih banyak daripada petak tanpa pupuk X yang tanahnya serupa.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pupuk X meningkatkan hasil panen semua jenis tanaman di seluruh Indonesia."
+   },
+   {
+    "key": "B",
+    "text": "Pupuk X kemungkinan meningkatkan hasil panen pada lahan dengan kondisi tanah serupa."
+   },
+   {
+    "key": "C",
+    "text": "Petani lebih suka memakai pupuk organik daripada pupuk kimia."
+   },
+   {
+    "key": "D",
+    "text": "Petak tanpa pupuk X pasti gagal panen."
+   },
+   {
+    "key": "E",
+    "text": "Petak berpupuk X di tiga desa menghasilkan panen lebih banyak."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Tandai cakupan data: tiga desa, petak dengan tanah serupa.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Pupuk X meningkatkan hasil panen semua jenis tanaman di seluruh Indonesia. | Terlalu luas: data hanya dari tiga desa dan kondisi tertentu. |\n| B | Pupuk X kemungkinan meningkatkan hasil panen pada lahan dengan kondisi tanah serupa. | Terbatas pada kondisi serupa dan memakai kata kemungkinan. |\n| C | Petani lebih suka memakai pupuk organik daripada pupuk kimia. | Di luar data: tidak ada informasi preferensi petani. |\n| D | Petak tanpa pupuk X pasti gagal panen. | Melebih-lebihkan: data hanya menunjukkan panen lebih rendah. |\n| E | Petak berpupuk X di tiga desa menghasilkan panen lebih banyak. | Hanya mengulang fakta. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-004",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nDalam survei terhadap 200 siswa, siswa yang membaca minimal 30 menit setiap hari memiliki rata-rata nilai Bahasa Indonesia yang lebih tinggi daripada siswa yang membaca kurang dari itu.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Ada kecenderungan hubungan antara kebiasaan membaca harian dan nilai Bahasa Indonesia pada siswa yang disurvei."
+   },
+   {
+    "key": "B",
+    "text": "Nilai tinggi membuat siswa gemar membaca."
+   },
+   {
+    "key": "C",
+    "text": "Sebanyak 200 siswa mengikuti survei."
+   },
+   {
+    "key": "D",
+    "text": "Membaca 30 menit sehari menjamin nilai Bahasa Indonesia tinggi."
+   },
+   {
+    "key": "E",
+    "text": "Siswa yang tidak membaca pasti gagal pada pelajaran lain."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Tandai cakupan data: 200 siswa, survei, rata-rata kelompok.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Ada kecenderungan hubungan antara kebiasaan membaca harian dan nilai Bahasa Indonesia pada siswa yang disurvei. | Menyebut hubungan, bukan sebab, dan sebatas yang disurvei. |\n| B | Nilai tinggi membuat siswa gemar membaca. | Membalik sebab-akibat tanpa dasar. |\n| C | Sebanyak 200 siswa mengikuti survei. | Hanya mengulang fakta. |\n| D | Membaca 30 menit sehari menjamin nilai Bahasa Indonesia tinggi. | Terlalu mutlak: rata-rata kelompok tidak menjamin tiap individu. |\n| E | Siswa yang tidak membaca pasti gagal pada pelajaran lain. | Di luar data: soal hanya membahas Bahasa Indonesia. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-005",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nPada lima hari Senin terakhir, bus rute 12 tiba di terminal dengan keterlambatan lebih dari 10 menit. Pada hari-hari lain di pekan yang sama, bus rute 12 tiba tepat waktu.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Keterlambatan disebabkan oleh kemacetan di sekitar pasar pada hari Senin."
+   },
+   {
+    "key": "B",
+    "text": "Semua bus di kota ini terlambat pada hari Senin."
+   },
+   {
+    "key": "C",
+    "text": "Bus rute 12 tidak pernah terlambat pada hari selain Senin."
+   },
+   {
+    "key": "D",
+    "text": "Bus rute 12 selalu terlambat setiap hari Senin sepanjang tahun."
+   },
+   {
+    "key": "E",
+    "text": "Keterlambatan bus rute 12 tampaknya lebih sering terjadi pada hari Senin."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Tandai cakupan data: satu rute, lima pekan terakhir.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Keterlambatan disebabkan oleh kemacetan di sekitar pasar pada hari Senin. | Menyebut sebab yang tidak ada di data. |\n| B | Semua bus di kota ini terlambat pada hari Senin. | Terlalu luas: data hanya satu rute. |\n| C | Bus rute 12 tidak pernah terlambat pada hari selain Senin. | Melampaui data: hanya satu pekan pembanding per hari. |\n| D | Bus rute 12 selalu terlambat setiap hari Senin sepanjang tahun. | Terlalu mutlak: hanya lima pekan yang diamati. |\n| E | Keterlambatan bus rute 12 tampaknya lebih sering terjadi pada hari Senin. | Sebatas satu rute dan periode yang diamati, dengan kata tampaknya. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-006",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\nDari tiga angkatan pelatihan analisis data, peserta yang berlatih mandiri minimal lima jam per minggu lulus uji akhir dengan nilai lebih tinggi daripada peserta yang berlatih kurang dari itu.\n\nKesimpulan induktif yang paling kuat berdasarkan informasi tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Waktu latihan mandiri yang lebih banyak cenderung diikuti hasil uji akhir yang lebih baik."
+   },
+   {
+    "key": "B",
+    "text": "Pelatihan analisis data hanya berhasil bagi peserta yang rajin."
+   },
+   {
+    "key": "C",
+    "text": "Peserta yang berlatih kurang dari lima jam tidak akan lulus."
+   },
+   {
+    "key": "D",
+    "text": "Ada tiga angkatan pelatihan analisis data."
+   },
+   {
+    "key": "E",
+    "text": "Setiap peserta yang berlatih lima jam per minggu pasti lulus dengan nilai tinggi."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Tandai cakupan data: tiga angkatan pelatihan, perbandingan dua kelompok.\n2. Kesimpulan induktif ditarik dari contoh yang terbatas, jadi yang paling kuat adalah yang tidak melampaui cakupan itu dan tidak memakai kata mutlak.\n\n| Opsi | Pernyataan | Penilaian |\n|---|---|---|\n| A | Waktu latihan mandiri yang lebih banyak cenderung diikuti hasil uji akhir yang lebih baik. | Menyatakan kecenderungan dan tidak mengklaim sebab pasti. |\n| B | Pelatihan analisis data hanya berhasil bagi peserta yang rajin. | Melampaui data: tidak ada informasi tentang peserta lain atau keberhasilan lain. |\n| C | Peserta yang berlatih kurang dari lima jam tidak akan lulus. | Bertentangan dengan data yang hanya menyebut nilai lebih rendah. |\n| D | Ada tiga angkatan pelatihan analisis data. | Hanya mengulang fakta. |\n| E | Setiap peserta yang berlatih lima jam per minggu pasti lulus dengan nilai tinggi. | Terlalu mutlak: perbedaan rata-rata tidak berlaku untuk tiap orang. |\n\n> **Trik cepat:** curigai kata *semua*, *selalu*, *pasti*, *tidak pernah*, dan *menjamin*. Data terbatas jarang cukup untuk itu. Pilihan yang memakai kata *cenderung*, *kemungkinan*, atau *tampaknya* dan tetap di dalam cakupan data biasanya yang terkuat."
+ },
+ {
+  "id": "tiu-induktif-007",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Dalam sebuah sandi, kata BATAS ditulis ZYRYQ dan kata KERJA ditulis ICPHY. Dengan aturan yang sama, kata SURAT ditulis ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "QSPYR"
+   },
+   {
+    "key": "B",
+    "text": "UWTCV"
+   },
+   {
+    "key": "C",
+    "text": "VXUDW"
+   },
+   {
+    "key": "D",
+    "text": "RTQZS"
+   },
+   {
+    "key": "E",
+    "text": "TVSBU"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Bandingkan kata dengan kodenya.\n\n| Huruf | B | A | T | A | S |\n|---|---|---|---|---|---|\n| Kode | Z | Y | R | Y | Q |\n\n2. Aturannya: setiap huruf digeser 2 huruf ke belakang dalam alfabet. Cek dengan contoh kedua: KERJA → ICPHY, cocok.\n3. Terapkan ke SURAT:\n\n| Huruf | S | U | R | A | T |\n|---|---|---|---|---|---|\n| Kode | Q | S | P | Y | R |\n\nJadi kodenya **QSPYR**.\n\n> **Trik cepat:** bandingkan huruf pertama dulu (misalnya M menjadi N berarti +1). Kalau semua huruf bergeser sama, aturannya pergeseran. Selalu uji dugaan pada contoh kedua sebelum menerapkannya."
+ },
+ {
+  "id": "tiu-induktif-008",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Dalam sebuah sandi, kata LAYAR ditulis ALAYR dan kata DATA ditulis ADAT. Dengan aturan yang sama, kata SURAT ditulis ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "USART"
+   },
+   {
+    "key": "B",
+    "text": "RTQZS"
+   },
+   {
+    "key": "C",
+    "text": "VXUDW"
+   },
+   {
+    "key": "D",
+    "text": "UWTCV"
+   },
+   {
+    "key": "E",
+    "text": "TVSBU"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Bandingkan kata dengan kodenya.\n\nLAYAR → ALAYR\n\n2. Aturannya: huruf-huruf ditukar berpasangan (huruf ke-1 dengan ke-2, ke-3 dengan ke-4, dan seterusnya). Cek dengan contoh kedua: DATA → ADAT, cocok.\n3. Terapkan ke SURAT:\n\nSURAT → USART\n\nJadi kodenya **USART**.\n\n> **Trik cepat:** kalau kode memuat huruf yang sama tetapi bertukar tempat berpasangan, aturannya tukar pasangan. Selalu uji dugaan pada contoh kedua sebelum menerapkannya."
+ },
+ {
+  "id": "tiu-induktif-009",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Dalam sebuah sandi, kata LAUT ditulis ODXW dan kata RUMAH ditulis UXPDK. Dengan aturan yang sama, kata SAWAH ditulis ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "RZVZG"
+   },
+   {
+    "key": "B",
+    "text": "VDZDK"
+   },
+   {
+    "key": "C",
+    "text": "TBXBI"
+   },
+   {
+    "key": "D",
+    "text": "UCYCJ"
+   },
+   {
+    "key": "E",
+    "text": "QYUYF"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Bandingkan kata dengan kodenya.\n\n| Huruf | L | A | U | T |\n|---|---|---|---|---|\n| Kode | O | D | X | W |\n\n2. Aturannya: setiap huruf digeser 3 huruf ke depan dalam alfabet. Cek dengan contoh kedua: RUMAH → UXPDK, cocok.\n3. Terapkan ke SAWAH:\n\n| Huruf | S | A | W | A | H |\n|---|---|---|---|---|---|\n| Kode | V | D | Z | D | K |\n\nJadi kodenya **VDZDK**.\n\n> **Trik cepat:** bandingkan huruf pertama dulu (misalnya M menjadi N berarti +1). Kalau semua huruf bergeser sama, aturannya pergeseran. Selalu uji dugaan pada contoh kedua sebelum menerapkannya."
+ },
+ {
+  "id": "tiu-induktif-010",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Dalam sebuah sandi, kata KERJA ditulis AJREK dan kata PAGI ditulis IGAP. Dengan aturan yang sama, kata DATA ditulis ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "FCVC"
+   },
+   {
+    "key": "B",
+    "text": "ATAD"
+   },
+   {
+    "key": "C",
+    "text": "GDWD"
+   },
+   {
+    "key": "D",
+    "text": "EBUB"
+   },
+   {
+    "key": "E",
+    "text": "CZSZ"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Bandingkan kata dengan kodenya.\n\nKERJA → AJREK\n\n2. Aturannya: kata ditulis terbalik. Cek dengan contoh kedua: PAGI → IGAP, cocok.\n3. Terapkan ke DATA:\n\nDATA → ATAD\n\nJadi kodenya **ATAD**.\n\n> **Trik cepat:** kalau kode memuat huruf yang sama dengan kata aslinya tetapi urutannya terbalik, aturannya terbalik. Selalu uji dugaan pada contoh kedua sebelum menerapkannya."
+ },
+ {
+  "id": "tiu-induktif-011",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan pola pasangan bilangan berikut.\n\n| a | b | Hasil |\n|---|---|---|\n| 6 | 3 | 27 |\n| 2 | 5 | 17 |\n| 4 | 2 | 14 |\n| 8 | 3 | ? |\n\nNilai yang menggantikan tanda tanya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "35"
+   },
+   {
+    "key": "B",
+    "text": "25"
+   },
+   {
+    "key": "C",
+    "text": "73"
+   },
+   {
+    "key": "D",
+    "text": "88"
+   },
+   {
+    "key": "E",
+    "text": "27"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Coba operasi sederhana pada baris pertama, lalu uji pada baris lain. Dugaan yang gagal dibuang.\n2. Aturan yang cocok untuk ketiga baris: **a × b + a + b**.\n\n| a | b | Perhitungan | Hasil |\n|---|---|---|---|\n| 6 | 3 | 6 × 3 + 6 + 3 | 27 |\n| 2 | 5 | 2 × 5 + 2 + 5 | 17 |\n| 4 | 2 | 4 × 2 + 4 + 2 | 14 |\n\n3. Terapkan ke a = 8, b = 3: 8 × 3 + 8 + 3 = **35**.\n\n> **Trik cepat:** perhatikan seberapa cepat hasilnya naik. Kalau naiknya cepat sekali, curigai kuadrat atau perkalian. Kalau naiknya pelan dan teratur, curigai penjumlahan kelipatan."
+ },
+ {
+  "id": "tiu-induktif-012",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan pola pasangan bilangan berikut.\n\n| a | b | Hasil |\n|---|---|---|\n| 8 | 7 | 37 |\n| 9 | 4 | 30 |\n| 6 | 7 | 33 |\n| 2 | 8 | ? |\n\nNilai yang menggantikan tanda tanya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "18"
+   },
+   {
+    "key": "B",
+    "text": "68"
+   },
+   {
+    "key": "C",
+    "text": "38"
+   },
+   {
+    "key": "D",
+    "text": "28"
+   },
+   {
+    "key": "E",
+    "text": "-2"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Coba operasi sederhana pada baris pertama, lalu uji pada baris lain. Dugaan yang gagal dibuang.\n2. Aturan yang cocok untuk ketiga baris: **2a + 3b**.\n\n| a | b | Perhitungan | Hasil |\n|---|---|---|---|\n| 8 | 7 | 28 + 37 | 37 |\n| 9 | 4 | 29 + 34 | 30 |\n| 6 | 7 | 26 + 37 | 33 |\n\n3. Terapkan ke a = 2, b = 8: 22 + 38 = **28**.\n\n> **Trik cepat:** perhatikan seberapa cepat hasilnya naik. Kalau naiknya cepat sekali, curigai kuadrat atau perkalian. Kalau naiknya pelan dan teratur, curigai penjumlahan kelipatan."
+ },
+ {
+  "id": "tiu-induktif-013",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan pola pasangan bilangan berikut.\n\n| a | b | Hasil |\n|---|---|---|\n| 3 | 5 | 21 |\n| 9 | 8 | 90 |\n| 2 | 8 | 20 |\n| 5 | 8 | ? |\n\nNilai yang menggantikan tanda tanya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "45"
+   },
+   {
+    "key": "B",
+    "text": "50"
+   },
+   {
+    "key": "C",
+    "text": "17"
+   },
+   {
+    "key": "D",
+    "text": "34"
+   },
+   {
+    "key": "E",
+    "text": "53"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Coba operasi sederhana pada baris pertama, lalu uji pada baris lain. Dugaan yang gagal dibuang.\n2. Aturan yang cocok untuk ketiga baris: **a × (b + 2)**.\n\n| a | b | Perhitungan | Hasil |\n|---|---|---|---|\n| 3 | 5 | 3 × (5 + 2) | 21 |\n| 9 | 8 | 9 × (8 + 2) | 90 |\n| 2 | 8 | 2 × (8 + 2) | 20 |\n\n3. Terapkan ke a = 5, b = 8: 5 × (8 + 2) = **50**.\n\n> **Trik cepat:** perhatikan seberapa cepat hasilnya naik. Kalau naiknya cepat sekali, curigai kuadrat atau perkalian. Kalau naiknya pelan dan teratur, curigai penjumlahan kelipatan."
+ },
+ {
+  "id": "tiu-induktif-014",
+  "subtest": "TIU",
+  "kategori": "Penalaran induktif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan pola pasangan bilangan berikut.\n\n| a | b | Hasil |\n|---|---|---|\n| 7 | 6 | 48 |\n| 2 | 4 | 12 |\n| 6 | 5 | 35 |\n| 8 | 3 | ? |\n\nNilai yang menggantikan tanda tanya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "73"
+   },
+   {
+    "key": "B",
+    "text": "35"
+   },
+   {
+    "key": "C",
+    "text": "32"
+   },
+   {
+    "key": "D",
+    "text": "33"
+   },
+   {
+    "key": "E",
+    "text": "27"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Coba operasi sederhana pada baris pertama, lalu uji pada baris lain. Dugaan yang gagal dibuang.\n2. Aturan yang cocok untuk ketiga baris: **a × b + b**.\n\n| a | b | Perhitungan | Hasil |\n|---|---|---|---|\n| 7 | 6 | 7 × 6 + 6 | 48 |\n| 2 | 4 | 2 × 4 + 4 | 12 |\n| 6 | 5 | 6 × 5 + 5 | 35 |\n\n3. Terapkan ke a = 8, b = 3: 8 × 3 + 3 = **27**.\n\n> **Trik cepat:** perhatikan seberapa cepat hasilnya naik. Kalau naiknya cepat sekali, curigai kuadrat atau perkalian. Kalau naiknya pelan dan teratur, curigai penjumlahan kelipatan."
+ },
+ {
+  "id": "tiu-analitis-001",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Lima orang duduk berjajar pada lima kursi bernomor 1 sampai 5 dari kiri ke kanan. Nama kelimanya adalah Lina, Intan, Budi, Hadi, dan Gita.\n\n1. Di antara Lina dan Intan duduk tepat satu orang.\n2. Lina dan Gita duduk bersebelahan.\n3. Intan duduk lebih ke kiri daripada Lina.\n4. Lina duduk lebih ke kiri daripada Budi.\n5. Intan dan Gita tidak duduk bersebelahan.\n\nGita duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 4"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 5"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 1"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** catat kemungkinan posisi setiap orang, lalu persempit dengan tiap petunjuk. Tabel ini menunjukkan sisa kemungkinan setelah petunjuk ke-1, ke-2, dan seterusnya (angka yang tertulis adalah posisi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 | Petunjuk 5 |\n|---|---|---|---|---|---|---|\n| Lina | semua | semua | semua | 3, 4, 5 | 3, 4 | 3 |\n| Intan | semua | semua | semua | 1, 2, 3 | 1, 2 | 1 |\n| Budi | semua | semua | semua | semua | 4, 5 | 5 |\n| Hadi | semua | semua | semua | semua | 1, 2, 4, 5 | 2 |\n| Gita | semua | semua | semua | 2, 3, 4, 5 | 2, 3, 4 | 4 |\n\nSetelah semua petunjuk, Gita hanya bisa berada di **kursi nomor 4**.\n\n> **Trik cepat:** kerjakan petunjuk yang menyebut posisi pasti lebih dulu, lalu petunjuk yang paling mengikat (tepat di sebelah, berdampingan), dan terakhir yang longgar (tidak bersebelahan, lebih kiri atau lebih depan). Coret kemungkinan di tabel setiap kali ada petunjuk baru."
+ },
+ {
+  "id": "tiu-analitis-002",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Lima orang berdiri mengantre di depan sebuah loket, diurutkan dari urutan ke-1 (paling depan) sampai urutan ke-5 (paling belakang). Nama kelimanya adalah Fajar, Lina, Kiki, Gita, dan Ani.\n\n1. Fajar dan Lina berdiri berurutan.\n2. Fajar berdiri lebih depan daripada Kiki.\n3. Fajar berdiri lebih depan daripada Ani.\n4. Fajar dan Gita berdiri berurutan.\n\nSiapa yang berada di urutan ke-2?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Gita"
+   },
+   {
+    "key": "B",
+    "text": "Fajar"
+   },
+   {
+    "key": "C",
+    "text": "Lina"
+   },
+   {
+    "key": "D",
+    "text": "Ani"
+   },
+   {
+    "key": "E",
+    "text": "Kiki"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** catat kemungkinan posisi setiap orang, lalu persempit dengan tiap petunjuk. Tabel ini menunjukkan sisa kemungkinan setelah petunjuk ke-1, ke-2, dan seterusnya (angka yang tertulis adalah posisi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 |\n|---|---|---|---|---|---|\n| Fajar | semua | semua | 1, 2, 3, 4 | 1, 2, 3 | 2 |\n| Lina | semua | semua | 1, 2, 3, 4 | 1, 2, 3 | 1, 3 |\n| Kiki | semua | semua | 3, 4, 5 | 3, 4, 5 | 4, 5 |\n| Gita | semua | semua | semua | 1, 3, 4, 5 | 1, 3 |\n| Ani | semua | semua | semua | 3, 4, 5 | 4, 5 |\n\nSetelah semua petunjuk, hanya **Fajar** yang cocok di urutan ke-2.\n\n> **Trik cepat:** kerjakan petunjuk yang menyebut posisi pasti lebih dulu, lalu petunjuk yang paling mengikat (tepat di sebelah, berdampingan), dan terakhir yang longgar (tidak bersebelahan, lebih kiri atau lebih depan). Coret kemungkinan di tabel setiap kali ada petunjuk baru."
+ },
+ {
+  "id": "tiu-analitis-003",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\n1. Besok bukan hari Senin atau Jumat.\n2. Dua hari lalu bukan hari Rabu atau Kamis.\n3. Besok bukan hari Selasa, Kamis, atau Sabtu.\n\nHari ini adalah hari ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Senin"
+   },
+   {
+    "key": "B",
+    "text": "Minggu"
+   },
+   {
+    "key": "C",
+    "text": "Jumat"
+   },
+   {
+    "key": "D",
+    "text": "Kamis"
+   },
+   {
+    "key": "E",
+    "text": "Selasa"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** ubah setiap pernyataan menjadi larangan untuk *hari ini*, lalu coret dari daftar tujuh hari.\n\n| Pernyataan | Akibatnya untuk hari ini |\n|---|---|\n| Awal | semua hari |\n| Besok bukan Senin atau Jumat | hari ini bukan Kamis, Minggu. Sisa: Senin, Selasa, Rabu, Jumat, Sabtu |\n| Dua hari lalu bukan Rabu atau Kamis | hari ini bukan Jumat, Sabtu. Sisa: Senin, Selasa, Rabu |\n| Besok bukan Selasa/Kamis/Sabtu | hari ini bukan Senin, Rabu, Jumat. Sisa: Selasa |\n\nSisa satu hari: **Selasa**.\n\n> **Trik cepat:** *kemarin bukan Senin* berarti hari ini bukan Selasa (geser maju satu hari), *besok bukan Selasa* berarti hari ini bukan Senin (geser mundur satu hari). Geser dulu semuanya ke acuan yang sama (hari ini), baru coret."
+ },
+ {
+  "id": "tiu-analitis-004",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Lima orang duduk berjajar pada lima kursi bernomor 1 sampai 5 dari kiri ke kanan. Nama kelimanya adalah Budi, Nanda, Maya, Joko, dan Hadi.\n\n1. Nanda dan Maya duduk bersebelahan.\n2. Budi duduk lebih ke kiri daripada Joko.\n3. Maya duduk lebih ke kiri daripada Budi.\n4. Nanda dan Hadi duduk bersebelahan.\n\nJoko duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 1"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 4"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 5"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** catat kemungkinan posisi setiap orang, lalu persempit dengan tiap petunjuk. Tabel ini menunjukkan sisa kemungkinan setelah petunjuk ke-1, ke-2, dan seterusnya (angka yang tertulis adalah posisi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 |\n|---|---|---|---|---|---|\n| Budi | semua | semua | 1, 2, 3, 4 | 3, 4 | 4 |\n| Nanda | semua | semua | semua | 1, 2, 3 | 2 |\n| Maya | semua | semua | semua | 1, 2, 3 | 1, 3 |\n| Joko | semua | semua | 2, 3, 4, 5 | 4, 5 | 5 |\n| Hadi | semua | semua | semua | 1, 3, 4, 5 | 1, 3 |\n\nSetelah semua petunjuk, Joko hanya bisa berada di **kursi nomor 5**.\n\n> **Trik cepat:** kerjakan petunjuk yang menyebut posisi pasti lebih dulu, lalu petunjuk yang paling mengikat (tepat di sebelah, berdampingan), dan terakhir yang longgar (tidak bersebelahan, lebih kiri atau lebih depan). Coret kemungkinan di tabel setiap kali ada petunjuk baru."
+ },
+ {
+  "id": "tiu-analitis-005",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Enam orang duduk mengelilingi sebuah meja bundar dengan enam kursi bernomor 1 sampai 6 yang disusun searah jarum jam (kursi 6 bersebelahan dengan kursi 1). Nama keenamnya adalah Lina, Citra, Joko, Maya, Kiki, dan Dedi.\n\n1. Dedi duduk di kursi nomor 3.\n2. Dedi duduk tepat setelah Citra searah jarum jam.\n3. Maya dan Kiki tidak duduk bersebelahan.\n4. Lina dan Dedi duduk bersebelahan.\n5. Citra duduk tepat setelah Maya searah jarum jam.\n\nKiki duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 5"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 4"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 1"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** catat kursi yang masih mungkin untuk tiap orang, lalu persempit dengan setiap petunjuk (angka = nomor kursi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 | Petunjuk 5 |\n|---|---|---|---|---|---|---|\n| Lina | semua | 1, 2, 4, 5, 6 | 1, 4, 5, 6 | 1, 4, 5, 6 | 4 | 4 |\n| Citra | semua | 1, 2, 4, 5, 6 | 2 | 2 | 2 | 2 |\n| Joko | semua | 1, 2, 4, 5, 6 | 1, 4, 5, 6 | 1, 4, 5, 6 | 6 | 6 |\n| Maya | semua | 1, 2, 4, 5, 6 | 1, 4, 5, 6 | 1, 4, 5, 6 | 1, 5 | 1 |\n| Kiki | semua | 1, 2, 4, 5, 6 | 1, 4, 5, 6 | 1, 4, 5, 6 | 1, 5 | 5 |\n| Dedi | semua | 3 | 3 | 3 | 3 | 3 |\n\nKiki hanya bisa duduk di **kursi nomor 5**.\n\n> **Trik cepat:** pada meja bundar, kunci dulu satu orang di kursi tertentu supaya putarannya tidak ambigu. Kursi yang berhadapan selalu berselisih 3 nomor (1 dengan 4, 2 dengan 5, 3 dengan 6), dan kursi 6 bersebelahan dengan kursi 1."
+ },
+ {
+  "id": "tiu-analitis-006",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\n1. Dua hari lalu bukan hari Senin, Selasa, atau Rabu.\n2. Lusa bukan hari Rabu atau Jumat.\n3. Kemarin bukan hari Senin, Selasa, atau Jumat.\n\nHari ini adalah hari ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Minggu"
+   },
+   {
+    "key": "B",
+    "text": "Jumat"
+   },
+   {
+    "key": "C",
+    "text": "Kamis"
+   },
+   {
+    "key": "D",
+    "text": "Senin"
+   },
+   {
+    "key": "E",
+    "text": "Rabu"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** ubah setiap pernyataan menjadi larangan untuk *hari ini*, lalu coret dari daftar tujuh hari.\n\n| Pernyataan | Akibatnya untuk hari ini |\n|---|---|\n| Awal | semua hari |\n| Dua hari lalu bukan Senin/Selasa/Rabu | hari ini bukan Rabu, Kamis, Jumat. Sisa: Senin, Selasa, Sabtu, Minggu |\n| Lusa bukan Rabu atau Jumat | hari ini bukan Senin, Rabu. Sisa: Selasa, Sabtu, Minggu |\n| Kemarin bukan Senin/Selasa/Jumat | hari ini bukan Selasa, Rabu, Sabtu. Sisa: Minggu |\n\nSisa satu hari: **Minggu**.\n\n> **Trik cepat:** *kemarin bukan Senin* berarti hari ini bukan Selasa (geser maju satu hari), *besok bukan Selasa* berarti hari ini bukan Senin (geser mundur satu hari). Geser dulu semuanya ke acuan yang sama (hari ini), baru coret."
+ },
+ {
+  "id": "tiu-analitis-007",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Enam orang duduk mengelilingi sebuah meja bundar dengan enam kursi bernomor 1 sampai 6 yang disusun searah jarum jam (kursi 6 bersebelahan dengan kursi 1). Nama keenamnya adalah Dedi, Citra, Kiki, Nanda, Hadi, dan Fajar.\n\n1. Dedi duduk di kursi nomor 5.\n2. Dedi dan Hadi tidak duduk bersebelahan.\n3. Kiki duduk tepat setelah Nanda searah jarum jam.\n4. Nanda duduk tepat setelah Dedi searah jarum jam.\n5. Kiki dan Fajar duduk bersebelahan.\n\nCitra duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 5"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 1"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 4"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** catat kursi yang masih mungkin untuk tiap orang, lalu persempit dengan setiap petunjuk (angka = nomor kursi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 | Petunjuk 5 |\n|---|---|---|---|---|---|---|\n| Dedi | semua | 5 | 5 | 5 | 5 | 5 |\n| Citra | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 2, 3, 4 | 4 |\n| Kiki | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4 | 1 | 1 |\n| Nanda | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 6 | 6 | 6 |\n| Hadi | semua | 1, 2, 3, 4, 6 | 1, 2, 3 | 1, 2, 3 | 2, 3 | 3 |\n| Fajar | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 2, 3, 4 | 2 |\n\nCitra hanya bisa duduk di **kursi nomor 4**.\n\n> **Trik cepat:** pada meja bundar, kunci dulu satu orang di kursi tertentu supaya putarannya tidak ambigu. Kursi yang berhadapan selalu berselisih 3 nomor (1 dengan 4, 2 dengan 5, 3 dengan 6), dan kursi 6 bersebelahan dengan kursi 1."
+ },
+ {
+  "id": "tiu-analitis-008",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\n1. Dua hari lalu bukan hari Selasa atau Kamis.\n2. Kemarin bukan hari Selasa, Kamis, atau Sabtu.\n3. Lusa bukan hari Selasa atau Rabu.\n\nHari ini adalah hari ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Minggu"
+   },
+   {
+    "key": "B",
+    "text": "Jumat"
+   },
+   {
+    "key": "C",
+    "text": "Selasa"
+   },
+   {
+    "key": "D",
+    "text": "Senin"
+   },
+   {
+    "key": "E",
+    "text": "Sabtu"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** ubah setiap pernyataan menjadi larangan untuk *hari ini*, lalu coret dari daftar tujuh hari.\n\n| Pernyataan | Akibatnya untuk hari ini |\n|---|---|\n| Awal | semua hari |\n| Dua hari lalu bukan Selasa atau Kamis | hari ini bukan Kamis, Sabtu. Sisa: Senin, Selasa, Rabu, Jumat, Minggu |\n| Kemarin bukan Selasa/Kamis/Sabtu | hari ini bukan Rabu, Jumat, Minggu. Sisa: Senin, Selasa |\n| Lusa bukan Selasa atau Rabu | hari ini bukan Senin, Minggu. Sisa: Selasa |\n\nSisa satu hari: **Selasa**.\n\n> **Trik cepat:** *kemarin bukan Senin* berarti hari ini bukan Selasa (geser maju satu hari), *besok bukan Selasa* berarti hari ini bukan Senin (geser mundur satu hari). Geser dulu semuanya ke acuan yang sama (hari ini), baru coret."
+ },
+ {
+  "id": "tiu-analitis-009",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Lima orang bertugas piket secara bergantian, masing-masing satu hari, dari Senin sampai Jumat dalam satu pekan. Nama kelimanya adalah Eka, Kiki, Gita, Ani, dan Budi.\n\n1. Ani bertugas pada hari Senin.\n2. Kiki bertugas pada hari Kamis.\n3. Ani dan Budi tidak bertugas pada hari yang berurutan.\n4. Eka dan Budi bertugas pada hari yang berurutan.\n\nBudi bertugas pada hari ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Selasa"
+   },
+   {
+    "key": "B",
+    "text": "Rabu"
+   },
+   {
+    "key": "C",
+    "text": "Senin"
+   },
+   {
+    "key": "D",
+    "text": "Jumat"
+   },
+   {
+    "key": "E",
+    "text": "Kamis"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** catat kemungkinan posisi setiap orang, lalu persempit dengan tiap petunjuk. Tabel ini menunjukkan sisa kemungkinan setelah petunjuk ke-1, ke-2, dan seterusnya (angka yang tertulis adalah posisi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 |\n|---|---|---|---|---|---|\n| Eka | semua | Sel, Rab, Kam, Jum | Sel, Rab, Jum | Sel, Rab, Jum | Sel |\n| Kiki | semua | Sel, Rab, Kam, Jum | Kam | Kam | Kam |\n| Gita | semua | Sel, Rab, Kam, Jum | Sel, Rab, Jum | Sel, Rab, Jum | Jum |\n| Ani | semua | Sen | Sen | Sen | Sen |\n| Budi | semua | Sel, Rab, Kam, Jum | Sel, Rab, Jum | Rab, Jum | Rab |\n\nSetelah semua petunjuk, Budi hanya bisa berada di **hari Rabu**.\n\n> **Trik cepat:** kerjakan petunjuk yang menyebut posisi pasti lebih dulu, lalu petunjuk yang paling mengikat (tepat di sebelah, berdampingan), dan terakhir yang longgar (tidak bersebelahan, lebih kiri atau lebih depan). Coret kemungkinan di tabel setiap kali ada petunjuk baru."
+ },
+ {
+  "id": "tiu-analitis-010",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Enam orang duduk mengelilingi sebuah meja bundar dengan enam kursi bernomor 1 sampai 6 yang disusun searah jarum jam (kursi 6 bersebelahan dengan kursi 1). Nama keenamnya adalah Dedi, Fajar, Citra, Lina, Ani, dan Kiki.\n\n1. Ani duduk di kursi nomor 5.\n2. Fajar dan Ani tidak duduk bersebelahan.\n3. Fajar dan Citra duduk bersebelahan.\n4. Citra duduk tepat setelah Lina searah jarum jam.\n5. Dedi dan Kiki duduk bersebelahan.\n\nCitra duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 1"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 5"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 4"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** catat kursi yang masih mungkin untuk tiap orang, lalu persempit dengan setiap petunjuk (angka = nomor kursi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 | Petunjuk 5 |\n|---|---|---|---|---|---|---|\n| Dedi | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 3, 4, 6 | 3, 4 |\n| Fajar | semua | 1, 2, 3, 4, 6 | 1, 2, 3 | 1, 2, 3 | 2, 3 | 2 |\n| Citra | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2 | 1 |\n| Lina | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 6 | 6 |\n| Ani | semua | 5 | 5 | 5 | 5 | 5 |\n| Kiki | semua | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 1, 2, 3, 4, 6 | 3, 4, 6 | 3, 4 |\n\nCitra hanya bisa duduk di **kursi nomor 1**.\n\n> **Trik cepat:** pada meja bundar, kunci dulu satu orang di kursi tertentu supaya putarannya tidak ambigu. Kursi yang berhadapan selalu berselisih 3 nomor (1 dengan 4, 2 dengan 5, 3 dengan 6), dan kursi 6 bersebelahan dengan kursi 1."
+ },
+ {
+  "id": "tiu-analitis-011",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Enam orang duduk mengelilingi sebuah meja bundar dengan enam kursi bernomor 1 sampai 6 yang disusun searah jarum jam (kursi 6 bersebelahan dengan kursi 1). Nama keenamnya adalah Citra, Joko, Hadi, Eka, Nanda, dan Ani.\n\n1. Hadi duduk di kursi nomor 3.\n2. Citra duduk di kursi nomor 6.\n3. Citra duduk tepat setelah Ani searah jarum jam.\n4. Hadi dan Nanda tidak duduk bersebelahan.\n\nNanda duduk di kursi nomor ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kursi nomor 2"
+   },
+   {
+    "key": "B",
+    "text": "Kursi nomor 3"
+   },
+   {
+    "key": "C",
+    "text": "Kursi nomor 5"
+   },
+   {
+    "key": "D",
+    "text": "Kursi nomor 1"
+   },
+   {
+    "key": "E",
+    "text": "Kursi nomor 4"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** catat kursi yang masih mungkin untuk tiap orang, lalu persempit dengan setiap petunjuk (angka = nomor kursi yang masih mungkin).\n\n| Orang | Awal | Petunjuk 1 | Petunjuk 2 | Petunjuk 3 | Petunjuk 4 |\n|---|---|---|---|---|---|\n| Citra | semua | 1, 2, 4, 5, 6 | 6 | 6 | 6 |\n| Joko | semua | 1, 2, 4, 5, 6 | 1, 2, 4, 5 | 1, 2, 4 | 2, 4 |\n| Hadi | semua | 3 | 3 | 3 | 3 |\n| Eka | semua | 1, 2, 4, 5, 6 | 1, 2, 4, 5 | 1, 2, 4 | 2, 4 |\n| Nanda | semua | 1, 2, 4, 5, 6 | 1, 2, 4, 5 | 1, 2, 4 | 1 |\n| Ani | semua | 1, 2, 4, 5, 6 | 1, 2, 4, 5 | 5 | 5 |\n\nNanda hanya bisa duduk di **kursi nomor 1**.\n\n> **Trik cepat:** pada meja bundar, kunci dulu satu orang di kursi tertentu supaya putarannya tidak ambigu. Kursi yang berhadapan selalu berselisih 3 nomor (1 dengan 4, 2 dengan 5, 3 dengan 6), dan kursi 6 bersebelahan dengan kursi 1."
+ },
+ {
+  "id": "tiu-analitis-012",
+  "subtest": "TIU",
+  "kategori": "Analitis",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan informasi berikut.\n\n1. Dua hari lalu bukan hari Rabu atau Minggu.\n2. Lusa bukan hari Senin, Selasa, atau Kamis.\n3. Kemarin bukan hari Selasa, Jumat, atau Minggu.\n\nHari ini adalah hari ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sabtu"
+   },
+   {
+    "key": "B",
+    "text": "Kamis"
+   },
+   {
+    "key": "C",
+    "text": "Minggu"
+   },
+   {
+    "key": "D",
+    "text": "Selasa"
+   },
+   {
+    "key": "E",
+    "text": "Jumat"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** ubah setiap pernyataan menjadi larangan untuk *hari ini*, lalu coret dari daftar tujuh hari.\n\n| Pernyataan | Akibatnya untuk hari ini |\n|---|---|\n| Awal | semua hari |\n| Dua hari lalu bukan Rabu atau Minggu | hari ini bukan Selasa, Jumat. Sisa: Senin, Rabu, Kamis, Sabtu, Minggu |\n| Lusa bukan Senin/Selasa/Kamis | hari ini bukan Selasa, Sabtu, Minggu. Sisa: Senin, Rabu, Kamis |\n| Kemarin bukan Selasa/Jumat/Minggu | hari ini bukan Senin, Rabu, Sabtu. Sisa: Kamis |\n\nSisa satu hari: **Kamis**.\n\n> **Trik cepat:** *kemarin bukan Senin* berarti hari ini bukan Selasa (geser maju satu hari), *besok bukan Selasa* berarti hari ini bukan Senin (geser mundur satu hari). Geser dulu semuanya ke acuan yang sama (hari ini), baru coret."
+ }
+]

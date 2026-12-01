@@ -3,7 +3,7 @@ import { notFound, redirect } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { MAX_SCORE, PASSING, SUBTESTS, SUBTEST_LABEL } from '@/lib/exam';
+import { MAX_SCORE, PASSING, QUOTA, SUBTESTS, SUBTEST_LABEL } from '@/lib/exam';
 import { finalizeAttempt } from '@/lib/finalize';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { createClient } from '@/lib/supabase/server';
@@ -42,6 +42,7 @@ export default async function HasilPage({ params }: { params: { id: string } }) 
     TKP: attempt.score_tkp ?? 0,
   };
   const failed = SUBTESTS.filter((s) => scoreOf[s] < PASSING[s]);
+  const incomplete = SUBTESTS.filter((s) => all.filter((r) => r.subtest === s).length < QUOTA[s]);
   const maxTotal = MAX_SCORE.TWK + MAX_SCORE.TIU + MAX_SCORE.TKP;
   const minutes =
     attempt.finished_at ? Math.max(1, Math.round((Date.parse(attempt.finished_at) - Date.parse(attempt.started_at)) / 60000)) : null;
@@ -72,6 +73,13 @@ export default async function HasilPage({ params }: { params: { id: string } }) 
           </p>
         </CardContent>
       </Card>
+
+      {incomplete.length > 0 && (
+        <p role="note" className="mt-4 rounded-md border border-warning/60 bg-warning/15 px-4 py-3 text-sm">
+          Bank soal {incomplete.join(', ')} belum lengkap, sehingga sesi ini memuat kurang dari susunan SKD penuh untuk subtes tersebut. Nilai dan status lolos
+          belum mencerminkan SKD sebenarnya sampai bank soalnya terisi.
+        </p>
+      )}
 
       <h2 className="mb-3 mt-8 text-lg font-bold">Rincian per subtes</h2>
       <div className="grid gap-3 sm:grid-cols-3">
@@ -115,6 +123,9 @@ export default async function HasilPage({ params }: { params: { id: string } }) 
                 <p className={cn('text-sm', ok ? 'text-success' : 'text-danger')}>
                   {ok ? `Lebih ${diff} poin dari batas` : `Kurang ${diff} poin dari batas`}
                 </p>
+                {group.length < QUOTA[st] && (
+                  <p className="mt-2 text-xs text-warning-foreground/80">Hanya {group.length} dari {QUOTA[st]} soal tersedia.</p>
+                )}
                 <p className="mt-2 text-sm text-muted-foreground">
                   {st === 'TKP'
                     ? `${answered} dari ${group.length} soal dijawab`

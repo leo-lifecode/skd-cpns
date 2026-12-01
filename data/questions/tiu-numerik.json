@@ -1,0 +1,1982 @@
+[
+ {
+  "id": "tiu-deret-001",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 35, 72, 133, 224, 351, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "520"
+   },
+   {
+    "key": "B",
+    "text": "351"
+   },
+   {
+    "key": "C",
+    "text": "519"
+   },
+   {
+    "key": "D",
+    "text": "521"
+   },
+   {
+    "key": "E",
+    "text": "737"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Suku-sukunya dekat dengan bilangan kubik, jadi bandingkan dengan n³.\n\n| n | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|\n| n³ | 27 | 64 | 125 | 216 | 343 | 512 |\n| Suku | 35 | 72 | 133 | 224 | 351 | **520** |\n\n2. Setiap suku = n³ + 8. Untuk n = 8: 512 + 8 = **520**.\n\n> **Trik cepat:** hafalkan kubik 1 sampai 10. Begitu melihat angka seperti ini, bandingkan dulu dengan daftar itu sebelum menghitung selisih."
+ },
+ {
+  "id": "tiu-deret-002",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 4, 5, 9, 14, 23, 37, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "60"
+   },
+   {
+    "key": "B",
+    "text": "74"
+   },
+   {
+    "key": "C",
+    "text": "51"
+   },
+   {
+    "key": "D",
+    "text": "61"
+   },
+   {
+    "key": "E",
+    "text": "59"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Selisihnya tidak beraturan, jadi coba jumlahkan dua suku berurutan.\n\n- 4 + 5 = 9\n- 5 + 9 = 14\n- 9 + 14 = 23\n- 14 + 23 = 37\n\n2. Tiap suku ternyata jumlah dua suku sebelumnya. Suku berikutnya = 23 + 37 = **60**.\n\n> **Trik cepat:** kalau tiga suku pertama memenuhi suku3 = suku1 + suku2, curigai pola Fibonacci. Cukup uji satu atau dua suku lagi."
+ },
+ {
+  "id": "tiu-deret-003",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 10, 11, 13, 16, 20, 25, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "29"
+   },
+   {
+    "key": "B",
+    "text": "33"
+   },
+   {
+    "key": "C",
+    "text": "31"
+   },
+   {
+    "key": "D",
+    "text": "32"
+   },
+   {
+    "key": "E",
+    "text": "30"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Hitung selisih antarsuku. Ternyata selisihnya tidak tetap, tetapi berubah.\n2. Hitung lagi selisih dari selisih itu.\n\n| Suku | 10 | 11 | 13 | 16 | 20 | 25 | ? |\n|---|---|---|---|---|---|---|---|\n| Naik |  | 1 | 2 | 3 | 4 | 5 | **6** |\n| Naik lagi |  |  | 1 | 1 | 1 | 1 | **1** |\n\n3. Selisih tingkat dua selalu 1, jadi selisih berikutnya = 5 + 1 = 6.\n4. Suku berikutnya = 25 + 6 = **31**.\n\n> **Trik cepat:** kalau selisihnya berubah dengan teratur, jangan berhenti di satu tingkat. Hitung selisih dari selisih sampai ketemu angka yang tetap."
+ },
+ {
+  "id": "tiu-deret-004",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 30, 41, 52, 63, 74, 85, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "95"
+   },
+   {
+    "key": "B",
+    "text": "96"
+   },
+   {
+    "key": "C",
+    "text": "85"
+   },
+   {
+    "key": "D",
+    "text": "97"
+   },
+   {
+    "key": "E",
+    "text": "107"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Hitung selisih tiap dua suku yang berdekatan.\n\n| Suku | 30 | 41 | 52 | 63 | 74 | 85 | ? |\n|---|---|---|---|---|---|---|---|\n| Selisih |  | +11 | +11 | +11 | +11 | +11 | **+11** |\n\n2. Selisihnya selalu +11, jadi ini deret aritmetika (naik atau turun dengan angka tetap).\n3. Suku berikutnya = 85 + 11 = **96**.\n\n> **Trik cepat:** kalau dua selisih pertama sama, langsung percaya pola tetap. Kamu bahkan bisa melompat: suku ke-7 = 30 + 6 × (11) = 96."
+ },
+ {
+  "id": "tiu-deret-005",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 11, 10, 15, 14, 19, 18, 23, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "18"
+   },
+   {
+    "key": "B",
+    "text": "22"
+   },
+   {
+    "key": "C",
+    "text": "26"
+   },
+   {
+    "key": "D",
+    "text": "28"
+   },
+   {
+    "key": "E",
+    "text": "27"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Angkanya tidak punya pola tunggal, jadi pisahkan suku di posisi ganjil dan genap.\n\n| Deret | Suku-sukunya | Selisih |\n|---|---|---|\n| Posisi ganjil (ke-1, 3, 5, 7) | 11, 15, 19, 23 | +4 |\n| Posisi genap (ke-2, 4, 6, 8) | 10, 14, 18, **?** | +4 |\n\n2. Suku ke-8 berada di posisi genap, sehingga mengikuti deret genap: 18 + 4 = **22**.\n\n> **Trik cepat:** kalau angka naik-turun bergantian atau selisihnya acak-acakan, langsung coba pisahkan dua deret yang berselang-seling."
+ },
+ {
+  "id": "tiu-deret-006",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 3, 4, 8, 9, 18, 19, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "37"
+   },
+   {
+    "key": "B",
+    "text": "20"
+   },
+   {
+    "key": "C",
+    "text": "39"
+   },
+   {
+    "key": "D",
+    "text": "21"
+   },
+   {
+    "key": "E",
+    "text": "38"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Selisihnya tidak tetap dan rasionya juga tidak tetap, jadi coba dua operasi yang bergantian.\n\n- 3 + 1 = 4\n- 4 × 2 = 8\n- 8 + 1 = 9\n- 9 × 2 = 18\n- 18 + 1 = 19\n\n2. Polanya bergantian: kali 2, lalu tambah 1 (atau sebaliknya). Operasi berikutnya adalah × 2.\n3. 19 × 2 = **38**.\n\n> **Trik cepat:** kalau ada perkalian dan penambahan yang bergantian, tuliskan operasi di antara dua suku. Dua operasi pertama biasanya cukup untuk menebak pola."
+ },
+ {
+  "id": "tiu-deret-007",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 12, 57, 18, 52, 24, 47, 30, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "42"
+   },
+   {
+    "key": "B",
+    "text": "36"
+   },
+   {
+    "key": "C",
+    "text": "13"
+   },
+   {
+    "key": "D",
+    "text": "37"
+   },
+   {
+    "key": "E",
+    "text": "47"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Angkanya tidak punya pola tunggal, jadi pisahkan suku di posisi ganjil dan genap.\n\n| Deret | Suku-sukunya | Selisih |\n|---|---|---|\n| Posisi ganjil (ke-1, 3, 5, 7) | 12, 18, 24, 30 | +6 |\n| Posisi genap (ke-2, 4, 6, 8) | 57, 52, 47, **?** | −5 |\n\n2. Suku ke-8 berada di posisi genap, sehingga mengikuti deret genap: 47 − 5 = **42**.\n\n> **Trik cepat:** kalau angka naik-turun bergantian atau selisihnya acak-acakan, langsung coba pisahkan dua deret yang berselang-seling."
+ },
+ {
+  "id": "tiu-deret-008",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 5, 15, 45, 135, 405, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1620"
+   },
+   {
+    "key": "B",
+    "text": "1218"
+   },
+   {
+    "key": "C",
+    "text": "1215"
+   },
+   {
+    "key": "D",
+    "text": "1212"
+   },
+   {
+    "key": "E",
+    "text": "675"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Angkanya naik cepat, jadi coba bagi tiap suku dengan suku sebelumnya.\n\n| Suku | 5 | 15 | 45 | 135 | 405 | ? |\n|---|---|---|---|---|---|---|\n| Dibagi suku sebelumnya |  | 3 | 3 | 3 | 3 | **3** |\n\n2. Hasil baginya selalu 3, artinya deret ini dikalikan 3 terus-menerus (deret geometri).\n3. Suku berikutnya = 405 × 3 = **1215**.\n\n> **Trik cepat:** kalau selisih antarsuku ikut membesar sangat cepat (mis. 4, 12, 36, ...), curigai perkalian, bukan penjumlahan."
+ },
+ {
+  "id": "tiu-deret-009",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 4, 10, 16, 22, 28, 34, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "34"
+   },
+   {
+    "key": "B",
+    "text": "41"
+   },
+   {
+    "key": "C",
+    "text": "39"
+   },
+   {
+    "key": "D",
+    "text": "40"
+   },
+   {
+    "key": "E",
+    "text": "46"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Hitung selisih tiap dua suku yang berdekatan.\n\n| Suku | 4 | 10 | 16 | 22 | 28 | 34 | ? |\n|---|---|---|---|---|---|---|---|\n| Selisih |  | +6 | +6 | +6 | +6 | +6 | **+6** |\n\n2. Selisihnya selalu +6, jadi ini deret aritmetika (naik atau turun dengan angka tetap).\n3. Suku berikutnya = 34 + 6 = **40**.\n\n> **Trik cepat:** kalau dua selisih pertama sama, langsung percaya pola tetap. Kamu bahkan bisa melompat: suku ke-7 = 4 + 6 × (6) = 40."
+ },
+ {
+  "id": "tiu-deret-010",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 11, 18, 27, 38, 51, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "67"
+   },
+   {
+    "key": "B",
+    "text": "65"
+   },
+   {
+    "key": "C",
+    "text": "83"
+   },
+   {
+    "key": "D",
+    "text": "51"
+   },
+   {
+    "key": "E",
+    "text": "66"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Suku-sukunya dekat dengan bilangan kuadrat, jadi bandingkan dengan n².\n\n| n | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|\n| n² | 9 | 16 | 25 | 36 | 49 | 64 |\n| Suku | 11 | 18 | 27 | 38 | 51 | **66** |\n\n2. Setiap suku = n² + 2. Untuk n = 8: 64 + 2 = **66**.\n\n> **Trik cepat:** hafalkan kuadrat 1 sampai 15. Begitu melihat angka seperti ini, bandingkan dulu dengan daftar itu sebelum menghitung selisih."
+ },
+ {
+  "id": "tiu-deret-011",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 1, 2, 3, 5, 8, 13, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "21"
+   },
+   {
+    "key": "B",
+    "text": "18"
+   },
+   {
+    "key": "C",
+    "text": "20"
+   },
+   {
+    "key": "D",
+    "text": "22"
+   },
+   {
+    "key": "E",
+    "text": "26"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Selisihnya tidak beraturan, jadi coba jumlahkan dua suku berurutan.\n\n- 1 + 2 = 3\n- 2 + 3 = 5\n- 3 + 5 = 8\n- 5 + 8 = 13\n\n2. Tiap suku ternyata jumlah dua suku sebelumnya. Suku berikutnya = 8 + 13 = **21**.\n\n> **Trik cepat:** kalau tiga suku pertama memenuhi suku3 = suku1 + suku2, curigai pola Fibonacci. Cukup uji satu atau dua suku lagi."
+ },
+ {
+  "id": "tiu-deret-012",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 3, 9, 27, 81, 243, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "726"
+   },
+   {
+    "key": "B",
+    "text": "405"
+   },
+   {
+    "key": "C",
+    "text": "972"
+   },
+   {
+    "key": "D",
+    "text": "729"
+   },
+   {
+    "key": "E",
+    "text": "732"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Angkanya naik cepat, jadi coba bagi tiap suku dengan suku sebelumnya.\n\n| Suku | 3 | 9 | 27 | 81 | 243 | ? |\n|---|---|---|---|---|---|---|\n| Dibagi suku sebelumnya |  | 3 | 3 | 3 | 3 | **3** |\n\n2. Hasil baginya selalu 3, artinya deret ini dikalikan 3 terus-menerus (deret geometri).\n3. Suku berikutnya = 243 × 3 = **729**.\n\n> **Trik cepat:** kalau selisih antarsuku ikut membesar sangat cepat (mis. 4, 12, 36, ...), curigai perkalian, bukan penjumlahan."
+ },
+ {
+  "id": "tiu-deret-013",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 2, 4, 10, 20, 34, 52, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "70"
+   },
+   {
+    "key": "B",
+    "text": "73"
+   },
+   {
+    "key": "C",
+    "text": "74"
+   },
+   {
+    "key": "D",
+    "text": "75"
+   },
+   {
+    "key": "E",
+    "text": "78"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Hitung selisih antarsuku. Ternyata selisihnya tidak tetap, tetapi berubah.\n2. Hitung lagi selisih dari selisih itu.\n\n| Suku | 2 | 4 | 10 | 20 | 34 | 52 | ? |\n|---|---|---|---|---|---|---|---|\n| Naik |  | 2 | 6 | 10 | 14 | 18 | **22** |\n| Naik lagi |  |  | 4 | 4 | 4 | 4 | **4** |\n\n3. Selisih tingkat dua selalu 4, jadi selisih berikutnya = 18 + 4 = 22.\n4. Suku berikutnya = 52 + 22 = **74**.\n\n> **Trik cepat:** kalau selisihnya berubah dengan teratur, jangan berhenti di satu tingkat. Hitung selisih dari selisih sampai ketemu angka yang tetap."
+ },
+ {
+  "id": "tiu-deret-014",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 3, 51, 5, 49, 7, 47, 9, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "43"
+   },
+   {
+    "key": "B",
+    "text": "45"
+   },
+   {
+    "key": "C",
+    "text": "47"
+   },
+   {
+    "key": "D",
+    "text": "48"
+   },
+   {
+    "key": "E",
+    "text": "11"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Angkanya tidak punya pola tunggal, jadi pisahkan suku di posisi ganjil dan genap.\n\n| Deret | Suku-sukunya | Selisih |\n|---|---|---|\n| Posisi ganjil (ke-1, 3, 5, 7) | 3, 5, 7, 9 | +2 |\n| Posisi genap (ke-2, 4, 6, 8) | 51, 49, 47, **?** | −2 |\n\n2. Suku ke-8 berada di posisi genap, sehingga mengikuti deret genap: 47 − 2 = **45**.\n\n> **Trik cepat:** kalau angka naik-turun bergantian atau selisihnya acak-acakan, langsung coba pisahkan dua deret yang berselang-seling."
+ },
+ {
+  "id": "tiu-deret-015",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 10, 16, 28, 46, 70, 100, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "142"
+   },
+   {
+    "key": "B",
+    "text": "135"
+   },
+   {
+    "key": "C",
+    "text": "130"
+   },
+   {
+    "key": "D",
+    "text": "136"
+   },
+   {
+    "key": "E",
+    "text": "137"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Hitung selisih antarsuku. Ternyata selisihnya tidak tetap, tetapi berubah.\n2. Hitung lagi selisih dari selisih itu.\n\n| Suku | 10 | 16 | 28 | 46 | 70 | 100 | ? |\n|---|---|---|---|---|---|---|---|\n| Naik |  | 6 | 12 | 18 | 24 | 30 | **36** |\n| Naik lagi |  |  | 6 | 6 | 6 | 6 | **6** |\n\n3. Selisih tingkat dua selalu 6, jadi selisih berikutnya = 30 + 6 = 36.\n4. Suku berikutnya = 100 + 36 = **136**.\n\n> **Trik cepat:** kalau selisihnya berubah dengan teratur, jangan berhenti di satu tingkat. Hitung selisih dari selisih sampai ketemu angka yang tetap."
+ },
+ {
+  "id": "tiu-deret-016",
+  "subtest": "TIU",
+  "kategori": "Deret angka",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tentukan angka berikutnya dari deret berikut: 1, 2, 9, 18, 25, 50, ...",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "107"
+   },
+   {
+    "key": "B",
+    "text": "58"
+   },
+   {
+    "key": "C",
+    "text": "57"
+   },
+   {
+    "key": "D",
+    "text": "56"
+   },
+   {
+    "key": "E",
+    "text": "100"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Selisihnya tidak tetap dan rasionya juga tidak tetap, jadi coba dua operasi yang bergantian.\n\n- 1 × 2 = 2\n- 2 + 7 = 9\n- 9 × 2 = 18\n- 18 + 7 = 25\n- 25 × 2 = 50\n\n2. Polanya bergantian: kali 2, lalu tambah 7 (atau sebaliknya). Operasi berikutnya adalah + 7.\n3. 50 + 7 = **57**.\n\n> **Trik cepat:** kalau ada perkalian dan penambahan yang bergantian, tuliskan operasi di antara dua suku. Dua operasi pertama biasanya cukup untuk menebak pola."
+ },
+ {
+  "id": "tiu-hitung-001",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 75% dari 240 − 15% dari 240 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "0"
+   },
+   {
+    "key": "B",
+    "text": "154"
+   },
+   {
+    "key": "C",
+    "text": "134"
+   },
+   {
+    "key": "D",
+    "text": "216"
+   },
+   {
+    "key": "E",
+    "text": "144"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Hitung masing-masing persen dulu, lalu gabungkan.\n\n| Bagian | Cara cepat (10% = geser koma, 5% = setengahnya) | Hasil |\n|---|---|---|\n| 75% dari 240 | 75% = 7 × 10% + 5% → 7 × 24 + 12 = 180 | 180 |\n| 15% dari 240 | 15% = 1 × 10% + 5% → 1 × 24 + 12 = 36 | 36 |\n\n2. 180 − 36 = **144**.\n\n> **Trik cepat:** 10% dari suatu bilangan cukup menggeser koma satu angka ke kiri. 5% adalah setengah dari 10%, dan 1% menggeser dua angka. Semua persen kelipatan 5 bisa dirakit dari dua potongan itu."
+ },
+ {
+  "id": "tiu-hitung-002",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Hasil dari 28 × (6 + 5) − 27 ÷ 3 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "164"
+   },
+   {
+    "key": "B",
+    "text": "309"
+   },
+   {
+    "key": "C",
+    "text": "93,67"
+   },
+   {
+    "key": "D",
+    "text": "299"
+   },
+   {
+    "key": "E",
+    "text": "289"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** ikuti urutan operasi.\n\n| Tahap | Hitungan | Hasil |\n|---|---|---|\n| Kurung dulu | 6 + 5 | 11 |\n| Kali dan bagi (dari kiri) | 28 × 11 dan 27 ÷ 3 | 308 dan 9 |\n| Kurangi | 308 − 9 | **299** |\n\n> **Trik cepat:** urutannya kurung, lalu × dan ÷ dari kiri ke kanan, baru + dan −. Kesalahan paling umum adalah menghitung dari kiri ke kanan tanpa memedulikan urutan itu."
+ },
+ {
+  "id": "tiu-hitung-003",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 98 × 14 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1372"
+   },
+   {
+    "key": "B",
+    "text": "1362"
+   },
+   {
+    "key": "C",
+    "text": "1398"
+   },
+   {
+    "key": "D",
+    "text": "1386"
+   },
+   {
+    "key": "E",
+    "text": "1382"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Ubah 98 | 100 − 2 |  |\n| Kalikan 100 dulu | 100 × 14 | 1400 |\n| Kurangi 2 × 14 | 2 × 14 | 28 |\n| Selisihnya | 1400 − 28 | **1372** |\n\n> **Trik cepat:** bilangan dekat 100 lebih mudah dikerjakan sebagai (100 − selisih). Jadi 98 × 14 = (100 × 14) − (2 × 14) = 1372. Cara yang sama berlaku untuk 99, 98, bahkan 101 atau 102 (tinggal ditambah)."
+ },
+ {
+  "id": "tiu-hitung-004",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 46 × 11 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "516"
+   },
+   {
+    "key": "B",
+    "text": "517"
+   },
+   {
+    "key": "C",
+    "text": "506"
+   },
+   {
+    "key": "D",
+    "text": "496"
+   },
+   {
+    "key": "E",
+    "text": "4106"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n\n| Angka depan | Jumlah dua angka | Angka belakang |\n|---|---|---|\n| 4 | 4 + 6 = 10 | 6 |\n\nJumlah dua angka = 10 lebih dari 9, jadi angka 1-nya dibawa ke depan: 4+1 = 5, tulis 0, lalu 6. Hasil: 506.\n\n> **Trik cepat:** untuk bilangan dua angka × 11, pisahkan kedua angkanya lalu selipkan jumlahnya di tengah. Kalau jumlahnya 10 atau lebih, bawa angka puluhannya ke angka depan."
+ },
+ {
+  "id": "tiu-hitung-005",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 72 × 25 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1825"
+   },
+   {
+    "key": "B",
+    "text": "3600"
+   },
+   {
+    "key": "C",
+    "text": "1800"
+   },
+   {
+    "key": "D",
+    "text": "1900"
+   },
+   {
+    "key": "E",
+    "text": "1775"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Bagi 72 dengan 4 | 72 ÷ 4 | 18 |\n| Kalikan 100 | 18 × 100 | **1800** |\n\n> **Trik cepat:** 25 = 100 ÷ 4. Jadi mengalikan dengan 25 sama dengan membagi 4 lalu mengalikan 100. Cara serupa: × 5 = bagi 2 lalu × 10, dan × 50 = bagi 2 lalu × 100."
+ },
+ {
+  "id": "tiu-hitung-006",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Hasil dari 24 + 8 × 6 − 35 ÷ 5 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "31,4"
+   },
+   {
+    "key": "B",
+    "text": "75"
+   },
+   {
+    "key": "C",
+    "text": "65"
+   },
+   {
+    "key": "D",
+    "text": "55"
+   },
+   {
+    "key": "E",
+    "text": "185"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** ikuti urutan operasi.\n\n| Tahap | Hitungan | Hasil |\n|---|---|---|\n| Kali dan bagi dulu | 8 × 6 dan 35 ÷ 5 | 48 dan 7 |\n| Lalu tambah dan kurang | 24 + 48 − 7 | **65** |\n\n> **Trik cepat:** urutannya kurung, lalu × dan ÷ dari kiri ke kanan, baru + dan −. Kesalahan paling umum adalah menghitung dari kiri ke kanan tanpa memedulikan urutan itu."
+ },
+ {
+  "id": "tiu-hitung-007",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 30% dari 200 + 35% dari 360 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "176"
+   },
+   {
+    "key": "B",
+    "text": "196"
+   },
+   {
+    "key": "C",
+    "text": "186"
+   },
+   {
+    "key": "D",
+    "text": "-66"
+   },
+   {
+    "key": "E",
+    "text": "364"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Hitung masing-masing persen dulu, lalu gabungkan.\n\n| Bagian | Cara cepat (10% = geser koma, 5% = setengahnya) | Hasil |\n|---|---|---|\n| 30% dari 200 | 30% = 3 × 10% → 3 × 20 = 60 | 60 |\n| 35% dari 360 | 35% = 3 × 10% + 5% → 3 × 36 + 18 = 126 | 126 |\n\n2. 60 + 126 = **186**.\n\n> **Trik cepat:** 10% dari suatu bilangan cukup menggeser koma satu angka ke kiri. 5% adalah setengah dari 10%, dan 1% menggeser dua angka. Semua persen kelipatan 5 bisa dirakit dari dua potongan itu."
+ },
+ {
+  "id": "tiu-hitung-008",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Hasil dari 2/3 + 3/12 − 2/6 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1/2"
+   },
+   {
+    "key": "B",
+    "text": "1/3"
+   },
+   {
+    "key": "C",
+    "text": "7/12"
+   },
+   {
+    "key": "D",
+    "text": "2/3"
+   },
+   {
+    "key": "E",
+    "text": "3/4"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Samakan penyebut dengan KPK dari 3, 12, 6, yaitu 12.\n\n| Pecahan | Disamakan penyebutnya (KPK = 12) | Menjadi |\n|---|---|---|\n| + 2/3 | 12 ÷ 3 = 4, lalu 2 × 4 | 8/12 |\n| + 3/12 | 12 ÷ 12 = 1, lalu 3 × 1 | 3/12 |\n| − 2/6 | 12 ÷ 6 = 2, lalu 2 × 2 | 4/12 |\n\n2. Jumlahkan pembilangnya: 8 + 3 − 4 = 7, jadi hasilnya 7/12.\n3. Sederhanakan: **7/12**.\n\n> **Trik cepat:** mulai dari penyebut terbesar. Kelipatannya sering sudah mencakup penyebut yang lain (12 habis dibagi 2, 3, 4, dan 6), jadi KPK langsung ketemu tanpa faktorisasi."
+ },
+ {
+  "id": "tiu-hitung-009",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 65² adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "4275"
+   },
+   {
+    "key": "B",
+    "text": "3625"
+   },
+   {
+    "key": "C",
+    "text": "4125"
+   },
+   {
+    "key": "D",
+    "text": "4325"
+   },
+   {
+    "key": "E",
+    "text": "4225"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Angka puluhan | 6 | 6 |\n| Kalikan dengan angka berikutnya | 6 × 7 | 42 |\n| Tulis 25 di belakangnya | 42 lalu 25 | **4225** |\n\n> **Trik cepat:** bilangan berakhiran 5 dikuadratkan dengan rumus (puluhan × (puluhan + 1)) lalu tempelkan 25. Untuk 65²: 6 × 7 = 42, tempel 25 menjadi 4225. Cek: 65 × 65 = 4225."
+ },
+ {
+  "id": "tiu-hitung-010",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Hasil dari √729 + ∛343 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "33"
+   },
+   {
+    "key": "B",
+    "text": "35"
+   },
+   {
+    "key": "C",
+    "text": "30"
+   },
+   {
+    "key": "D",
+    "text": "44"
+   },
+   {
+    "key": "E",
+    "text": "34"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Cari √729. 20² = 400 dan 30² = 900, jadi akarnya di antara 20 dan 30, puluhannya 2.\n2. 729 berakhiran 9, sehingga angka terakhir akarnya 3 atau 7.\n\n| Angka terakhir bilangan kuadrat | Angka terakhir akarnya |\n|---|---|\n| 1 | 1 atau 9 |\n| 4 | 2 atau 8 |\n| 5 | 5 |\n| 6 | 4 atau 6 |\n| 9 | 3 atau 7 |\n| 0 | 0 |\n\n3. Tentukan dengan pembanding 25² = 625. 729 > 625, jadi pilih yang lebih besar: 27. Jadi √729 = 27.\n4. ∛343 = 7 karena 7³ = 343.\n5. Jumlah: 27 + 7 = **34**.\n\n> **Trik cepat:** akar kuadrat bilangan 3 atau 4 angka bisa ditebak dari dua hal, yaitu puluhan (apit dengan kuadrat kelipatan 10) dan satuan (lihat angka terakhir). Hafalkan juga kubik 1 sampai 10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1.000."
+ },
+ {
+  "id": "tiu-hitung-011",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Hasil dari 25% dari 60 + 75% dari 120 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "-75"
+   },
+   {
+    "key": "B",
+    "text": "115"
+   },
+   {
+    "key": "C",
+    "text": "95"
+   },
+   {
+    "key": "D",
+    "text": "180"
+   },
+   {
+    "key": "E",
+    "text": "105"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Hitung masing-masing persen dulu, lalu gabungkan.\n\n| Bagian | Cara cepat (10% = geser koma, 5% = setengahnya) | Hasil |\n|---|---|---|\n| 25% dari 60 | 25% = 2 × 10% + 5% → 2 × 6 + 3 = 15 | 15 |\n| 75% dari 120 | 75% = 7 × 10% + 5% → 7 × 12 + 6 = 90 | 90 |\n\n2. 15 + 90 = **105**.\n\n> **Trik cepat:** 10% dari suatu bilangan cukup menggeser koma satu angka ke kiri. 5% adalah setengah dari 10%, dan 1% menggeser dua angka. Semua persen kelipatan 5 bisa dirakit dari dua potongan itu."
+ },
+ {
+  "id": "tiu-hitung-012",
+  "subtest": "TIU",
+  "kategori": "Berhitung",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Hasil dari 3/4 + 1/3 − 2/12 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1"
+   },
+   {
+    "key": "B",
+    "text": "5/6"
+   },
+   {
+    "key": "C",
+    "text": "11/6"
+   },
+   {
+    "key": "D",
+    "text": "13/12"
+   },
+   {
+    "key": "E",
+    "text": "11/12"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Samakan penyebut dengan KPK dari 4, 3, 12, yaitu 12.\n\n| Pecahan | Disamakan penyebutnya (KPK = 12) | Menjadi |\n|---|---|---|\n| + 3/4 | 12 ÷ 4 = 3, lalu 3 × 3 | 9/12 |\n| + 1/3 | 12 ÷ 3 = 4, lalu 1 × 4 | 4/12 |\n| − 2/12 | 12 ÷ 12 = 1, lalu 2 × 1 | 2/12 |\n\n2. Jumlahkan pembilangnya: 9 + 4 − 2 = 11, jadi hasilnya 11/12.\n3. Sederhanakan: **11/12**.\n\n> **Trik cepat:** mulai dari penyebut terbesar. Kelipatannya sering sudah mencakup penyebut yang lain (12 habis dibagi 2, 3, 4, dan 6), jadi KPK langsung ketemu tanpa faktorisasi."
+ },
+ {
+  "id": "tiu-kuant-001",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan data berikut.\n\n- P = 20% dari 250\n- Q = 3⁴\n- R = 0,45 × 200\n\nUrutan dari yang terbesar ke yang terkecil adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P > R > Q"
+   },
+   {
+    "key": "B",
+    "text": "Q > R > P"
+   },
+   {
+    "key": "C",
+    "text": "P > Q > R"
+   },
+   {
+    "key": "D",
+    "text": "Q > P > R"
+   },
+   {
+    "key": "E",
+    "text": "R > Q > P"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Ubah tiap data menjadi bentuk yang mudah dibandingkan.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 20% dari 250 | 20/100 × 250 | **50** |\n| Q = 3⁴ | 3⁴ = 3 × 3 × 3 × 3 = 81 | **81** |\n| R = 0,45 × 200 | 0,45 × 200 | **90** |\n\n2. Urutkan dari yang terbesar: R > Q > P.\n\n> **Trik cepat:** Untuk bilangan berpangkat, hitung nilainya langsung lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-002",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan dua nilai berikut.\n\n- P = 10% dari 300\n- Q = 1,5 × 20\n\nPernyataan yang benar mengenai P dan Q adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P lebih besar dari Q"
+   },
+   {
+    "key": "B",
+    "text": "P lebih kecil dari Q"
+   },
+   {
+    "key": "C",
+    "text": "Selisih P dan Q adalah 1"
+   },
+   {
+    "key": "D",
+    "text": "P sama dengan Q"
+   },
+   {
+    "key": "E",
+    "text": "P dan Q tidak dapat dibandingkan"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Ubah kedua data ke bentuk yang sama.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 10% dari 300 | 10/100 × 300 | **30** |\n| Q = 1,5 × 20 | 1,5 × 20 | **30** |\n\n2. 30 dibandingkan 30, sehingga **P sama dengan Q**.\n\n> **Trik cepat:** Ubah semua data ke bentuk yang sama (bilangan biasa atau desimal), baru bandingkan."
+ },
+ {
+  "id": "tiu-kuant-003",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan tiga data berikut.\n\n- P = 5/8 dari 224\n- Q = 7/8 dari 88\n- R = 280\n\nHubungan yang benar antara P, Q, dan R adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "2P = R"
+   },
+   {
+    "key": "B",
+    "text": "P − Q = R"
+   },
+   {
+    "key": "C",
+    "text": "Q − P = R"
+   },
+   {
+    "key": "D",
+    "text": "P + Q = R"
+   },
+   {
+    "key": "E",
+    "text": "R − Q = P"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Hitung dulu P dan Q.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 5/8 dari 224 | 224 ÷ 8 × 5 | **140** |\n| Q = 7/8 dari 88 | 88 ÷ 8 × 7 | **77** |\n| R = 280 | sudah berupa bilangan biasa | **280** |\n\n2. Uji tiap pernyataan dengan angka: P = 140, Q = 77, R = 280. Yang cocok: **2P = R** (karena 2140 = 280).\n\n> **Trik cepat:** setelah semua data jadi bilangan biasa, ujilah pernyataan satu per satu dengan angka, jangan menebak dari bentuk soalnya."
+ },
+ {
+  "id": "tiu-kuant-004",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan data berikut.\n\n- P = 1/5 dari 165\n- Q = √75\n- R = 1,5 × 20\n\nUrutan dari yang terbesar ke yang terkecil adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P > R > Q"
+   },
+   {
+    "key": "B",
+    "text": "Q > P > R"
+   },
+   {
+    "key": "C",
+    "text": "R > Q > P"
+   },
+   {
+    "key": "D",
+    "text": "Q > R > P"
+   },
+   {
+    "key": "E",
+    "text": "P > Q > R"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Ubah tiap data menjadi bentuk yang mudah dibandingkan.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 1/5 dari 165 | 165 ÷ 5 × 1 | **33** |\n| Q = √75 | 8² = 64 dan 9² = 81 | **≈ 8,66** |\n| R = 1,5 × 20 | 1,5 × 20 | **30** |\n\n2. Urutkan dari yang terbesar: P > R > Q.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-005",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Harga sebuah rumah adalah Rp500 juta. Dua skema pembayaran ditawarkan:\n\n- **Skema A:** tanpa diskon, uang muka 20% dari harga, lalu angsuran Rp0,5 juta per bulan selama 36 bulan.\n- **Skema B:** diskon 15% dari harga, uang muka 40% dari harga setelah diskon, lalu angsuran Rp1 juta per bulan selama 48 bulan.\n\nPernyataan yang benar mengenai total pembayaran kedua skema adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Skema B lebih mahal Rp70 juta"
+   },
+   {
+    "key": "B",
+    "text": "Skema A lebih mahal Rp100 juta"
+   },
+   {
+    "key": "C",
+    "text": "Skema A lebih mahal Rp70 juta"
+   },
+   {
+    "key": "D",
+    "text": "Kedua skema membayar sama besar"
+   },
+   {
+    "key": "E",
+    "text": "Skema B lebih mahal Rp100 juta"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Hitung tiap skema: harga yang dipakai, uang muka, lalu total angsuran.\n\n| Komponen (juta rupiah) | Skema A | Skema B |\n|---|---|---|\n| Harga yang dipakai | 500 | 500 − 75 = 425 |\n| Uang muka | 20% × 500 = 100 | 40% × 425 = 170 |\n| Total angsuran | 0,5 × 36 = 18 | 1 × 48 = 48 |\n| **Total bayar** | **118** | **218** |\n\n2. Selisih = 218 − 118 = **100 juta**, skema B lebih mahal.\n\n> **Trik cepat:** pada soal dengan banyak angka, buat tabel kecil per skema. Jebakan umum adalah membandingkan hanya uang muka atau hanya angsuran, padahal yang ditanya total keduanya. Uang muka skema B dihitung dari harga setelah diskon."
+ },
+ {
+  "id": "tiu-kuant-006",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan dua nilai berikut.\n\n- P = √150\n- Q = 1/6 dari 66\n\nPernyataan yang benar mengenai P dan Q adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P lebih kecil dari Q"
+   },
+   {
+    "key": "B",
+    "text": "P lebih besar dari Q"
+   },
+   {
+    "key": "C",
+    "text": "P sama dengan Q"
+   },
+   {
+    "key": "D",
+    "text": "Selisih P dan Q adalah 3"
+   },
+   {
+    "key": "E",
+    "text": "P dan Q tidak dapat dibandingkan"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ubah kedua data ke bentuk yang sama.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = √150 | 12² = 144 dan 13² = 169 | **≈ 12,25** |\n| Q = 1/6 dari 66 | 66 ÷ 6 × 1 | **11** |\n\n2. ≈ 12,25 dibandingkan 11, sehingga **P lebih besar dari Q**.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-007",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan tiga data berikut.\n\n- P = 80% dari 60\n- Q = 35% dari 160\n- R = 104\n\nHubungan yang benar antara P, Q, dan R adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P − Q = R"
+   },
+   {
+    "key": "B",
+    "text": "Q + R = P"
+   },
+   {
+    "key": "C",
+    "text": "2P = R"
+   },
+   {
+    "key": "D",
+    "text": "R − P = Q"
+   },
+   {
+    "key": "E",
+    "text": "Q − P = R"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Hitung dulu P dan Q.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 80% dari 60 | 80/100 × 60 | **48** |\n| Q = 35% dari 160 | 35/100 × 160 | **56** |\n| R = 104 | sudah berupa bilangan biasa | **104** |\n\n2. Uji tiap pernyataan dengan angka: P = 48, Q = 56, R = 104. Yang cocok: **R − P = Q** (karena 104 − 48 = 56).\n\n> **Trik cepat:** setelah semua data jadi bilangan biasa, ujilah pernyataan satu per satu dengan angka, jangan menebak dari bentuk soalnya."
+ },
+ {
+  "id": "tiu-kuant-008",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Harga sebuah rumah adalah Rp600 juta. Dua skema pembayaran ditawarkan:\n\n- **Skema A:** tanpa diskon, uang muka 30% dari harga, lalu angsuran Rp0,4 juta per bulan selama 60 bulan.\n- **Skema B:** diskon 5% dari harga, uang muka 35% dari harga setelah diskon, lalu angsuran Rp0,5 juta per bulan selama 60 bulan.\n\nPernyataan yang benar mengenai total pembayaran kedua skema adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Skema B lebih mahal Rp25,5 juta"
+   },
+   {
+    "key": "B",
+    "text": "Skema A lebih mahal Rp25,5 juta"
+   },
+   {
+    "key": "C",
+    "text": "Kedua skema membayar sama besar"
+   },
+   {
+    "key": "D",
+    "text": "Skema A lebih mahal Rp19,5 juta"
+   },
+   {
+    "key": "E",
+    "text": "Skema B lebih mahal Rp19,5 juta"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Hitung tiap skema: harga yang dipakai, uang muka, lalu total angsuran.\n\n| Komponen (juta rupiah) | Skema A | Skema B |\n|---|---|---|\n| Harga yang dipakai | 600 | 600 − 30 = 570 |\n| Uang muka | 30% × 600 = 180 | 35% × 570 = 199,5 |\n| Total angsuran | 0,4 × 60 = 24 | 0,5 × 60 = 30 |\n| **Total bayar** | **204** | **229,5** |\n\n2. Selisih = 229,5 − 204 = **25,5 juta**, skema B lebih mahal.\n\n> **Trik cepat:** pada soal dengan banyak angka, buat tabel kecil per skema. Jebakan umum adalah membandingkan hanya uang muka atau hanya angsuran, padahal yang ditanya total keduanya. Uang muka skema B dihitung dari harga setelah diskon."
+ },
+ {
+  "id": "tiu-kuant-009",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan data berikut.\n\n- P = 3/5 dari 30\n- Q = √90\n- R = 0,4 × 40\n\nUrutan dari yang terbesar ke yang terkecil adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Q > P > R"
+   },
+   {
+    "key": "B",
+    "text": "P > R > Q"
+   },
+   {
+    "key": "C",
+    "text": "P > Q > R"
+   },
+   {
+    "key": "D",
+    "text": "R > Q > P"
+   },
+   {
+    "key": "E",
+    "text": "Q > R > P"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n1. Ubah tiap data menjadi bentuk yang mudah dibandingkan.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 3/5 dari 30 | 30 ÷ 5 × 3 | **18** |\n| Q = √90 | 9² = 81 dan 10² = 100 | **≈ 9,49** |\n| R = 0,4 × 40 | 0,4 × 40 | **16** |\n\n2. Urutkan dari yang terbesar: P > R > Q.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-010",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan dua nilai berikut.\n\n- P = √300\n- Q = 0,35 × 60\n\nPernyataan yang benar mengenai P dan Q adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P sama dengan Q"
+   },
+   {
+    "key": "B",
+    "text": "Selisih P dan Q adalah 3"
+   },
+   {
+    "key": "C",
+    "text": "P dan Q tidak dapat dibandingkan"
+   },
+   {
+    "key": "D",
+    "text": "P lebih besar dari Q"
+   },
+   {
+    "key": "E",
+    "text": "P lebih kecil dari Q"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Ubah kedua data ke bentuk yang sama.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = √300 | 17² = 289 dan 18² = 324 | **≈ 17,32** |\n| Q = 0,35 × 60 | 0,35 × 60 | **21** |\n\n2. ≈ 17,32 dibandingkan 21, sehingga **P lebih kecil dari Q**.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-011",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Harga sebuah rumah adalah Rp400 juta. Dua skema pembayaran ditawarkan:\n\n- **Skema A:** tanpa diskon, uang muka 30% dari harga, lalu angsuran Rp1 juta per bulan selama 36 bulan.\n- **Skema B:** diskon 15% dari harga, uang muka 10% dari harga setelah diskon, lalu angsuran Rp1 juta per bulan selama 60 bulan.\n\nPernyataan yang benar mengenai total pembayaran kedua skema adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Skema B lebih mahal Rp62 juta"
+   },
+   {
+    "key": "B",
+    "text": "Kedua skema membayar sama besar"
+   },
+   {
+    "key": "C",
+    "text": "Skema A lebih mahal Rp86 juta"
+   },
+   {
+    "key": "D",
+    "text": "Skema A lebih mahal Rp62 juta"
+   },
+   {
+    "key": "E",
+    "text": "Skema B lebih mahal Rp86 juta"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Hitung tiap skema: harga yang dipakai, uang muka, lalu total angsuran.\n\n| Komponen (juta rupiah) | Skema A | Skema B |\n|---|---|---|\n| Harga yang dipakai | 400 | 400 − 60 = 340 |\n| Uang muka | 30% × 400 = 120 | 10% × 340 = 34 |\n| Total angsuran | 1 × 36 = 36 | 1 × 60 = 60 |\n| **Total bayar** | **156** | **94** |\n\n2. Selisih = 156 − 94 = **62 juta**, skema A lebih mahal.\n\n> **Trik cepat:** pada soal dengan banyak angka, buat tabel kecil per skema. Jebakan umum adalah membandingkan hanya uang muka atau hanya angsuran, padahal yang ditanya total keduanya. Uang muka skema B dihitung dari harga setelah diskon."
+ },
+ {
+  "id": "tiu-kuant-012",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan dua nilai berikut.\n\n- P = 75% dari 240\n- Q = 7/8 dari 128\n\nPernyataan yang benar mengenai P dan Q adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Selisih P dan Q adalah 73"
+   },
+   {
+    "key": "B",
+    "text": "P sama dengan Q"
+   },
+   {
+    "key": "C",
+    "text": "P lebih kecil dari Q"
+   },
+   {
+    "key": "D",
+    "text": "P dan Q tidak dapat dibandingkan"
+   },
+   {
+    "key": "E",
+    "text": "P lebih besar dari Q"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Ubah kedua data ke bentuk yang sama.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 75% dari 240 | 75/100 × 240 | **180** |\n| Q = 7/8 dari 128 | 128 ÷ 8 × 7 | **112** |\n\n2. 180 dibandingkan 112, sehingga **P lebih besar dari Q**. Selisihnya 68.\n\n> **Trik cepat:** Ubah semua data ke bentuk yang sama (bilangan biasa atau desimal), baru bandingkan."
+ },
+ {
+  "id": "tiu-kuant-013",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan data berikut.\n\n- P = 30% dari 40\n- Q = 1/3 dari 93\n- R = √40\n\nUrutan dari yang terbesar ke yang terkecil adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P > Q > R"
+   },
+   {
+    "key": "B",
+    "text": "P > R > Q"
+   },
+   {
+    "key": "C",
+    "text": "Q > P > R"
+   },
+   {
+    "key": "D",
+    "text": "Q > R > P"
+   },
+   {
+    "key": "E",
+    "text": "R > P > Q"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Ubah tiap data menjadi bentuk yang mudah dibandingkan.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 30% dari 40 | 30/100 × 40 | **12** |\n| Q = 1/3 dari 93 | 93 ÷ 3 × 1 | **31** |\n| R = √40 | 6² = 36 dan 7² = 49 | **≈ 6,32** |\n\n2. Urutkan dari yang terbesar: Q > P > R.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-014",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan dua nilai berikut.\n\n- P = √300\n- Q = 30% dari 40\n\nPernyataan yang benar mengenai P dan Q adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P lebih kecil dari Q"
+   },
+   {
+    "key": "B",
+    "text": "Selisih P dan Q adalah 2"
+   },
+   {
+    "key": "C",
+    "text": "P sama dengan Q"
+   },
+   {
+    "key": "D",
+    "text": "P dan Q tidak dapat dibandingkan"
+   },
+   {
+    "key": "E",
+    "text": "P lebih besar dari Q"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:**\n1. Ubah kedua data ke bentuk yang sama.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = √300 | 17² = 289 dan 18² = 324 | **≈ 17,32** |\n| Q = 30% dari 40 | 30/100 × 40 | **12** |\n\n2. ≈ 17,32 dibandingkan 12, sehingga **P lebih besar dari Q**.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-015",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan data berikut.\n\n- P = √200\n- Q = 3/5 dari 95\n- R = 10% dari 400\n\nUrutan dari yang terbesar ke yang terkecil adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P > R > Q"
+   },
+   {
+    "key": "B",
+    "text": "Q > P > R"
+   },
+   {
+    "key": "C",
+    "text": "Q > R > P"
+   },
+   {
+    "key": "D",
+    "text": "R > P > Q"
+   },
+   {
+    "key": "E",
+    "text": "P > Q > R"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Ubah tiap data menjadi bentuk yang mudah dibandingkan.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = √200 | 14² = 196 dan 15² = 225 | **≈ 14,14** |\n| Q = 3/5 dari 95 | 95 ÷ 5 × 3 | **57** |\n| R = 10% dari 400 | 10/100 × 400 | **40** |\n\n2. Urutkan dari yang terbesar: Q > R > P.\n\n> **Trik cepat:** Untuk akar yang tidak bulat, apit dengan dua kuadrat bilangan bulat terdekat lalu bandingkan."
+ },
+ {
+  "id": "tiu-kuant-016",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Perhatikan tiga data berikut.\n\n- P = 75% dari 60\n- Q = 2/5 dari 190\n- R = 31\n\nHubungan yang benar antara P, Q, dan R adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "P + R = Q"
+   },
+   {
+    "key": "B",
+    "text": "2P = R"
+   },
+   {
+    "key": "C",
+    "text": "Q + R = P"
+   },
+   {
+    "key": "D",
+    "text": "2Q = R"
+   },
+   {
+    "key": "E",
+    "text": "R − Q = P"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Hitung dulu P dan Q.\n\n| Data | Cara mengubahnya | Nilai |\n|---|---|---|\n| P = 75% dari 60 | 75/100 × 60 | **45** |\n| Q = 2/5 dari 190 | 190 ÷ 5 × 2 | **76** |\n| R = 31 | sudah berupa bilangan biasa | **31** |\n\n2. Uji tiap pernyataan dengan angka: P = 45, Q = 76, R = 31. Yang cocok: **P + R = Q** (karena 45 + 31 = 76).\n\n> **Trik cepat:** setelah semua data jadi bilangan biasa, ujilah pernyataan satu per satu dengan angka, jangan menebak dari bentuk soalnya."
+ },
+ {
+  "id": "tiu-cerita-001",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Pak Ali dapat mengecat sebuah rumah dalam 18 hari, sedangkan Pak Budi dapat menyelesaikannya dalam 9 hari. Jika keduanya mengecat bersama-sama, rumah itu selesai dalam ... hari.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "9 hari"
+   },
+   {
+    "key": "B",
+    "text": "6 hari"
+   },
+   {
+    "key": "C",
+    "text": "27 hari"
+   },
+   {
+    "key": "D",
+    "text": "13,5 hari"
+   },
+   {
+    "key": "E",
+    "text": "7 hari"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n\n| Orang | Waktu sendiri | Bagian per hari (anggap rumah = 18 bagian) |\n|---|---|---|\n| Pak Ali | 18 hari | 18 ÷ 18 = 1 |\n| Pak Budi | 9 hari | 18 ÷ 9 = 2 |\n| **Bersama** |  | **3** bagian per hari |\n\nWaktu bersama = 18 ÷ 3 = **6 hari**.\n\n> **Trik cepat:** untuk dua orang, waktu bersama = (waktu₁ × waktu₂) ÷ (waktu₁ + waktu₂) = 18 × 9 ÷ 27 = 6. Waktu bersama selalu lebih singkat dari waktu orang yang tercepat."
+ },
+ {
+  "id": "tiu-cerita-002",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Umur ayah sekarang 5 kali umur anaknya. 8 tahun lagi, umur ayah menjadi 3 kali umur anaknya. Umur ayah sekarang adalah ... tahun.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "32 tahun"
+   },
+   {
+    "key": "B",
+    "text": "16 tahun"
+   },
+   {
+    "key": "C",
+    "text": "8 tahun"
+   },
+   {
+    "key": "D",
+    "text": "40 tahun"
+   },
+   {
+    "key": "E",
+    "text": "48 tahun"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Misalkan umur anak sekarang = x, maka umur ayah = 5x.\n2. 8 tahun lagi: ayah 5x + 8, anak x + 8. Menurut soal: 5x + 8 = 3(x + 8).\n3. 5x + 8 = 3x + 24, sehingga 2x = 16, jadi x = 8.\n\n|  | Sekarang | 8 tahun lagi |\n|---|---|---|\n| Anak | x = 8 | x + 8 = 16 |\n| Ayah | 5x = 40 | 5x + 8 = 48 |\n\nCek: 48 ÷ 16 = 3. Cocok. Jawaban yang diminta: **40 tahun**.\n\n> **Trik cepat:** selisih umur tidak pernah berubah. Selisihnya 4x sekarang, dan 2(x + 8) 8 tahun lagi. Samakan keduanya: 4x = 2(x + 8) lalu cari x."
+ },
+ {
+  "id": "tiu-cerita-003",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Bu Sinta mengendarai mobil dari rumah ke kantor dengan kecepatan rata-rata 60 km/jam, lalu pulang lewat jalan yang sama dengan kecepatan rata-rata 90 km/jam. Kecepatan rata-rata seluruh perjalanan adalah ... km/jam.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "74 km/jam"
+   },
+   {
+    "key": "B",
+    "text": "70 km/jam"
+   },
+   {
+    "key": "C",
+    "text": "72 km/jam"
+   },
+   {
+    "key": "D",
+    "text": "36 km/jam"
+   },
+   {
+    "key": "E",
+    "text": "75 km/jam"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n1. Misalkan jarak sekali jalan = 180 km (kelipatan 60 dan 90 supaya waktunya bulat).\n\n|  | Jarak | Waktu |\n|---|---|---|\n| Pergi (60 km/jam) | 180 km | 180 ÷ 60 = 3 jam |\n| Pulang (90 km/jam) | 180 km | 180 ÷ 90 = 2 jam |\n| **Total** | **360 km** | **5 jam** |\n\n2. Kecepatan rata-rata = jarak total ÷ waktu total = 360 ÷ 5 = **72 km/jam**.\n\n> **Trik cepat:** jangan rata-ratakan kecepatannya (75 adalah jebakan). Pakai rumus pergi-pulang: 2 × v₁ × v₂ ÷ (v₁ + v₂) = 2 × 60 × 90 ÷ 150 = 72."
+ },
+ {
+  "id": "tiu-cerita-004",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Berapa liter larutan garam 60% yang harus dicampur dengan 15 liter larutan garam 30% agar diperoleh larutan garam 50%?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "15 liter"
+   },
+   {
+    "key": "B",
+    "text": "45 liter"
+   },
+   {
+    "key": "C",
+    "text": "35 liter"
+   },
+   {
+    "key": "D",
+    "text": "30 liter"
+   },
+   {
+    "key": "E",
+    "text": "7,5 liter"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah (garis salib):**\n\n| Larutan | Kadar | Selisih dengan kadar akhir |\n|---|---|---|\n| 30% | 30 | 60 − 50 = 10 |\n| 60% | 60 | 50 − 30 = 20 |\n\nPerbandingan volume larutan 30% : 60% = 10 : 20 = 1 : 2.\nLarutan 30% ada 15 liter, sehingga tiap 1 bagian = 15 liter. Larutan 60% = 2 × 15 = **30 liter**.\n\nCek: (15 × 30 + 30 × 60) ÷ 45 = 2250 ÷ 45 = 50%.\n\n> **Trik cepat:** kadar akhir selalu berada di antara dua kadar awal, dan lebih dekat ke larutan yang volumenya lebih banyak. Garis salib membantu: selisih ke seberang itulah perbandingan volumenya."
+ },
+ {
+  "id": "tiu-cerita-005",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Berapa liter larutan asam cuka 50% yang harus dicampur dengan 15 liter larutan asam cuka 20% agar diperoleh larutan asam cuka 40%?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "45 liter"
+   },
+   {
+    "key": "B",
+    "text": "7,5 liter"
+   },
+   {
+    "key": "C",
+    "text": "35 liter"
+   },
+   {
+    "key": "D",
+    "text": "15 liter"
+   },
+   {
+    "key": "E",
+    "text": "30 liter"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah (garis salib):**\n\n| Larutan | Kadar | Selisih dengan kadar akhir |\n|---|---|---|\n| 20% | 20 | 50 − 40 = 10 |\n| 50% | 50 | 40 − 20 = 20 |\n\nPerbandingan volume larutan 20% : 50% = 10 : 20 = 1 : 2.\nLarutan 20% ada 15 liter, sehingga tiap 1 bagian = 15 liter. Larutan 50% = 2 × 15 = **30 liter**.\n\nCek: (15 × 20 + 30 × 50) ÷ 45 = 1800 ÷ 45 = 40%.\n\n> **Trik cepat:** kadar akhir selalu berada di antara dua kadar awal, dan lebih dekat ke larutan yang volumenya lebih banyak. Garis salib membantu: selisih ke seberang itulah perbandingan volumenya."
+ },
+ {
+  "id": "tiu-cerita-006",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Keran A dapat mengisi bak kosong hingga penuh dalam 15 jam. Lubang B dapat menguras bak penuh hingga kosong dalam 30 jam. Jika bak kosong, lalu keran A dan lubang B dibuka bersamaan, bak akan penuh setelah ... jam.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "45 jam"
+   },
+   {
+    "key": "B",
+    "text": "10 jam"
+   },
+   {
+    "key": "C",
+    "text": "30 jam"
+   },
+   {
+    "key": "D",
+    "text": "32 jam"
+   },
+   {
+    "key": "E",
+    "text": "15 jam"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n\n| Saluran | Pengaruh | Per jam (bak = 30 bagian) |\n|---|---|---|\n| Keran A | mengisi (+) | +2 |\n| Lubang B | menguras (−) | −1 |\n| **Bersih** |  | **+1** bagian per jam |\n\nWaktu penuh = 30 ÷ 1 = **30 jam**.\n\n> **Trik cepat:** keran yang mengisi dihitung positif dan yang menguras negatif. Bagian per jam saling mengurangi, bukan menjumlah."
+ },
+ {
+  "id": "tiu-cerita-007",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Pak Ali dapat mengecat sebuah rumah dalam 10 hari, sedangkan Pak Budi dapat menyelesaikannya dalam 15 hari. Jika keduanya mengecat bersama-sama, rumah itu selesai dalam ... hari.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "7 hari"
+   },
+   {
+    "key": "B",
+    "text": "12,5 hari"
+   },
+   {
+    "key": "C",
+    "text": "6 hari"
+   },
+   {
+    "key": "D",
+    "text": "10 hari"
+   },
+   {
+    "key": "E",
+    "text": "25 hari"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n\n| Orang | Waktu sendiri | Bagian per hari (anggap rumah = 30 bagian) |\n|---|---|---|\n| Pak Ali | 10 hari | 30 ÷ 10 = 3 |\n| Pak Budi | 15 hari | 30 ÷ 15 = 2 |\n| **Bersama** |  | **5** bagian per hari |\n\nWaktu bersama = 30 ÷ 5 = **6 hari**.\n\n> **Trik cepat:** untuk dua orang, waktu bersama = (waktu₁ × waktu₂) ÷ (waktu₁ + waktu₂) = 10 × 15 ÷ 25 = 6. Waktu bersama selalu lebih singkat dari waktu orang yang tercepat."
+ },
+ {
+  "id": "tiu-cerita-008",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Jarak kota A dan kota B adalah 315 km. Pak Rudi berangkat dari kota A menuju kota B dengan kecepatan 60 km/jam. Pada saat yang sama, Pak Sandi berangkat dari kota B menuju kota A dengan kecepatan 45 km/jam. Keduanya bertemu setelah ... jam.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "3 jam"
+   },
+   {
+    "key": "B",
+    "text": "4 jam"
+   },
+   {
+    "key": "C",
+    "text": "5,25 jam"
+   },
+   {
+    "key": "D",
+    "text": "2 jam"
+   },
+   {
+    "key": "E",
+    "text": "7 jam"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n\n| Besaran | Hitungan | Hasil |\n|---|---|---|\n| Kecepatan gabungan (berlawanan arah dijumlahkan) | 60 + 45 | 105 |\n| Waktu bertemu | 315 ÷ 105 | **3 jam** |\n\nCek: 60 × 3 + 45 × 3 = 180 + 135 = 315 km. Cocok dengan jarak kedua kota.\n\n> **Trik cepat:** dua kendaraan yang saling berhadapan seperti satu kendaraan dengan kecepatan gabungan. Berlawanan arah, jumlahkan kecepatan. Searah (menyusul), kurangkan."
+ },
+ {
+  "id": "tiu-cerita-009",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pedagang menaikkan harga beli barang sebesar 20% untuk menentukan harga label. Karena sepi pembeli, barang dijual dengan diskon 10% dari harga label. Hasil penjualan barang tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "impas (tidak untung dan tidak rugi)"
+   },
+   {
+    "key": "B",
+    "text": "untung 20%"
+   },
+   {
+    "key": "C",
+    "text": "untung 10%"
+   },
+   {
+    "key": "D",
+    "text": "untung 8%"
+   },
+   {
+    "key": "E",
+    "text": "rugi 10%"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n\n| Tahap | Hitungan | Hasil |\n|---|---|---|\n| Harga beli (dimisalkan) |  | 100 |\n| Harga label | 100 × 120% | 120 |\n| Harga jual | 120 × 90% | 108 |\n| Selisih dengan harga beli | 108 − 100 | **8** |\n\nHasilnya **untung 8%**.\n\n> **Trik cepat:** kenaikan dan diskon tidak boleh dikurangkan begitu saja (20% − 10% = 10% adalah jebakan) karena dasarnya berbeda. Kalikan faktornya: 6/5 × 9/10 = 1,08."
+ },
+ {
+  "id": "tiu-cerita-010",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 1,
+  "official_format": true,
+  "body": "Jarak kota A dan kota B adalah 190 km. Pak Rudi berangkat dari kota A menuju kota B dengan kecepatan 55 km/jam. Pada saat yang sama, Pak Sandi berangkat dari kota B menuju kota A dengan kecepatan 40 km/jam. Keduanya bertemu setelah ... jam.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "1 jam"
+   },
+   {
+    "key": "B",
+    "text": "3,45 jam"
+   },
+   {
+    "key": "C",
+    "text": "3 jam"
+   },
+   {
+    "key": "D",
+    "text": "2 jam"
+   },
+   {
+    "key": "E",
+    "text": "4,75 jam"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n\n| Besaran | Hitungan | Hasil |\n|---|---|---|\n| Kecepatan gabungan (berlawanan arah dijumlahkan) | 55 + 40 | 95 |\n| Waktu bertemu | 190 ÷ 95 | **2 jam** |\n\nCek: 55 × 2 + 40 × 2 = 110 + 80 = 190 km. Cocok dengan jarak kedua kota.\n\n> **Trik cepat:** dua kendaraan yang saling berhadapan seperti satu kendaraan dengan kecepatan gabungan. Berlawanan arah, jumlahkan kecepatan. Searah (menyusul), kurangkan."
+ },
+ {
+  "id": "tiu-cerita-011",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Sebuah proyek dapat diselesaikan oleh 6 pekerja dalam 20 hari. Jika proyek yang sama dikerjakan 8 pekerja dengan kemampuan yang sama, proyek selesai dalam ... hari.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "15 hari"
+   },
+   {
+    "key": "B",
+    "text": "22 hari"
+   },
+   {
+    "key": "C",
+    "text": "18 hari"
+   },
+   {
+    "key": "D",
+    "text": "17 hari"
+   },
+   {
+    "key": "E",
+    "text": "26,67 hari"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pekerjaan (pekerja × hari) | 6 × 20 | 120 hari-orang |\n| Dibagi 8 pekerja | 120 ÷ 8 | **15 hari** |\n\n> **Trik cepat:** pekerja lebih sedikit berarti hari lebih banyak, jadi ini perbandingan berbalik nilai. Hasil kali pekerja × hari selalu tetap, jadi cukup bagi totalnya dengan jumlah pekerja baru."
+ },
+ {
+  "id": "tiu-cerita-012",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Harga beli sebuah barang Rp500.000. Pedagang memasang harga label dengan kenaikan 50% dari harga beli, lalu memberi diskon 40% dari harga label. Harga jual barang tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rp300.000"
+   },
+   {
+    "key": "B",
+    "text": "Rp550.000"
+   },
+   {
+    "key": "C",
+    "text": "Rp450.000"
+   },
+   {
+    "key": "D",
+    "text": "Rp750.000"
+   },
+   {
+    "key": "E",
+    "text": "Rp460.000"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:**\n\n| Tahap | Hitungan | Hasil |\n|---|---|---|\n| Harga label | Rp500.000 × 150% | Rp750.000 |\n| Harga jual | Rp750.000 × 60% | **Rp450.000** |\n\n> **Trik cepat:** satu kali kalikan faktor gabungan: Rp500.000 × 1,5 × 0,6 = Rp450.000. Diskon selalu dihitung dari harga label, bukan dari harga beli."
+ },
+ {
+  "id": "tiu-cerita-013",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Dimas naik motor dengan kecepatan 50 km/jam. 1 jam kemudian, Ari menyusul dari tempat yang sama dengan kecepatan 60 km/jam. Ari menyusul Dimas setelah ... jam sejak Ari berangkat.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "0,83 jam"
+   },
+   {
+    "key": "B",
+    "text": "5 jam"
+   },
+   {
+    "key": "C",
+    "text": "6 jam"
+   },
+   {
+    "key": "D",
+    "text": "1 jam"
+   },
+   {
+    "key": "E",
+    "text": "0,45 jam"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:**\n\n| Besaran | Hitungan | Hasil |\n|---|---|---|\n| Jarak Dimas saat Ari berangkat | 50 × 1 | 50 km |\n| Selisih kecepatan (searah dikurangkan) | 60 − 50 | 10 km/jam |\n| Waktu menyusul | 50 ÷ 10 | **5 jam** |\n\nCek: Dimas menempuh 50 × 6 = 300 km, Ari menempuh 60 × 5 = 300 km. Sama, jadi benar.\n\n> **Trik cepat:** menyusul berarti mengejar jarak awal dengan selisih kecepatan. Waktu = jarak awal ÷ (kecepatan cepat − kecepatan lambat)."
+ },
+ {
+  "id": "tiu-cerita-014",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Umur ayah sekarang 4 kali umur anaknya. 5 tahun lagi, umur ayah menjadi 3 kali umur anaknya. Umur anak 5 tahun lagi adalah ... tahun.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "40 tahun"
+   },
+   {
+    "key": "B",
+    "text": "20 tahun"
+   },
+   {
+    "key": "C",
+    "text": "10 tahun"
+   },
+   {
+    "key": "D",
+    "text": "15 tahun"
+   },
+   {
+    "key": "E",
+    "text": "45 tahun"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n1. Misalkan umur anak sekarang = x, maka umur ayah = 4x.\n2. 5 tahun lagi: ayah 4x + 5, anak x + 5. Menurut soal: 4x + 5 = 3(x + 5).\n3. 4x + 5 = 3x + 15, sehingga 1x = 10, jadi x = 10.\n\n|  | Sekarang | 5 tahun lagi |\n|---|---|---|\n| Anak | x = 10 | x + 5 = 15 |\n| Ayah | 4x = 40 | 4x + 5 = 45 |\n\nCek: 45 ÷ 15 = 3. Cocok. Jawaban yang diminta: **15 tahun**.\n\n> **Trik cepat:** selisih umur tidak pernah berubah. Selisihnya 3x sekarang, dan 2(x + 5) 5 tahun lagi. Samakan keduanya: 3x = 2(x + 5) lalu cari x."
+ },
+ {
+  "id": "tiu-cerita-015",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Bu Sinta mengendarai mobil dari rumah ke kantor dengan kecepatan rata-rata 40 km/jam, lalu pulang lewat jalan yang sama dengan kecepatan rata-rata 60 km/jam. Kecepatan rata-rata seluruh perjalanan adalah ... km/jam.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "48 km/jam"
+   },
+   {
+    "key": "B",
+    "text": "24 km/jam"
+   },
+   {
+    "key": "C",
+    "text": "53 km/jam"
+   },
+   {
+    "key": "D",
+    "text": "46 km/jam"
+   },
+   {
+    "key": "E",
+    "text": "50 km/jam"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:**\n1. Misalkan jarak sekali jalan = 120 km (kelipatan 40 dan 60 supaya waktunya bulat).\n\n|  | Jarak | Waktu |\n|---|---|---|\n| Pergi (40 km/jam) | 120 km | 120 ÷ 40 = 3 jam |\n| Pulang (60 km/jam) | 120 km | 120 ÷ 60 = 2 jam |\n| **Total** | **240 km** | **5 jam** |\n\n2. Kecepatan rata-rata = jarak total ÷ waktu total = 240 ÷ 5 = **48 km/jam**.\n\n> **Trik cepat:** jangan rata-ratakan kecepatannya (50 adalah jebakan). Pakai rumus pergi-pulang: 2 × v₁ × v₂ ÷ (v₁ + v₂) = 2 × 40 × 60 ÷ 100 = 48."
+ },
+ {
+  "id": "tiu-cerita-016",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 2,
+  "official_format": true,
+  "body": "Kelas A terdiri dari 10 siswa dengan nilai rata-rata 60, sedangkan kelas B terdiri dari 30 siswa dengan nilai rata-rata 68. Nilai rata-rata gabungan kedua kelas adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "64"
+   },
+   {
+    "key": "B",
+    "text": "67"
+   },
+   {
+    "key": "C",
+    "text": "68"
+   },
+   {
+    "key": "D",
+    "text": "66"
+   },
+   {
+    "key": "E",
+    "text": "65"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:**\n\n| Kelas | Jumlah siswa | Rata-rata | Jumlah nilai |\n|---|---|---|---|\n| A | 10 | 60 | 600 |\n| B | 30 | 68 | 2040 |\n| **Gabungan** | **40** | **66** | **2640** |\n\nRata-rata gabungan = 2640 ÷ 40 = **66**.\n\n> **Trik cepat:** rata-rata gabungan selalu lebih dekat ke kelas yang siswanya lebih banyak. Itu sebabnya merata-ratakan dua rata-rata begitu saja (64) keliru, kecuali jumlah siswanya sama."
+ }
+]

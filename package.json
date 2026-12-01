@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "next lint",
     "seed": "tsx scripts/seed.ts",
-    "validate": "python3 tools/validate_bank.py"
+    "validate": "python3 tools/validate_bank.py",
+    "gen:tiu": "python3 tools/generate_tiu.py",
+    "verify": "python3 tools/verify_numerik.py"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.1.0",

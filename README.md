@@ -76,6 +76,35 @@ TKP diawali `**Jawaban terbaik: X**`.
 
 > Isi `body_svg` dan `svg` ditampilkan apa adanya. Jangan impor SVG dari sumber yang tidak kamu percaya.
 
+## Bank soal TIU (tahap 2)
+
+`data/questions/tiu-*.json` berisi sekitar 140 soal TIU yang dibuat generator di `tools/gen/`. Komposisinya mengikuti materi TIU di
+KepmenPANRB 674/2026 (jumlah per jenis soal adalah usulan, bukan angka resmi):
+
+| Kelompok | Jenis soal | Jumlah |
+|---|---|---|
+| Numerik | Deret angka 16, berhitung 12, perbandingan kuantitatif (2 sampai 3 data) 16, soal cerita 16 | 60 |
+| Verbal | Silogisme 16, penalaran induktif 14, analitis 12 | 42 |
+| Figural | Serial gambar 14, analogi gambar 12, penalaran matriks 14 | 40 |
+
+Soal dibuat dengan aturan, lalu diperiksa kode:
+
+- **Deret:** setiap deret diuji oleh beberapa "penebak pola"; hanya yang menghasilkan satu jawaban yang dipakai.
+- **Silogisme:** kunci dan pengecoh diuji ke semua model himpunan yang mungkin. Hanya satu opsi yang pasti benar.
+- **Analitis:** semua susunan (120 atau 720) dicoba, dan soal hanya dipakai bila jawabannya tunggal.
+- **Figural:** gambar SVG dibuat dari aturan; pengecoh berbeda dari kunci pada atribut yang bisa dilihat.
+- `npm run verify` membaca ulang TEKS soal dari JSON, menghitung jawabannya dengan program terpisah, lalu membandingkan dengan kunci.
+
+```bash
+npm run gen:tiu                              # buat ulang (seed 2026)
+python3 tools/generate_tiu.py --scale 2      # kira-kira dua kali lipat soal
+python3 tools/generate_tiu.py --seed 7       # variasi soal lain
+npm run validate && npm run verify && npm run seed
+```
+
+Soal penalaran induktif jenis "kesimpulan paling kuat" (6 soal) ditulis tangan di `tools/gen/verbal.py` (`KESIMPULAN`). Tambah entri di sana untuk soal baru.
+TWK dan TKP belum diisi (tahap 3), jadi try out saat ini hampir seluruhnya TIU. Halaman hasil memberi catatan bila subtes belum lengkap.
+
 ## Struktur
 
 ```
