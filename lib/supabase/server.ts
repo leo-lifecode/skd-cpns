@@ -1,9 +1,12 @@
-import { createServerClient } from '@supabase/ssr';
+import {
+  createServerClient,
+  type CookieOptions,
+} from '@supabase/ssr';
 import { cookies } from 'next/headers';
 
-/** Klien Supabase atas nama pengguna yang sedang masuk (taat RLS). */
 export function createClient() {
   const cookieStore = cookies();
+
   return createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
@@ -12,11 +15,20 @@ export function createClient() {
         getAll() {
           return cookieStore.getAll();
         },
-        setAll(list) {
+        setAll(
+          list: {
+            name: string;
+            value: string;
+            options?: CookieOptions;
+          }[],
+        ) {
           try {
-            list.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
+            list.forEach(({ name, value, options }) => {
+              cookieStore.set(name, value, options);
+            });
           } catch {
-            // Dipanggil dari Server Component: aman diabaikan, middleware yang menyegarkan sesi.
+            // Server Component tidak dapat menulis cookie.
+            // Middleware menangani refresh session.
           }
         },
       },

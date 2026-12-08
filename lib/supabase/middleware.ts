@@ -1,4 +1,4 @@
-import { createServerClient } from "@supabase/ssr";
+import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
 type CookieToSet = {
@@ -24,7 +24,7 @@ export async function updateSession(request: NextRequest) {
           list: {
             name: string;
             value: string;
-            options?: any;
+            options?: CookieOptions;
           }[],
         ) {
           list.forEach(({ name, value }) => {
