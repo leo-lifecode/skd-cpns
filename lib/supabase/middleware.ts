@@ -1,10 +1,10 @@
 import { createServerClient } from "@supabase/ssr";
-import { NextResponse, type NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 
 type CookieToSet = {
   name: string;
   value: string;
-  options?: Partial<ResponseCookie>;
+  options?: Record<string, unknown>;
 };
 
 const PUBLIC_PATHS = ["/login", "/daftar"];
@@ -20,7 +20,13 @@ export async function updateSession(request: NextRequest) {
         getAll() {
           return request.cookies.getAll();
         },
-        setAll(list: CookieToSet[]) {
+        setAll(
+          list: {
+            name: string;
+            value: string;
+            options?: any;
+          }[],
+        ) {
           list.forEach(({ name, value }) => {
             request.cookies.set(name, value);
           });
