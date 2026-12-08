@@ -1,7 +1,13 @@
-import { createServerClient } from '@supabase/ssr';
-import { NextResponse, type NextRequest } from 'next/server';
+import { createServerClient } from "@supabase/ssr";
+import { NextResponse, type NextRequest } from "next/server";
 
-const PUBLIC_PATHS = ['/login', '/daftar'];
+type CookieToSet = {
+  name: string;
+  value: string;
+  options?: Partial<ResponseCookie>;
+};
+
+const PUBLIC_PATHS = ["/login", "/daftar"];
 
 export async function updateSession(request: NextRequest) {
   let response = NextResponse.next({ request });
@@ -14,10 +20,16 @@ export async function updateSession(request: NextRequest) {
         getAll() {
           return request.cookies.getAll();
         },
-        setAll(list) {
-          list.forEach(({ name, value }) => request.cookies.set(name, value));
+        setAll(list: CookieToSet[]) {
+          list.forEach(({ name, value }) => {
+            request.cookies.set(name, value);
+          });
+
           response = NextResponse.next({ request });
-          list.forEach(({ name, value, options }) => response.cookies.set(name, value, options));
+
+          list.forEach(({ name, value, options }) => {
+            response.cookies.set(name, value, options);
+          });
         },
       },
     },
@@ -28,18 +40,18 @@ export async function updateSession(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   const path = request.nextUrl.pathname;
-  const isPublic = PUBLIC_PATHS.some((p) => path === p || path.startsWith(p + '/'));
+  const isPublic = PUBLIC_PATHS.some((p) => path === p || path.startsWith(p + "/"));
 
   if (!user && !isPublic) {
     const url = request.nextUrl.clone();
-    url.pathname = '/login';
-    url.search = '';
+    url.pathname = "/login";
+    url.search = "";
     return NextResponse.redirect(url);
   }
   if (user && isPublic) {
     const url = request.nextUrl.clone();
-    url.pathname = '/';
-    url.search = '';
+    url.pathname = "/";
+    url.search = "";
     return NextResponse.redirect(url);
   }
   return response;
