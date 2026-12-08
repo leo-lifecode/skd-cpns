@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { login } from '@/app/auth-actions';
 import { Alert, AuthShell } from '@/components/auth-shell';
-import { Button } from '@/components/ui/button';
+import { SubmitButton } from '@/components/submit-button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
-export default function LoginPage({ searchParams }: { searchParams: { error?: string; info?: string } }) {
+export default function LoginPage({ searchParams }: { searchParams: { error?: string; info?: string; t?: string } }) {
   return (
     <AuthShell
       title="Masuk"
@@ -30,9 +30,7 @@ export default function LoginPage({ searchParams }: { searchParams: { error?: st
           <Label htmlFor="password">Kata sandi</Label>
           <Input id="password" name="password" type="password" autoComplete="current-password" required />
         </div>
-        <Button type="submit" size="lg" className="w-full">
-          Masuk
-        </Button>
+        <SubmitButton key={searchParams.t ?? 'awal'} size="lg" className="w-full" pendingText="Sedang masuk...">Masuk</SubmitButton>
       </form>
     </AuthShell>
   );

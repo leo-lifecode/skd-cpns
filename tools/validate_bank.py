@@ -73,16 +73,16 @@ def main() -> int:
         if keys != KEYS:
             err(qid, f"opsi harus tepat A-E berurutan, ditemukan {keys}")
             continue
-        texts = [norm(o.get("text", "")) for o in opts if not o.get("svg")]
+        texts = [re.sub(r"\s+", " ", o.get("text", "").strip()) for o in opts if not o.get("svg")]  # peka huruf besar-kecil
         if len(texts) != len(set(texts)):
             err(qid, "ada opsi dengan teks sama")
         for o in opts:
             if not o.get("text") and not o.get("svg"):
                 err(qid, f"opsi {o.get('key')} kosong")
 
-        body_key = norm(it.get("body", ""))
+        body_key = (norm(it.get("body", "")), tuple(norm(o.get("text", "")) for o in opts))
         if body_key in seen_bodies and not it.get("body_svg"):
-            err(qid, f"teks soal sama dengan {seen_bodies[body_key]}")
+            err(qid, f"soal dan opsi sama dengan {seen_bodies[body_key]}")
         seen_bodies.setdefault(body_key, qid)
 
         for label, svg in [("body_svg", it.get("body_svg"))] + [(f"opsi {o['key']}", o.get("svg")) for o in opts]:
@@ -131,6 +131,23 @@ def main() -> int:
             top, n = c.most_common(1)[0]
             if n / total > 0.32:
                 warnings.append(f"{st}: huruf {top} terlalu sering jadi kunci ({n}/{total}). Acak ulang posisi kunci.")
+
+    # Bias panjang opsi: kunci yang hampir selalu opsi terpanjang bisa diakali peserta.
+    for st in ("TWK", "TKP"):
+        pool_ = [i for i in items if i.get("subtest") == st and "options" in i]
+        if len(pool_) >= 20:
+            hit = 0
+            for i in pool_:
+                lens = {o["key"]: len(o.get("text", "")) for o in i["options"]}
+                if st == "TWK":
+                    key = i.get("answer")
+                else:
+                    sc = i.get("tkp_scores") or {}
+                    key = max(sc, key=sc.get) if sc else None
+                hit += max(lens, key=lens.get) == key
+            share = hit / len(pool_)
+            if share > 0.6:
+                warnings.append(f"{st}: kunci adalah opsi terpanjang pada {share:.0%} soal. Peserta bisa mengakali dengan memilih opsi terpanjang. Seimbangkan panjang opsi pada soal baru.")
 
     by_st = Counter(it.get("subtest") for it in items)
     print(f"Total {len(items)} soal  |  TWK {by_st['TWK']}  TIU {by_st['TIU']}  TKP {by_st['TKP']}")

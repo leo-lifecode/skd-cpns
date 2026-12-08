@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Loader2, Play } from 'lucide-react';
+import { BlockingOverlay } from '@/components/page-loading';
 import { Button } from '@/components/ui/button';
 
 export function StartButton({ resume = false }: { resume?: boolean }) {
@@ -21,7 +22,7 @@ export function StartButton({ resume = false }: { resume?: boolean }) {
         setLoading(false);
         return;
       }
-      router.push(`/tryout/${json.id}`);
+      router.push(`/tryout/${json.id}`); // loading tetap tampil sampai halaman ujian terbuka
     } catch {
       setError('Tidak dapat terhubung ke server. Periksa koneksi internet.');
       setLoading(false);
@@ -39,6 +40,7 @@ export function StartButton({ resume = false }: { resume?: boolean }) {
           {error}
         </p>
       )}
+      {loading && <BlockingOverlay label={resume ? 'Membuka kembali ujianmu...' : 'Menyusun 110 soal untukmu...'} hint="Soal yang pernah salah ikut dimasukkan. Mohon tunggu sebentar." />}
     </div>
   );
 }

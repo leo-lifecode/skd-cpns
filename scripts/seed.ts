@@ -5,11 +5,18 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import WebSocket from 'ws';
 import { config } from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
 
 config({ path: '.env.local' });
 
+// Suntikkan WebSocket ke global scope untuk kompatibilitas Node.js < 22
+if (!globalThis.WebSocket) {
+  (globalThis as any).WebSocket = WebSocket;
+}
+
+// ... kode seed Anda selanjutnya
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
 if (!url || !key) {

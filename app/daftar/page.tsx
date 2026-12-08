@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { signup } from '@/app/auth-actions';
 import { Alert, AuthShell } from '@/components/auth-shell';
-import { Button } from '@/components/ui/button';
+import { SubmitButton } from '@/components/submit-button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
-export default function DaftarPage({ searchParams }: { searchParams: { error?: string } }) {
+export default function DaftarPage({ searchParams }: { searchParams: { error?: string; t?: string } }) {
   return (
     <AuthShell
       title="Buat akun"
@@ -34,9 +34,7 @@ export default function DaftarPage({ searchParams }: { searchParams: { error?: s
           <Input id="password" name="password" type="password" autoComplete="new-password" minLength={6} required />
           <p className="text-xs text-muted-foreground">Minimal 6 karakter.</p>
         </div>
-        <Button type="submit" size="lg" className="w-full">
-          Daftar
-        </Button>
+        <SubmitButton key={searchParams.t ?? 'awal'} size="lg" className="w-full" pendingText="Membuat akun...">Daftar</SubmitButton>
       </form>
     </AuthShell>
   );

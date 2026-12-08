@@ -1,7 +1,6 @@
-import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { ReviewList } from '@/components/review-list';
-import { Button } from '@/components/ui/button';
+import { NavButton } from '@/components/nav-button';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { createClient } from '@/lib/supabase/server';
 import type { ReviewItem, Subtest } from '@/lib/types';
@@ -60,12 +59,12 @@ export default async function ReviewPage({ params }: { params: { id: string } })
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-bold">Review soal</h1>
         <div className="flex gap-2">
-          <Button asChild variant="outline" size="sm">
-            <Link href={`/hasil/${attempt.id}`}>Lihat nilai</Link>
-          </Button>
-          <Button asChild variant="outline" size="sm">
-            <Link href="/">Beranda</Link>
-          </Button>
+          <NavButton variant="outline" size="sm" href={`/hasil/${attempt.id}`}>
+            Lihat nilai
+          </NavButton>
+          <NavButton variant="outline" size="sm" href="/">
+            Beranda
+          </NavButton>
         </div>
       </div>
       <ReviewList items={items} />

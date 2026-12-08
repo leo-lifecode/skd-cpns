@@ -10,7 +10,9 @@
     "seed": "tsx scripts/seed.ts",
     "validate": "python3 tools/validate_bank.py",
     "gen:tiu": "python3 tools/generate_tiu.py",
-    "verify": "python3 tools/verify_numerik.py"
+    "verify": "python3 tools/verify_numerik.py",
+    "build:bank": "python3 tools/build_bank.py",
+    "bank:all": "python3 tools/generate_tiu.py && python3 tools/build_bank.py && python3 tools/validate_bank.py && python3 tools/verify_numerik.py"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.1.0",
@@ -31,6 +33,7 @@
     "@types/node": "^20.14.0",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
+    "@types/ws": "^8.18.2",
     "autoprefixer": "^10.4.20",
     "dotenv": "^16.4.5",
     "eslint": "^8.57.0",
@@ -38,6 +41,7 @@
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.13",
     "tsx": "^4.19.0",
-    "typescript": "^5.5.0"
+    "typescript": "^5.5.0",
+    "ws": "^8.23.1"
   }
 }

@@ -1,0 +1,2015 @@
+[
+ {
+  "id": "twk-nasionalisme-001",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah dinas membeli peralatan kantor. Tersedia dua penawaran dengan spesifikasi sama: produk dalam negeri bersertifikat TKDN dengan harga wajar, dan produk impor yang sedikit lebih murah. Sikap pegawai pengadaan yang paling mencerminkan semangat kebangsaan sekaligus aturan pengadaan adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memilih produk dalam negeri karena spesifikasinya terpenuhi dan harganya wajar, serta mencatat alasan pemilihannya"
+   },
+   {
+    "key": "B",
+    "text": "Menyerahkan pilihan kepada penyedia yang paling cepat memberi penawaran"
+   },
+   {
+    "key": "C",
+    "text": "Memilih produk impor karena lebih murah, sebab penghematan anggaran selalu lebih penting daripada asal produk"
+   },
+   {
+    "key": "D",
+    "text": "Memilih produk dalam negeri yang lebih mahal walaupun spesifikasinya belum memenuhi kebutuhan"
+   },
+   {
+    "key": "E",
+    "text": "Menolak semua produk impor tanpa menilai spesifikasi demi menunjukkan kecintaan pada negeri"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Nasionalisme dalam pekerjaan berarti mendukung produk bangsa sendiri secara bertanggung jawab: syarat terpenuhi, harga wajar, dan keputusan dapat dipertanggungjawabkan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Menyerahkan keputusan kepada penyedia melepaskan tanggung jawab pengadaan. |\n| C | Hemat bukan satu-satunya ukuran; aturan mendorong produk dalam negeri bila memenuhi syarat. |\n| D | Mengorbankan kebutuhan fungsional demi simbol bukan sikap yang bertanggung jawab. |\n| E | Nasionalisme tidak berarti menolak apa pun yang asing tanpa menimbang kebutuhan. |\n\n> **Trik cepat:** Syarat teknis dan kewajaran harga dulu, baru preferensi produk dalam negeri."
+ },
+ {
+  "id": "twk-nasionalisme-002",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam sebuah diskusi, seorang rekan berkata bahwa bangsa kita pasti lebih unggul daripada bangsa mana pun sehingga tidak perlu belajar dari negara lain. Tanggapan yang paling sejalan dengan nasionalisme yang sehat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengusulkan agar kerja sama dengan bangsa lain dihentikan untuk menjaga kemurnian budaya"
+   },
+   {
+    "key": "B",
+    "text": "Menyatakan semua hal dari luar negeri lebih baik agar rekan itu sadar"
+   },
+   {
+    "key": "C",
+    "text": "Bangga atas capaian bangsa sendiri sambil mau belajar dari praktik baik bangsa lain untuk memajukan negeri"
+   },
+   {
+    "key": "D",
+    "text": "Mengabaikan diskusi karena urusan kebangsaan bukan tugas seorang pegawai"
+   },
+   {
+    "key": "E",
+    "text": "Menyetujuinya karena kebanggaan harus mutlak agar rasa cinta tanah air tidak luntur"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Nasionalisme yang sehat menumbuhkan kebanggaan tanpa merendahkan bangsa lain dan tetap terbuka belajar. Kebanggaan yang menutup diri disebut chauvinisme.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Menutup kerja sama tidak diperlukan untuk melestarikan budaya dan merugikan kemajuan. |\n| B | Merendahkan bangsa sendiri sama ekstremnya dan tidak membangun. |\n| D | Kebangsaan adalah tanggung jawab setiap warga negara, termasuk pegawai. |\n| E | Kebanggaan mutlak yang menutup koreksi adalah chauvinisme. |\n\n> **Trik cepat:** Bangga tanpa merendahkan, terbuka tanpa kehilangan jati diri."
+ },
+ {
+  "id": "twk-nasionalisme-003",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sumpah Pemuda pada 28 Oktober 1928 sering disebut tonggak persatuan nasional. Pernyataan yang paling tepat tentang makna ikrar tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pemuda sepakat menghapus seluruh budaya daerah agar tercipta satu kebudayaan yang seragam"
+   },
+   {
+    "key": "B",
+    "text": "Pemuda dari beragam daerah dan organisasi menegaskan satu tanah air, satu bangsa, dan satu bahasa persatuan tanpa meniadakan keberagaman asal mereka"
+   },
+   {
+    "key": "C",
+    "text": "Pemuda membentuk pemerintahan sementara yang menggantikan pemerintah Hindia Belanda"
+   },
+   {
+    "key": "D",
+    "text": "Pemuda menetapkan bahasa daerah dengan penutur terbanyak sebagai bahasa nasional"
+   },
+   {
+    "key": "E",
+    "text": "Pemuda menyatakan kemerdekaan Indonesia secara resmi kepada pemerintah kolonial"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Sumpah Pemuda adalah ikrar tiga hal: bertumpah darah satu, berbangsa satu, dan menjunjung bahasa persatuan, yaitu bahasa Indonesia.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Ikrar menyatukan, bukan menyeragamkan; budaya daerah tetap dihormati. |\n| C | Sumpah Pemuda adalah ikrar bersama, bukan pembentukan pemerintahan. |\n| D | Bahasa persatuan adalah bahasa Indonesia yang berakar dari bahasa Melayu sebagai bahasa penghubung, bukan bahasa daerah dengan penutur terbanyak. |\n| E | Proklamasi kemerdekaan baru dibacakan 17 Agustus 1945. |\n\n> **Trik cepat:** Sumpah Pemuda = tiga ikrar (tanah air, bangsa, bahasa), bukan pernyataan merdeka."
+ },
+ {
+  "id": "twk-nasionalisme-004",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Indische Partij yang berdiri pada 1912 dikenal sebagai partai politik pertama di Hindia Belanda. Ciri yang paling membedakannya dari organisasi pergerakan sebelumnya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Bergerak di bidang keagamaan dan menolak seluruh kegiatan politik"
+   },
+   {
+    "key": "B",
+    "text": "Berjuang memperoleh kedudukan lebih baik dalam pemerintahan kolonial tanpa menuntut kemerdekaan"
+   },
+   {
+    "key": "C",
+    "text": "Terbatas pada kaum priayi Jawa dan berfokus pada pendidikan dan kebudayaan"
+   },
+   {
+    "key": "D",
+    "text": "Menghimpun pedagang pribumi untuk menghadapi dominasi pedagang asing di bidang ekonomi"
+   },
+   {
+    "key": "E",
+    "text": "Terbuka bagi semua golongan yang menetap di Hindia dan secara tegas menuntut kemerdekaan dari pemerintah kolonial"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Indische Partij didirikan Tiga Serangkai (E.F.E. Douwes Dekker, Tjipto Mangoenkoesoemo, Soewardi Soerjaningrat). Sifatnya politik, lintas golongan, dan menuntut Hindia merdeka.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Indische Partij justru organisasi politik. |\n| B | Tuntutannya kemerdekaan, bukan sekadar kedudukan dalam pemerintahan. |\n| C | Itu ciri Budi Utomo pada masa awal (1908). |\n| D | Itu ciri Sarekat Dagang Islam yang berdiri 1905. |\n\n> **Trik cepat:** Urutan ciri: Budi Utomo (pendidikan, budaya), Sarekat Dagang Islam (ekonomi), Indische Partij (politik, merdeka)."
+ },
+ {
+  "id": "twk-nasionalisme-005",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Mengapa 20 Mei 1908 diperingati sebagai Hari Kebangkitan Nasional padahal Budi Utomo pada awalnya beranggotakan terbatas dan bersifat kedaerahan?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Karena Budi Utomo berhasil mengusir pemerintah kolonial dari Pulau Jawa"
+   },
+   {
+    "key": "B",
+    "text": "Karena Budi Utomo menyatukan seluruh suku bangsa dalam satu ikrar"
+   },
+   {
+    "key": "C",
+    "text": "Karena Budi Utomo merumuskan dasar negara Indonesia"
+   },
+   {
+    "key": "D",
+    "text": "Karena Budi Utomo menjadi organisasi modern pertama yang menumbuhkan kesadaran berorganisasi untuk memajukan bangsa dan mendorong lahirnya organisasi pergerakan lain"
+   },
+   {
+    "key": "E",
+    "text": "Karena Budi Utomo yang pertama kali menuntut kemerdekaan Indonesia secara tegas"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Nilai Budi Utomo terletak pada perannya sebagai pelopor organisasi modern di bidang pendidikan dan kebudayaan yang menginspirasi pergerakan berikutnya.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Budi Utomo tidak mengusir pemerintah kolonial. |\n| B | Ikrar persatuan pemuda adalah Sumpah Pemuda 1928. |\n| C | Dasar negara dibahas pada sidang BPUPKI tahun 1945. |\n| E | Tuntutan merdeka yang tegas muncul belakangan, misalnya pada Indische Partij. |\n\n> **Trik cepat:** Budi Utomo dihargai sebagai perintis kesadaran berorganisasi, bukan karena tuntutan merdeka."
+ },
+ {
+  "id": "twk-nasionalisme-006",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Di grup pesan warga beredar narasi yang menuding satu suku sebagai penyebab kerusuhan, lengkap dengan potongan video tanpa keterangan sumber. Sikap seorang pegawai yang menerimanya sebaiknya ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meneruskannya dengan tambahan peringatan agar warga waspada, karena lebih baik berjaga-jaga"
+   },
+   {
+    "key": "B",
+    "text": "Keluar dari grup agar tidak terseret perdebatan yang memecah belah"
+   },
+   {
+    "key": "C",
+    "text": "Tidak menyebarkannya, memeriksa kebenarannya lewat sumber resmi, lalu meluruskan di grup dengan data terverifikasi dan nada yang menyejukkan"
+   },
+   {
+    "key": "D",
+    "text": "Melaporkan ke aparat tanpa memeriksa isinya, lalu membagikan laporan itu ke grup"
+   },
+   {
+    "key": "E",
+    "text": "Membalas dengan narasi serupa terhadap suku lain agar adil"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Nasionalisme berarti menjaga persatuan: tidak ikut menguatkan narasi yang belum terverifikasi dan aktif meluruskannya secara bertanggung jawab.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Meneruskan, apa pun peringatannya, ikut menyebarkan informasi yang belum terbukti. |\n| B | Menghindar tidak menghentikan hoaks dan melewatkan kesempatan meluruskan. |\n| D | Melapor tanpa verifikasi lalu membagikannya tetap memperluas informasi yang mungkin keliru. |\n| E | Membalas dengan narasi serupa justru memperlebar perpecahan. |\n\n> **Trik cepat:** Urutan aman: berhenti, periksa, luruskan, baru laporkan bila perlu."
+ },
+ {
+  "id": "twk-nasionalisme-007",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tim di sebuah kantor terdiri dari pegawai berbagai suku dan agama. Menjelang rapat penting, muncul usul agar rapat tidak diadakan pada jam ibadah salah satu rekan. Pandangan yang paling mencerminkan semangat persatuan adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyesuaikan jadwal agar semua dapat hadir dan beribadah, karena persatuan dibangun dengan saling menghormati kebutuhan"
+   },
+   {
+    "key": "B",
+    "text": "Mengajak seluruh tim beribadah bersama agar seragam"
+   },
+   {
+    "key": "C",
+    "text": "Menyerahkan keputusan kepada rekan itu tanpa pembicaraan dengan tim"
+   },
+   {
+    "key": "D",
+    "text": "Menolak menyesuaikan karena aturan jam kerja berlaku sama bagi semua"
+   },
+   {
+    "key": "E",
+    "text": "Meminta rekan itu beribadah di lain waktu karena rapat lebih penting"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Persatuan tidak berarti seragam, tetapi saling menghormati. Penyesuaian jadwal yang wajar menjaga hak beribadah sekaligus kelancaran pekerjaan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Menyeragamkan ibadah melanggar kebebasan tiap orang. |\n| C | Membiarkan satu orang menanggung beban keputusan bukan sikap kebersamaan. |\n| D | Aturan jam kerja penting, tetapi kaku tanpa pertimbangan mengabaikan hak beribadah yang dijamin konstitusi. |\n| E | Menomorduakan ibadah demi rapat tidak menunjukkan penghormatan. |\n\n> **Trik cepat:** Persatuan = menghormati perbedaan, bukan menyeragamkan."
+ },
+ {
+  "id": "twk-nasionalisme-008",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Setelah banjir melanda lingkungannya, seorang pegawai yang sedang libur ikut membersihkan rumah ibadah dan fasilitas umum bersama warga lintas agama, tanpa diminta siapa pun. Nilai kebangsaan yang paling menonjol dari tindakannya adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tanggung jawab jabatan yang melekat pada status pegawai pemerintah"
+   },
+   {
+    "key": "B",
+    "text": "Gotong royong dan rasa senasib sebagai sesama warga bangsa lintas golongan"
+   },
+   {
+    "key": "C",
+    "text": "Kemandirian ekonomi warga dalam memenuhi kebutuhan sendiri"
+   },
+   {
+    "key": "D",
+    "text": "Disiplin menaati aturan yang berlaku di lingkungan tempat tinggal"
+   },
+   {
+    "key": "E",
+    "text": "Rela berkorban mempertahankan kedaulatan negara dari ancaman luar"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Ia bertindak di luar jam dinas, tanpa perintah, dan lintas agama. Itu cerminan gotong royong dan solidaritas kebangsaan, bukan kewajiban jabatan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Ia bertindak di luar tugas dan tanpa perintah, jadi bukan karena jabatan. |\n| C | Kegiatan ini tidak berbicara tentang kemandirian ekonomi. |\n| D | Tidak ada aturan yang diceritakan; yang menonjol adalah kepedulian bersama. |\n| E | Tidak ada ancaman dari luar pada kasus ini; itu konteks bela negara. |\n\n> **Trik cepat:** Cari tiga petunjuk: di luar tugas, tanpa perintah, lintas golongan. Itu ciri gotong royong."
+ },
+ {
+  "id": "twk-nasionalisme-009",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhimpunan Indonesia di Belanda menerbitkan majalah bernama Indonesia Merdeka dan sejak 1925 menggunakan nama Indonesia sebagai identitas perjuangannya. Hal ini menunjukkan ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pembagian perjuangan berdasarkan daerah asal masing-masing anggota"
+   },
+   {
+    "key": "B",
+    "text": "Penolakan terhadap pendidikan modern sebagai alat penjajah"
+   },
+   {
+    "key": "C",
+    "text": "Dukungan terhadap pemerintah kolonial dalam memperbaiki nasib pribumi"
+   },
+   {
+    "key": "D",
+    "text": "Keinginan para mahasiswa untuk menetap di Belanda dan menjadi warga negaranya"
+   },
+   {
+    "key": "E",
+    "text": "Tumbuhnya kesadaran memakai identitas bersama bernama Indonesia yang melampaui sekat kedaerahan"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Penggunaan nama Indonesia pada organisasi dan majalah menegaskan kebangsaan bersama yang tidak lagi terpecah oleh asal daerah, sebuah langkah penting menuju persatuan nasional.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Penamaan Indonesia justru mempersatukan, bukan membagi per daerah. |\n| B | Para anggotanya justru bersekolah di Belanda. |\n| C | Judul Indonesia Merdeka menunjukkan tuntutan kemerdekaan, bukan dukungan pada kolonial. |\n| D | Tidak ada petunjuk keinginan menetap; tujuannya perjuangan bangsa. |\n\n> **Trik cepat:** Perhatikan kata kunci nama dan judul: Indonesia, Merdeka. Keduanya simbol kebangsaan."
+ },
+ {
+  "id": "twk-nasionalisme-010",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Konferensi Asia-Afrika di Bandung pada 1955 menghasilkan Dasasila Bandung. Dari sudut pandang nasionalisme Indonesia, peran penting konferensi ini adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membentuk pemerintahan bersama negara-negara peserta"
+   },
+   {
+    "key": "B",
+    "text": "Menetapkan batas wilayah laut Indonesia secara internasional"
+   },
+   {
+    "key": "C",
+    "text": "Menjadikan Indonesia anggota resmi salah satu blok kekuatan besar dunia"
+   },
+   {
+    "key": "D",
+    "text": "Menegaskan solidaritas bangsa-bangsa terjajah dan sikap menentang penjajahan sesuai amanat Pembukaan UUD 1945, sekaligus mengangkat peran Indonesia di dunia"
+   },
+   {
+    "key": "E",
+    "text": "Mengakhiri seluruh konflik bersenjata di Asia dan Afrika"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Konferensi Asia-Afrika (18 sampai 24 April 1955) menghimpun negara-negara yang baru merdeka atau masih terjajah dalam semangat anti-kolonialisme dan perdamaian, sejalan dengan Pembukaan UUD 1945.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Konferensi tidak membentuk pemerintahan bersama. |\n| B | Batas laut ditegaskan lewat Deklarasi Djuanda 1957, bukan konferensi ini. |\n| C | Indonesia menganut politik bebas aktif dan tidak bergabung dengan blok mana pun. |\n| E | Konferensi tidak mengakhiri konflik bersenjata. |\n\n> **Trik cepat:** KAA = solidaritas anti-penjajahan dan perdamaian; Deklarasi Djuanda = wilayah laut."
+ },
+ {
+  "id": "twk-nasionalisme-011",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Teks Proklamasi dibacakan pada 17 Agustus 1945. Sikap yang paling tepat untuk mengisi kemerdekaan bagi seorang aparatur sipil negara masa kini adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menjalankan tugas pelayanan secara profesional, jujur, dan berorientasi pada kepentingan rakyat sebagai tanggung jawab atas kemerdekaan"
+   },
+   {
+    "key": "B",
+    "text": "Mengutamakan kepentingan kelompok asal agar daerahnya maju lebih dulu"
+   },
+   {
+    "key": "C",
+    "text": "Mengikuti upacara bendera setiap tahun dan berhenti pada kegiatan seremonial"
+   },
+   {
+    "key": "D",
+    "text": "Menolak seluruh kerja sama dengan pihak asing sebagai wujud kemerdekaan"
+   },
+   {
+    "key": "E",
+    "text": "Mengenang perjuangan pahlawan lewat media sosial setiap peringatan hari besar"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Mengisi kemerdekaan berarti mewujudkan tujuan negara melalui kerja nyata, yaitu melayani rakyat dengan jujur dan profesional.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Mengutamakan kelompok bertentangan dengan persatuan dan keadilan. |\n| C | Upacara bermakna, tetapi hanya seremoni tidak cukup mengisi kemerdekaan. |\n| D | Kerja sama internasional yang setara tidak bertentangan dengan kemerdekaan. |\n| E | Mengenang itu baik, tetapi belum menjadi kontribusi nyata. |\n\n> **Trik cepat:** Jawaban nasionalisme untuk ASN hampir selalu berujung pada kerja nyata yang melayani rakyat."
+ },
+ {
+  "id": "twk-nasionalisme-012",
+  "subtest": "TWK",
+  "kategori": "Nasionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Menurut Undang-Undang tentang Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan, tindakan yang benar terhadap Bendera Negara Sang Merah Putih yang sudah luntur dan robek adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tetap mengibarkannya sampai rangkaian upacara selesai agar tidak mengganggu acara"
+   },
+   {
+    "key": "B",
+    "text": "Tidak mengibarkannya lagi dan menggantinya dengan Bendera Negara yang baru dan layak"
+   },
+   {
+    "key": "C",
+    "text": "Mengibarkannya di bawah bendera organisasi karena masih terlihat merah putih"
+   },
+   {
+    "key": "D",
+    "text": "Memasangnya sebagai hiasan dengan tambahan lencana kantor"
+   },
+   {
+    "key": "E",
+    "text": "Menambal dan menyulam namanya di bendera agar mudah dikenali"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Undang-undang melarang mengibarkan Bendera Negara yang rusak, robek, kusut, luntur, atau kusam. Dilarang juga menulis atau menyulam tanda lain pada bendera, memasang lencana, memakainya untuk reklame, atau mengibarkannya di bawah bendera atau lambang apa pun.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Bendera yang rusak tidak boleh dikibarkan, termasuk untuk acara. |\n| C | Bendera negara tidak boleh dikibarkan di bawah bendera atau lambang lain. |\n| D | Memasang lencana atau benda lain pada bendera dilarang. |\n| E | Menyulam atau menulis tanda pada bendera dilarang. |\n\n> **Trik cepat:** Bendera negara harus layak, polos, dan tidak berada di bawah bendera lain."
+ },
+ {
+  "id": "twk-integritas-001",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang petugas layanan menyadari data yang ia input kemarin keliru. Secara sistem, kekeliruan itu tidak akan terdeteksi. Ia memilih mengungkapkannya kepada atasan walau berisiko ditegur, lalu memperbaiki data tersebut. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Jujur, karena ia mengungkap kekeliruan yang tidak akan diketahui orang lain"
+   },
+   {
+    "key": "B",
+    "text": "Peduli, karena ia memikirkan dampak data keliru bagi pemohon"
+   },
+   {
+    "key": "C",
+    "text": "Mandiri, karena ia menyelesaikan masalah tanpa menunggu perintah"
+   },
+   {
+    "key": "D",
+    "text": "Tanggung jawab, karena ia memperbaiki data yang menjadi tugasnya"
+   },
+   {
+    "key": "E",
+    "text": "Disiplin, karena ia memeriksa kembali hasil pekerjaannya"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Petunjuk kuncinya adalah kekeliruan yang tidak akan terdeteksi, tetapi tetap diungkapkan. Itulah inti kejujuran.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Dampak bagi pemohon tidak menjadi alasan yang disebut. |\n| C | Ia justru melapor kepada atasan, bukan bekerja sendirian tanpa pelaporan. |\n| D | Memperbaiki memang bentuk tanggung jawab, tetapi inti cerita adalah keputusan mengungkapkan. |\n| E | Memeriksa ulang tidak disebut dalam cerita. |\n\n> **Trik cepat:** Tanyakan: apa tindakan yang paling sulit dan paling berisiko? Itu biasanya nilai yang ditanyakan."
+ },
+ {
+  "id": "twk-integritas-002",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Menjelang hari raya, perusahaan rekanan mengirim parsel berisi barang bernilai ke rumah seorang pegawai yang menangani pembayaran proyek perusahaan itu. Pegawai tersebut tidak sempat menolak saat kurir mengantar. Tindakan yang paling tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyimpannya karena sudah telanjur diterima dan tidak diminta"
+   },
+   {
+    "key": "B",
+    "text": "Mengembalikannya diam-diam tanpa melapor agar hubungan kerja tetap baik"
+   },
+   {
+    "key": "C",
+    "text": "Melaporkan penerimaan parsel itu kepada KPK atau unit pengendali gratifikasi instansi paling lambat 30 hari kerja sejak diterima"
+   },
+   {
+    "key": "D",
+    "text": "Menunggu pembayaran proyek selesai baru memutuskan"
+   },
+   {
+    "key": "E",
+    "text": "Membagikan isinya kepada rekan kerja agar tidak dianggap menikmati sendiri"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Pemberian yang berhubungan dengan jabatan wajib dilaporkan paling lambat 30 hari kerja sejak diterima (Pasal 12C Undang-Undang Pemberantasan Tindak Pidana Korupsi).\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Penerimaan yang tidak dilaporkan dapat dianggap suap bila berhubungan dengan jabatan. |\n| B | Pengembalian diam-diam tidak meninggalkan catatan yang melindungi pegawai. |\n| D | Menunda melewati batas waktu pelaporan dan memperkuat dugaan pengaruh. |\n| E | Membagikan tidak menghapus kewajiban melapor dan memperluas masalah. |\n\n> **Trik cepat:** Gratifikasi terkait jabatan: tolak bila bisa; bila tidak, lapor dalam 30 hari kerja."
+ },
+ {
+  "id": "twk-integritas-003",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai ditunjuk sebagai anggota panitia seleksi penyedia. Ia baru menyadari salah satu peserta adalah perusahaan milik kakak kandungnya. Sikap yang paling sesuai dengan prinsip integritas adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengungkapkan hubungan itu secara tertulis dan mengundurkan diri dari penilaian perusahaan tersebut"
+   },
+   {
+    "key": "B",
+    "text": "Tetap menilai karena yakin dirinya akan objektif"
+   },
+   {
+    "key": "C",
+    "text": "Menilai seperti biasa tetapi memberi nilai terendah agar tidak dicurigai"
+   },
+   {
+    "key": "D",
+    "text": "Diam saja karena belum ada yang mengetahui hubungan itu"
+   },
+   {
+    "key": "E",
+    "text": "Meminta kakaknya tidak ikut seleksi tanpa memberi tahu panitia"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Konflik kepentingan harus diungkapkan dan dihindari, bukan dikelola sendiri. Keyakinan akan objektif tidak menghapus potensi pengaruh dan persepsi memihak.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Keyakinan pribadi tidak cukup; konflik kepentingan harus dikelola secara transparan. |\n| C | Nilai sengaja rendah juga bentuk keberpihakan terbalik dan tidak adil. |\n| D | Menyembunyikan konflik kepentingan melanggar kejujuran. |\n| E | Meminta tanpa pemberitahuan tidak menyelesaikan konflik dan dapat dianggap pengaturan. |\n\n> **Trik cepat:** Konflik kepentingan: ungkapkan, lalu jauhkan diri dari keputusan."
+ },
+ {
+  "id": "twk-integritas-004",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai selalu mencatat kehadiran sesuai jam sebenarnya. Suatu pagi banjir membuatnya terlambat satu jam. Ia tetap menulis jam kedatangan yang sebenarnya dan menyampaikan alasan apa adanya, padahal bisa saja menulis jam yang lebih awal. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mandiri, karena ia mengambil keputusan sendiri tanpa arahan atasan"
+   },
+   {
+    "key": "B",
+    "text": "Peduli, karena ia memikirkan dampak keterlambatan bagi pekerjaan rekan"
+   },
+   {
+    "key": "C",
+    "text": "Disiplin, karena ia terbiasa menaati jam kerja"
+   },
+   {
+    "key": "D",
+    "text": "Jujur, karena ia mencatat keterlambatan apa adanya meski dapat menimbulkan teguran"
+   },
+   {
+    "key": "E",
+    "text": "Kerja keras, karena ia tetap berangkat meski kondisi sulit"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Fokus soal ada pada pilihan antara menulis jam sebenarnya atau yang lebih awal. Memilih apa adanya meski berisiko ditegur adalah kejujuran.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Soal tidak menyoroti keputusan tanpa arahan. |\n| B | Dampak pada rekan tidak disebut. |\n| C | Ia justru terlambat, jadi disiplin waktu bukan inti tindakannya. |\n| E | Berangkat dalam kondisi sulit bukan hal yang ditanyakan. |\n\n> **Trik cepat:** Soal yang menyebut kesempatan berbuat curang tetapi tidak dilakukan biasanya menguji kejujuran."
+ },
+ {
+  "id": "twk-integritas-005",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai mengetahui atasannya meminta potongan dari honorarium panitia kegiatan. Setelah mengumpulkan bukti, ia melapor melalui saluran pelaporan pelanggaran resmi dengan identitas dirahasiakan, meski takut akan dampaknya pada kariernya. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Peduli, karena ia memperhatikan kesejahteraan panitia lain"
+   },
+   {
+    "key": "B",
+    "text": "Disiplin, karena ia mengikuti prosedur pelaporan yang berlaku"
+   },
+   {
+    "key": "C",
+    "text": "Adil, karena ia membela hak rekan-rekan yang dirugikan"
+   },
+   {
+    "key": "D",
+    "text": "Jujur, karena ia tidak menutupi kenyataan yang diketahuinya"
+   },
+   {
+    "key": "E",
+    "text": "Berani, karena ia menyampaikan kebenaran dan melawan pelanggaran meski ada risiko bagi dirinya"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Kata kuncinya adalah takut akan dampak tetapi tetap bertindak. Itulah keberanian. Nilai lain ada unsurnya, tetapi tidak sekuat risiko pribadi yang ia tanggung.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Kepedulian terhadap panitia lain bukan fokus tindakan. |\n| B | Mengikuti prosedur adalah cara, bukan nilai yang menonjol. |\n| C | Membela hak orang lain memang ada, tetapi bukan penentu utama. |\n| D | Kejujuran mendasari, tetapi risiko yang diambil membuat keberanian lebih menonjol. |\n\n> **Trik cepat:** Cari kata risiko atau takut. Jika tetap bertindak, nilainya berani."
+ },
+ {
+  "id": "twk-integritas-006",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pejabat mampu membeli kendaraan mewah, tetapi memilih memakai kendaraan dinas hanya untuk keperluan dinas, berangkat kerja dengan kendaraan pribadi yang biasa saja, dan tidak memamerkan kekayaan di media sosial. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tanggung jawab, karena ia menjaga aset negara dengan baik"
+   },
+   {
+    "key": "B",
+    "text": "Sederhana, karena ia bergaya hidup wajar dan tidak berlebihan meski memiliki kemampuan"
+   },
+   {
+    "key": "C",
+    "text": "Disiplin, karena ia menaati aturan penggunaan kendaraan dinas"
+   },
+   {
+    "key": "D",
+    "text": "Jujur, karena ia tidak menyalahgunakan fasilitas negara"
+   },
+   {
+    "key": "E",
+    "text": "Mandiri, karena ia memenuhi kebutuhan transportasinya sendiri"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Tiga petunjuk bersama: mampu tetapi memilih biasa, tidak pamer, dan hemat fasilitas. Itu cerminan kesederhanaan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Menjaga aset hanya salah satu aspek. |\n| C | Menaati aturan ada, tetapi gaya hidup wajar adalah inti cerita. |\n| D | Tidak menyalahgunakan fasilitas hanya sebagian cerita. |\n| E | Transportasi mandiri tidak menjadi pokok. |\n\n> **Trik cepat:** Kata kunci kesederhanaan: mampu tetapi tidak berlebihan, tidak pamer."
+ },
+ {
+  "id": "twk-integritas-007",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pegawai baru diberi tugas menyusun laporan dengan format yang belum pernah ia kerjakan. Ia mempelajari contoh laporan terdahulu dan pedoman penyusunan, mencoba sendiri hingga draf selesai, lalu meminta masukan atasan atas draf tersebut. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Disiplin, karena ia mengikuti pedoman penyusunan yang ada"
+   },
+   {
+    "key": "B",
+    "text": "Jujur, karena ia mengakui belum pernah mengerjakan format tersebut"
+   },
+   {
+    "key": "C",
+    "text": "Mandiri, karena ia berusaha menyelesaikan tugas dengan kemampuan sendiri sebelum meminta masukan"
+   },
+   {
+    "key": "D",
+    "text": "Tanggung jawab, karena laporan itu merupakan tugasnya"
+   },
+   {
+    "key": "E",
+    "text": "Kerja keras, karena ia menambah jam kerja untuk menyelesaikan laporan"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Urutannya jelas: belajar sendiri, mencoba sendiri, baru meminta masukan. Itu ciri kemandirian.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Pedoman hanyalah alat; yang menonjol adalah inisiatif belajar sendiri. |\n| B | Pengakuan tidak disebut dalam cerita. |\n| D | Tugas yang diberikan memang tanggung jawab, tetapi bukan yang ditonjolkan. |\n| E | Penambahan jam kerja tidak disebut. |\n\n> **Trik cepat:** Belajar dan mencoba sebelum bertanya = mandiri."
+ },
+ {
+  "id": "twk-integritas-008",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai melihat rekan satu timnya kewalahan karena anggota keluarganya sakit. Tanpa diminta, ia menawarkan membagi sebagian tugas rekan itu, membicarakannya dengan atasan agar jadwal disesuaikan, dan memastikan target tim tetap tercapai. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Peduli, karena ia tanggap terhadap kesulitan rekan dan bertindak membantu secara tepat"
+   },
+   {
+    "key": "B",
+    "text": "Berani, karena ia berbicara kepada atasan"
+   },
+   {
+    "key": "C",
+    "text": "Tanggung jawab, karena ia menjaga target tim tetap tercapai"
+   },
+   {
+    "key": "D",
+    "text": "Kerja keras, karena ia menanggung pekerjaan tambahan"
+   },
+   {
+    "key": "E",
+    "text": "Adil, karena ia membagi beban tugas secara merata dalam tim"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Tindakan dimulai dari kepekaan terhadap kesulitan orang lain dan menawarkan bantuan tanpa diminta. Itu kepedulian.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Berbicara kepada atasan bukan tindakan berisiko di sini. |\n| C | Menjaga target hanya sebagian cerita. |\n| D | Kerja ekstra bukan inti cerita. |\n| E | Pembagian tugas adalah cara membantu, bukan prinsip pemerataan. |\n\n> **Trik cepat:** Tanpa diminta dan peka terhadap kesulitan orang lain mengarah ke peduli."
+ },
+ {
+  "id": "twk-integritas-009",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Unit keuangan menghadapi tenggat laporan dengan data yang terlambat masuk. Seorang pegawai menyusun ulang jadwal, mengerjakan bagian yang sudah bisa diselesaikan lebih dulu, dan bekerja ekstra secara wajar hingga laporan tuntas dengan kualitas yang ditetapkan. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Disiplin, karena ia menaati tenggat yang ditetapkan"
+   },
+   {
+    "key": "B",
+    "text": "Sederhana, karena ia tidak meminta tambahan sumber daya"
+   },
+   {
+    "key": "C",
+    "text": "Tanggung jawab, karena ia menyelesaikan tugas yang dibebankan"
+   },
+   {
+    "key": "D",
+    "text": "Kerja keras, karena ia gigih mengatasi hambatan dan mengerahkan upaya optimal mencapai target"
+   },
+   {
+    "key": "E",
+    "text": "Mandiri, karena ia mengatur sendiri jadwal kerjanya"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Cerita menekankan hambatan dan upaya ekstra untuk mencapai target dengan kualitas terjaga. Itu ciri kerja keras.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Tenggat adalah latar, bukan yang ditonjolkan. |\n| B | Kesederhanaan tidak dibahas. |\n| C | Tugas yang dibebankan memang tanggung jawab, tetapi yang ditonjolkan adalah ketekunan. |\n| E | Mengatur jadwal hanya sebagian cara. |\n\n> **Trik cepat:** Hambatan plus upaya ekstra untuk target menunjukkan kerja keras."
+ },
+ {
+  "id": "twk-integritas-010",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang petugas layanan menerima seorang pejabat yang meminta didahulukan dan seorang warga lanjut usia yang menunggu lebih lama. Petugas tetap melayani sesuai nomor antrean, mengikuti ketentuan prioritas yang berlaku bagi kelompok rentan, dan menjelaskan alasannya dengan sopan. Nilai integritas yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Jujur, karena ia menyampaikan aturan apa adanya"
+   },
+   {
+    "key": "B",
+    "text": "Adil, karena ia memperlakukan pemohon sesuai aturan tanpa membedakan kedudukan"
+   },
+   {
+    "key": "C",
+    "text": "Disiplin, karena ia menaati nomor antrean"
+   },
+   {
+    "key": "D",
+    "text": "Peduli, karena ia memperhatikan warga lanjut usia"
+   },
+   {
+    "key": "E",
+    "text": "Berani, karena ia menolak permintaan seorang pejabat"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Intinya memperlakukan orang sesuai aturan yang sama, tanpa terpengaruh kedudukan. Itu keadilan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Kejujuran bukan fokus soal ini. |\n| C | Antrean adalah alat, bukan nilai yang ditonjolkan. |\n| D | Kepedulian hanya sebagian, dan prioritas diberikan menurut aturan. |\n| E | Tidak ada risiko besar yang diceritakan. |\n\n> **Trik cepat:** Perlakuan setara tanpa membedakan kedudukan mengarah ke adil."
+ },
+ {
+  "id": "twk-integritas-011",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Manakah pernyataan yang paling tepat menggambarkan integritas seorang aparatur sipil negara?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kemampuan menyelesaikan tugas lebih cepat daripada rekan lain"
+   },
+   {
+    "key": "B",
+    "text": "Keselarasan antara nilai yang diyakini, ucapan, dan perbuatan, baik saat diawasi maupun tidak diawasi"
+   },
+   {
+    "key": "C",
+    "text": "Kepatuhan penuh pada perintah atasan dalam situasi apa pun"
+   },
+   {
+    "key": "D",
+    "text": "Kemampuan menjaga citra baik instansi di hadapan masyarakat"
+   },
+   {
+    "key": "E",
+    "text": "Tidak adanya catatan pelanggaran selama bekerja"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Integritas adalah konsistensi antara nilai, ucapan, dan perbuatan, termasuk ketika tidak ada yang mengawasi.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Kecepatan kerja adalah kinerja, bukan integritas. |\n| C | Kepatuhan buta tidak sama dengan integritas; perintah yang melanggar hukum harus ditolak. |\n| D | Citra tidak sama dengan perilaku yang sebenarnya. |\n| E | Ketiadaan catatan bisa terjadi karena pelanggaran belum diketahui. |\n\n> **Trik cepat:** Integritas = konsisten, bahkan saat tidak ada yang melihat."
+ },
+ {
+  "id": "twk-integritas-012",
+  "subtest": "TWK",
+  "kategori": "Integritas",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Penjelasan Pasal 12B Undang-Undang Pemberantasan Tindak Pidana Korupsi menyebut gratifikasi sebagai pemberian dalam arti luas. Contoh yang termasuk gratifikasi adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Piagam penghargaan resmi dari instansi atas prestasi kerja"
+   },
+   {
+    "key": "B",
+    "text": "Hadiah pernikahan dari kerabat dekat tanpa kaitan jabatan dan dalam batas kewajaran"
+   },
+   {
+    "key": "C",
+    "text": "Gaji dan tunjangan kinerja yang diterima pegawai setiap bulan"
+   },
+   {
+    "key": "D",
+    "text": "Honorarium narasumber yang diterima sesuai aturan atas kegiatan resmi instansi"
+   },
+   {
+    "key": "E",
+    "text": "Tiket perjalanan wisata gratis dari rekanan kepada pejabat pengadaan yang menangani kontraknya"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Gratifikasi mencakup uang, barang, rabat, komisi, pinjaman tanpa bunga, tiket perjalanan, penginapan, perjalanan wisata, pengobatan cuma-cuma, dan fasilitas lain. Pemberian dari rekanan yang terkait jabatan termasuk di dalamnya.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Penghargaan resmi dari instansi bukan pemberian terkait kepentingan pihak lain. |\n| B | Pemberian keluarga tanpa kaitan jabatan dan wajar tidak termasuk gratifikasi yang wajib dilaporkan. |\n| C | Gaji adalah penghasilan resmi dari negara. |\n| D | Honorarium resmi sesuai aturan adalah hak yang sah, bukan gratifikasi. |\n\n> **Trik cepat:** Cari tiga hal: pemberi punya kepentingan, penerima punya jabatan, dan pemberian tidak resmi."
+ },
+ {
+  "id": "twk-bela-001",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Ketentuan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara terdapat dalam UUD 1945 pada ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pasal 33 ayat (3) tentang penguasaan bumi, air, dan kekayaan alam oleh negara"
+   },
+   {
+    "key": "B",
+    "text": "Pasal 36 tentang bahasa negara"
+   },
+   {
+    "key": "C",
+    "text": "Pasal 31 ayat (2) tentang kewajiban mengikuti pendidikan dasar"
+   },
+   {
+    "key": "D",
+    "text": "Pasal 28J ayat (1) tentang kewajiban menghormati hak asasi manusia orang lain"
+   },
+   {
+    "key": "E",
+    "text": "Pasal 27 ayat (3), yang dipertegas Pasal 30 ayat (1) tentang usaha pertahanan dan keamanan negara"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1) menyebut hak dan kewajiban dalam usaha pertahanan dan keamanan negara.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Pasal 33 mengatur perekonomian dan sumber daya alam. |\n| B | Pasal 36 mengatur bahasa negara. |\n| C | Pasal 31 mengatur pendidikan. |\n| D | Pasal 28J mengatur penghormatan hak asasi manusia. |\n\n> **Trik cepat:** Ingat pasangan: 27(3) dan 30(1) = bela negara dan pertahanan."
+ },
+ {
+  "id": "twk-bela-002",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Undang-Undang tentang Pertahanan Negara menyebut beberapa cara keikutsertaan warga negara dalam upaya bela negara. Cara yang TIDAK disebutkan dalam undang-undang tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengikuti perlombaan olahraga tingkat nasional atas nama daerah"
+   },
+   {
+    "key": "B",
+    "text": "Pelatihan dasar kemiliteran secara wajib"
+   },
+   {
+    "key": "C",
+    "text": "Pengabdian sebagai prajurit TNI secara sukarela atau wajib"
+   },
+   {
+    "key": "D",
+    "text": "Pendidikan kewarganegaraan"
+   },
+   {
+    "key": "E",
+    "text": "Pengabdian sesuai dengan profesi"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Pasal 9 ayat (2) undang-undang itu menyebut empat cara: pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Termasuk empat cara yang disebut undang-undang. |\n| C | Termasuk empat cara yang disebut undang-undang. |\n| D | Termasuk empat cara yang disebut undang-undang. |\n| E | Termasuk empat cara yang disebut undang-undang. |\n\n> **Trik cepat:** Hafal empat cara: pendidikan, pelatihan dasar militer, prajurit TNI, profesi."
+ },
+ {
+  "id": "twk-bela-003",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Lima nilai dasar bela negara adalah cinta tanah air, sadar berbangsa dan bernegara, yakin pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, serta ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengutamakan kepentingan daerah asal"
+   },
+   {
+    "key": "B",
+    "text": "Memiliki kemampuan awal bela negara, baik fisik maupun nonfisik"
+   },
+   {
+    "key": "C",
+    "text": "Menjadi anggota komponen cadangan"
+   },
+   {
+    "key": "D",
+    "text": "Menguasai teknologi pertahanan modern"
+   },
+   {
+    "key": "E",
+    "text": "Mengikuti pemilihan umum secara rutin"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Nilai kelima adalah kemampuan awal bela negara yang dapat diwujudkan secara fisik maupun nonfisik, tidak harus berupa keterampilan militer.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Mengutamakan daerah asal bertentangan dengan sadar berbangsa dan bernegara. |\n| C | Komponen cadangan adalah pilihan sukarela, bukan nilai dasar. |\n| D | Penguasaan teknologi pertahanan bukan nilai dasar bagi seluruh warga. |\n| E | Pemilu adalah hak politik, bukan nilai dasar bela negara. |\n\n> **Trik cepat:** Lima nilai: cinta tanah air, sadar berbangsa, yakin Pancasila, rela berkorban, kemampuan awal."
+ },
+ {
+  "id": "twk-bela-004",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Instansi pemerintah mendapati upaya peretasan terhadap sistem data kependudukan oleh pihak tidak dikenal. Menurut sistem pertahanan negara, ancaman ini paling tepat digolongkan dan ditangani sebagai ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Ancaman militer dengan Tentara Nasional Indonesia sebagai unsur utama"
+   },
+   {
+    "key": "B",
+    "text": "Ancaman nonmiliter di bidang teknologi dan informasi, dengan lembaga pemerintah di luar bidang pertahanan sebagai unsur utama sesuai bentuk ancamannya, didukung unsur lain"
+   },
+   {
+    "key": "C",
+    "text": "Gangguan keamanan biasa yang semata-mata urusan masing-masing instansi"
+   },
+   {
+    "key": "D",
+    "text": "Ancaman militer karena menyasar objek vital negara sehingga ditangani komponen cadangan"
+   },
+   {
+    "key": "E",
+    "text": "Bukan ancaman karena tidak ada senjata atau pasukan asing yang terlibat"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Ancaman nonmiliter dapat berbentuk ideologi, politik, ekonomi, sosial budaya, teknologi dan informasi, serta keselamatan umum. Untuk ancaman ini, lembaga pemerintah di luar bidang pertahanan menjadi unsur utama, didukung unsur lain kekuatan bangsa.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Peretasan bukan serangan bersenjata, sehingga bukan ancaman militer. |\n| C | Skalanya menyangkut data negara dan kepentingan nasional, bukan urusan satu instansi saja. |\n| D | Menyasar objek vital tidak otomatis menjadikannya ancaman militer. |\n| E | Ancaman tidak harus berupa senjata; ancaman siber termasuk ancaman nonmiliter. |\n\n> **Trik cepat:** Senjata dan pasukan = militer. Selain itu (siber, ideologi, ekonomi, sosial budaya) = nonmiliter."
+ },
+ {
+  "id": "twk-bela-005",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai menolak ajakan sekelompok teman yang ingin mengganti Pancasila dengan ideologi lain, lalu menjelaskan dengan santun mengapa Pancasila telah menyatukan bangsa yang beragam. Nilai dasar bela negara yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rela berkorban untuk bangsa dan negara"
+   },
+   {
+    "key": "B",
+    "text": "Sadar berbangsa dan bernegara"
+   },
+   {
+    "key": "C",
+    "text": "Yakin pada Pancasila sebagai ideologi negara"
+   },
+   {
+    "key": "D",
+    "text": "Kemampuan awal bela negara"
+   },
+   {
+    "key": "E",
+    "text": "Cinta tanah air"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Kata kuncinya adalah menolak penggantian Pancasila dan menjelaskan peran pemersatunya, yaitu keyakinan pada Pancasila sebagai ideologi negara.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Tidak ada pengorbanan yang ditonjolkan dalam cerita. |\n| B | Sadar berbangsa dan bernegara lebih luas, sedangkan fokus soal pada ideologi. |\n| D | Cerita tidak menunjukkan keterampilan tertentu. |\n| E | Cinta tanah air berhubungan dengan kebanggaan, bukan sikap terhadap ideologi. |\n\n> **Trik cepat:** Soal yang menyinggung ideologi pengganti Pancasila mengarah ke yakin pada Pancasila."
+ },
+ {
+  "id": "twk-bela-006",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang analis data di instansi pemerintah memastikan data kependudukan yang ia kelola tidak bocor dan hanya dipakai untuk kepentingan layanan publik. Tindakan ini paling tepat dikategorikan sebagai ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Bukan bela negara karena tidak berkaitan dengan pertahanan"
+   },
+   {
+    "key": "B",
+    "text": "Bela negara melalui pengabdian sesuai dengan profesi dengan menjaga data negara"
+   },
+   {
+    "key": "C",
+    "text": "Bela negara hanya bila ia ikut latihan militer secara resmi"
+   },
+   {
+    "key": "D",
+    "text": "Bela negara melalui pelatihan dasar kemiliteran secara wajib"
+   },
+   {
+    "key": "E",
+    "text": "Bela negara melalui pengabdian sebagai prajurit TNI"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Pengabdian sesuai profesi, termasuk menjaga data negara dengan benar, adalah salah satu wujud keikutsertaan warga dalam bela negara.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Bela negara tidak terbatas pada urusan senjata. |\n| C | Bela negara tidak mengharuskan pelatihan militer. |\n| D | Pelatihan militer tidak disebut dalam cerita. |\n| E | Ia tidak menjadi prajurit TNI. |\n\n> **Trik cepat:** Profesi apa pun yang dijalankan dengan benar demi negara termasuk bela negara."
+ },
+ {
+  "id": "twk-bela-007",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam Sistem Pertahanan dan Keamanan Rakyat Semesta menurut UUD 1945, kedudukan rakyat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kekuatan cadangan yang baru dilibatkan setelah perang dinyatakan"
+   },
+   {
+    "key": "B",
+    "text": "Pengamat yang tidak berperan dalam pertahanan"
+   },
+   {
+    "key": "C",
+    "text": "Kekuatan utama bersama TNI dan Polri dengan kedudukan setara"
+   },
+   {
+    "key": "D",
+    "text": "Kekuatan pendukung, sedangkan TNI dan Polri adalah kekuatan utama"
+   },
+   {
+    "key": "E",
+    "text": "Kekuatan utama di bidang keamanan, sedangkan TNI hanya kekuatan pendukung"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Pasal 30 ayat (2) menyatakan usaha pertahanan dan keamanan dilaksanakan oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Pasal tersebut tidak menyebut rakyat sebagai cadangan yang menunggu perang. |\n| B | Rakyat berperan sebagai pendukung, bukan pengamat. |\n| C | Rakyat bukan kekuatan utama. |\n| E | Kedudukan TNI dan rakyat tidak terbalik. |\n\n> **Trik cepat:** Utama: TNI dan Polri. Pendukung: rakyat."
+ },
+ {
+  "id": "twk-bela-008",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pernyataan yang sesuai dengan Pasal 30 UUD 1945 mengenai alat negara adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rakyat memegang tugas pokok pertahanan sedangkan TNI hanya membantu"
+   },
+   {
+    "key": "B",
+    "text": "TNI terdiri dari Angkatan Darat, Angkatan Laut, Angkatan Udara, dan Kepolisian"
+   },
+   {
+    "key": "C",
+    "text": "TNI bertugas utama menjaga keamanan dan ketertiban masyarakat sehari-hari"
+   },
+   {
+    "key": "D",
+    "text": "Polri bertugas mempertahankan kedaulatan negara dari serangan luar"
+   },
+   {
+    "key": "E",
+    "text": "Polri adalah alat negara yang menjaga keamanan dan ketertiban masyarakat serta bertugas melindungi, mengayomi, melayani masyarakat, dan menegakkan hukum"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Pasal 30 ayat (3) mengatur TNI (AD, AL, AU) yang bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara. Ayat (4) mengatur Polri yang menjaga keamanan dan ketertiban masyarakat.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Menurut Pasal 30 ayat (2), rakyat adalah kekuatan pendukung. |\n| B | Kepolisian bukan bagian dari TNI; keduanya alat negara yang berbeda. |\n| C | Tugas utama keamanan dan ketertiban masyarakat ada pada Polri. |\n| D | Mempertahankan kedaulatan dari serangan luar adalah tugas TNI. |\n\n> **Trik cepat:** TNI = kedaulatan dan keutuhan negara. Polri = keamanan dan ketertiban masyarakat."
+ },
+ {
+  "id": "twk-bela-009",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai diminta temannya yang bekerja di perusahaan asing menyerahkan dokumen internal instansi yang berklasifikasi rahasia dengan imbalan uang. Sikap yang paling sesuai dengan semangat bela negara adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyerahkan dokumen asal temannya berjanji merahasiakannya"
+   },
+   {
+    "key": "B",
+    "text": "Menolak, tetapi tidak melapor agar hubungan pertemanan terjaga"
+   },
+   {
+    "key": "C",
+    "text": "Menyerahkan sebagian dokumen yang dianggap tidak terlalu penting"
+   },
+   {
+    "key": "D",
+    "text": "Menolak, tidak membocorkan dokumen, dan melaporkan upaya tersebut kepada atasan atau pihak berwenang"
+   },
+   {
+    "key": "E",
+    "text": "Menyerahkan dokumen dan menggunakan imbalannya untuk kepentingan instansi"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Menjaga kerahasiaan data negara adalah bagian dari kesetiaan pada negara. Penolakan perlu disertai pelaporan agar potensi pembocoran dapat ditangani.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Janji pihak lain tidak menjamin keamanan dokumen. |\n| B | Tanpa laporan, upaya serupa dapat terulang. |\n| C | Menyerahkan sebagian tetap membocorkan informasi negara. |\n| E | Imbalan tidak membenarkan pembocoran dan bisa menjadi gratifikasi. |\n\n> **Trik cepat:** Tolak, jaga, laporkan."
+ },
+ {
+  "id": "twk-bela-010",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pegawai ikut sebagai relawan tanggap darurat banjir selama cuti, membantu evakuasi dan dapur umum bersama warga. Dari perspektif bela negara, tindakan ini ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Termasuk wujud bela negara nonfisik karena melindungi keselamatan warga dan memperkuat ketahanan bangsa"
+   },
+   {
+    "key": "B",
+    "text": "Bela negara fisik karena melibatkan tenaga"
+   },
+   {
+    "key": "C",
+    "text": "Bukan bela negara karena hanya urusan lembaga penanggulangan bencana"
+   },
+   {
+    "key": "D",
+    "text": "Bela negara hanya bila dilakukan atas perintah resmi"
+   },
+   {
+    "key": "E",
+    "text": "Tidak berkaitan karena tidak menghadapi musuh bersenjata"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Bela negara tidak terbatas pada pertahanan bersenjata. Keselamatan umum termasuk bentuk ancaman nonmiliter, dan sikap peduli serta rela berkontribusi memperkuat ketahanan bangsa.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Bela negara fisik berarti pelatihan atau tugas kemiliteran, bukan kerja relawan. |\n| C | Bela negara adalah hak dan kewajiban semua warga, bukan hanya lembaga tertentu. |\n| D | Bela negara tidak harus menunggu perintah resmi. |\n| E | Bela negara mencakup menghadapi ancaman nonmiliter, bukan hanya musuh bersenjata. |\n\n> **Trik cepat:** Bencana dan keselamatan umum termasuk wilayah bela negara nonfisik."
+ },
+ {
+  "id": "twk-bela-011",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Bela negara dalam UUD 1945 dirumuskan sebagai ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Hak sekaligus kewajiban setiap warga negara, tanpa terkecuali, dan dapat diwujudkan sesuai peran masing-masing"
+   },
+   {
+    "key": "B",
+    "text": "Kewajiban warga laki-laki dewasa yang sehat saja"
+   },
+   {
+    "key": "C",
+    "text": "Kewajiban prajurit TNI dan Polri, sedangkan warga sipil hanya mendukung bila diminta"
+   },
+   {
+    "key": "D",
+    "text": "Hak saja, sehingga warga boleh memilih tidak ikut"
+   },
+   {
+    "key": "E",
+    "text": "Kewajiban pegawai pemerintah, sedangkan warga lain bersifat sukarela"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Pasal 27 ayat (3) dan Pasal 30 ayat (1) menyebut kata setiap warga negara dan menggunakan rumusan berhak dan wajib.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Pasal tidak membatasi jenis kelamin atau usia. |\n| C | Pasal 27 ayat (3) menyebut setiap warga negara, bukan hanya aparat. |\n| D | Rumusannya berhak dan wajib, bukan hanya hak. |\n| E | Pasal tidak membatasi pada pegawai pemerintah. |\n\n> **Trik cepat:** Ingat dua kata: berhak dan wajib; dan satu subjek: setiap warga negara."
+ },
+ {
+  "id": "twk-bela-012",
+  "subtest": "TWK",
+  "kategori": "Bela negara",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam menghadapi ancaman militer, undang-undang pertahanan negara menempatkan ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Lembaga pemerintah di luar bidang pertahanan sebagai unsur utama"
+   },
+   {
+    "key": "B",
+    "text": "Seluruh rakyat dengan kedudukan yang sama tanpa komponen utama"
+   },
+   {
+    "key": "C",
+    "text": "Tentara Nasional Indonesia sebagai komponen utama, didukung komponen cadangan dan komponen pendukung"
+   },
+   {
+    "key": "D",
+    "text": "Komponen cadangan sebagai komponen utama dan TNI sebagai pendukung"
+   },
+   {
+    "key": "E",
+    "text": "Kepolisian sebagai komponen utama, didukung TNI dan masyarakat"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Untuk ancaman militer, TNI menjadi komponen utama dengan dukungan komponen cadangan dan komponen pendukung. Untuk ancaman nonmiliter, lembaga pemerintah di luar bidang pertahanan menjadi unsur utama.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Itu rumusan untuk ancaman nonmiliter. |\n| B | Sistem pertahanan tetap menunjuk komponen utama. |\n| D | Komponen cadangan berfungsi memperkuat, bukan menggantikan TNI. |\n| E | Kepolisian bukan komponen utama dalam menghadapi ancaman militer. |\n\n> **Trik cepat:** Militer: TNI utama. Nonmiliter: lembaga pemerintah sesuai bentuk ancaman."
+ },
+ {
+  "id": "twk-konsensus-001",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah instansi menyediakan jalur layanan khusus bagi penyandang disabilitas dan lansia, lengkap dengan petugas pendamping yang menyapa dengan hormat dan tidak membuat mereka merasa dikasihani. Nilai Pancasila yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sila pertama: Ketuhanan Yang Maha Esa, karena layanan dianggap ibadah"
+   },
+   {
+    "key": "B",
+    "text": "Sila ketiga: persatuan Indonesia, karena semua warga dilayani dalam satu loket"
+   },
+   {
+    "key": "C",
+    "text": "Sila keempat: kerakyatan yang dipimpin oleh hikmat kebijaksanaan, karena kebijakan diputuskan bersama"
+   },
+   {
+    "key": "D",
+    "text": "Sila kedua: kemanusiaan yang adil dan beradab, karena martabat setiap orang dihargai"
+   },
+   {
+    "key": "E",
+    "text": "Sila kelima: keadilan sosial bagi seluruh rakyat Indonesia, karena sumber daya dibagi merata"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Penekanan soal ada pada sikap hormat, tidak merendahkan, dan menjaga martabat. Itu inti sila kedua: memperlakukan manusia secara adil dan beradab.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Tidak ada unsur ibadah dalam cerita. |\n| B | Cerita tidak membahas persatuan antargolongan. |\n| C | Tidak ada proses musyawarah dalam cerita. |\n| E | Sila kelima menyangkut pemerataan keadilan dan kesejahteraan, bukan sikap menghargai martabat. |\n\n> **Trik cepat:** Hormat dan martabat manusia = sila kedua."
+ },
+ {
+  "id": "twk-konsensus-002",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Warga satu kelurahan memutuskan lokasi tempat pengolahan sampah melalui rapat. Semua RT diberi kesempatan berbicara, perbedaan pendapat dibahas dengan tenang, dan ketua rapat tidak memaksakan kehendak sendiri. Nilai Pancasila yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sila ketiga: persatuan Indonesia, karena warga menjaga kebersamaan lingkungan"
+   },
+   {
+    "key": "B",
+    "text": "Sila kelima: keadilan sosial, karena lokasi dipilih adil bagi semua"
+   },
+   {
+    "key": "C",
+    "text": "Sila kedua: kemanusiaan yang adil dan beradab, karena warga saling menghormati"
+   },
+   {
+    "key": "D",
+    "text": "Sila keempat: kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+   },
+   {
+    "key": "E",
+    "text": "Sila pertama: Ketuhanan Yang Maha Esa, karena rapat dimulai dengan doa"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Kuncinya adalah proses pengambilan keputusan: bermusyawarah, memberi kesempatan semua pihak, dan tidak memaksakan kehendak. Itu ciri sila keempat.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Persatuan adalah dampak, tetapi bukan fokus proses dalam soal. |\n| B | Soal tidak menilai isi keputusan, melainkan cara mengambilnya. |\n| C | Sikap saling menghormati ada, tetapi yang ditekankan adalah musyawarah. |\n| E | Doa tidak disebut dalam cerita. |\n\n> **Trik cepat:** Cara memutuskan bersama lewat musyawarah = sila keempat."
+ },
+ {
+  "id": "twk-konsensus-003",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pemerintah daerah menambah alokasi bantuan dan pembangunan fasilitas untuk desa-desa terpencil yang sulit dijangkau dibanding desa di pusat kecamatan. Nilai Pancasila yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sila kelima: keadilan sosial bagi seluruh rakyat Indonesia, karena bantuan disesuaikan dengan kebutuhan dan kesenjangan"
+   },
+   {
+    "key": "B",
+    "text": "Sila ketiga: persatuan Indonesia, karena semua desa disatukan dalam satu kabupaten"
+   },
+   {
+    "key": "C",
+    "text": "Sila keempat: kerakyatan, karena warga desa dilibatkan dalam pembangunan"
+   },
+   {
+    "key": "D",
+    "text": "Sila kedua: kemanusiaan yang adil dan beradab, karena warga desa dihormati sebagai manusia"
+   },
+   {
+    "key": "E",
+    "text": "Sila pertama: Ketuhanan Yang Maha Esa, karena bantuan adalah amal"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Keadilan sosial bukan membagi sama rata, melainkan menyesuaikan dengan kebutuhan agar kesenjangan menyempit. Itu tercermin pada penambahan alokasi untuk desa terpencil.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Penyatuan wilayah administratif bukan fokus. |\n| C | Keterlibatan warga tidak disebut. |\n| D | Sikap hormat tidak menjadi inti soal ini. |\n| E | Amal tidak menjadi inti cerita. |\n\n> **Trik cepat:** Penyesuaian bantuan untuk mengurangi kesenjangan = sila kelima."
+ },
+ {
+  "id": "twk-konsensus-004",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Panitia pembangunan rumah ibadah di sebuah lingkungan memastikan semua warga, termasuk yang berbeda keyakinan, dapat menjalankan ibadahnya dengan aman dan tidak saling mengganggu, serta tidak ada yang dipaksa mengikuti ibadah tertentu. Nilai Pancasila yang paling menonjol adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sila keempat: kerakyatan, karena panitia dipilih warga"
+   },
+   {
+    "key": "B",
+    "text": "Sila kedua: kemanusiaan yang adil dan beradab, karena tidak ada yang dirugikan"
+   },
+   {
+    "key": "C",
+    "text": "Sila pertama: Ketuhanan Yang Maha Esa, yang menjamin kebebasan beribadah dan toleransi antarumat beragama"
+   },
+   {
+    "key": "D",
+    "text": "Sila kelima: keadilan sosial, karena fasilitas ibadah dibagi rata"
+   },
+   {
+    "key": "E",
+    "text": "Sila ketiga: persatuan Indonesia, karena warga disatukan dalam satu lingkungan"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Soal menyoroti kebebasan menjalankan ibadah dan toleransi. Hal itu dijamin Pasal 29 ayat (2) UUD 1945 dan menjadi inti sila pertama.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Cara memilih panitia tidak disebut. |\n| B | Penghormatan martabat bersifat umum, sedangkan soal ini khusus kebebasan beribadah. |\n| D | Soal tidak membahas pembagian fasilitas. |\n| E | Persatuan hanya dampak dari toleransi. |\n\n> **Trik cepat:** Kebebasan beribadah dan toleransi beragama = sila pertama."
+ },
+ {
+  "id": "twk-konsensus-005",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pada perisai Lambang Negara Garuda Pancasila, gambar kepala banteng melambangkan sila ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Ketiga: persatuan Indonesia"
+   },
+   {
+    "key": "B",
+    "text": "Kelima: keadilan sosial bagi seluruh rakyat Indonesia"
+   },
+   {
+    "key": "C",
+    "text": "Kedua: kemanusiaan yang adil dan beradab"
+   },
+   {
+    "key": "D",
+    "text": "Pertama: Ketuhanan Yang Maha Esa"
+   },
+   {
+    "key": "E",
+    "text": "Keempat: kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Lambang pada perisai: bintang (sila pertama), rantai (sila kedua), pohon beringin (sila ketiga), kepala banteng (sila keempat), padi dan kapas (sila kelima).\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Sila ketiga dilambangkan pohon beringin. |\n| B | Sila kelima dilambangkan padi dan kapas. |\n| C | Sila kedua dilambangkan rantai. |\n| D | Sila pertama dilambangkan bintang. |\n\n> **Trik cepat:** Urutan lambang: bintang, rantai, beringin, banteng, padi dan kapas."
+ },
+ {
+  "id": "twk-konsensus-006",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Ketentuan bahwa Indonesia adalah negara hukum terdapat dalam UUD 1945 pada ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pasal 1 ayat (3)"
+   },
+   {
+    "key": "B",
+    "text": "Pasal 24 ayat (1), yang menyebut kekuasaan kehakiman yang merdeka"
+   },
+   {
+    "key": "C",
+    "text": "Pasal 27 ayat (1), yang menyebut persamaan kedudukan warga negara dalam hukum dan pemerintahan"
+   },
+   {
+    "key": "D",
+    "text": "Pasal 1 ayat (1), yang menyebut bentuk negara kesatuan dengan bentuk republik"
+   },
+   {
+    "key": "E",
+    "text": "Pasal 1 ayat (2), yang menyebut kedaulatan berada di tangan rakyat"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Pasal 1 ayat (3) berbunyi: Negara Indonesia adalah negara hukum. Pasal lain yang dikutip membahas hal yang berbeda.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Pasal 24 ayat (1) mengatur kekuasaan kehakiman, juga pendukung negara hukum, tetapi bukan pernyataannya. |\n| C | Pasal 27 ayat (1) mengatur persamaan kedudukan dalam hukum, ciri negara hukum, tetapi bukan pernyataan tentang sifat negara. |\n| D | Ayat (1) mengatur bentuk negara dan bentuk pemerintahan. |\n| E | Ayat (2) mengatur kedaulatan rakyat. |\n\n> **Trik cepat:** Pasal 1 punya tiga ayat: bentuk, kedaulatan, negara hukum."
+ },
+ {
+  "id": "twk-konsensus-007",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah pemerintah daerah mewajibkan seluruh pegawainya mengikuti ritual keagamaan tertentu setiap Jumat pagi, tanpa memperhatikan agama pegawai. Kebijakan ini ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Sesuai Pasal 28E karena setiap orang bebas memilih pekerjaan dan tempat tinggal"
+   },
+   {
+    "key": "B",
+    "text": "Sah karena pemerintah daerah memiliki kewenangan otonomi seluas-luasnya"
+   },
+   {
+    "key": "C",
+    "text": "Bertentangan dengan Pasal 29 ayat (2) karena negara menjamin kemerdekaan tiap penduduk memeluk agama dan beribadat menurut agama dan kepercayaannya"
+   },
+   {
+    "key": "D",
+    "text": "Sesuai Pasal 29 ayat (1) karena negara berdasar atas Ketuhanan Yang Maha Esa sehingga semua harus beribadah bersama"
+   },
+   {
+    "key": "E",
+    "text": "Tidak bermasalah selama dilakukan di luar jam kerja resmi"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Pasal 29 ayat (2) menjamin kebebasan tiap penduduk memeluk dan menjalankan ibadah menurut keyakinannya. Mewajibkan ritual agama tertentu kepada semua pegawai melanggar jaminan itu.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Pasal 28E tidak membenarkan pemaksaan ritual agama. |\n| B | Otonomi daerah tidak mencakup urusan agama, yang merupakan urusan pemerintah pusat, dan tidak boleh melanggar konstitusi. |\n| D | Ayat (1) menegaskan dasar negara, bukan kewajiban ibadah bersama. |\n| E | Waktu pelaksanaan tidak mengubah sifat pemaksaan. |\n\n> **Trik cepat:** Pasal 29(2): kemerdekaan memeluk dan beribadat. Pemaksaan = bertentangan."
+ },
+ {
+  "id": "twk-konsensus-008",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sekelompok orang di sebuah provinsi mengusulkan referendum agar wilayahnya memisahkan diri dari Indonesia dan menyatakan hal itu bisa dibenarkan bila disetujui mayoritas penduduk. Menurut UUD 1945, usulan ini ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak dapat dibenarkan karena bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan"
+   },
+   {
+    "key": "B",
+    "text": "Dapat dilakukan bila disetujui DPRD provinsi tersebut"
+   },
+   {
+    "key": "C",
+    "text": "Dapat dilakukan bila seluruh suku di provinsi itu sepakat"
+   },
+   {
+    "key": "D",
+    "text": "Dapat dilakukan bila Mahkamah Konstitusi memutuskan referendum itu sah"
+   },
+   {
+    "key": "E",
+    "text": "Dapat dilakukan bila MPR menyetujui dengan dua pertiga suara"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Pasal 37 ayat (5) menyatakan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Karena itu tidak ada mekanisme yang sah untuk memisahkan wilayah.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | DPRD provinsi tidak berwenang mengubah bentuk negara. |\n| C | Kesepakatan suku tidak mengubah ketentuan konstitusi. |\n| D | Mahkamah Konstitusi menguji undang-undang terhadap UUD, bukan mengesahkan pemisahan wilayah. |\n| E | Pengubahan UUD lazimnya butuh persetujuan tertentu di MPR, tetapi bentuk NKRI dikecualikan dari perubahan. |\n\n> **Trik cepat:** Bentuk NKRI adalah satu-satunya hal yang tidak dapat diubah (Pasal 37 ayat 5)."
+ },
+ {
+  "id": "twk-konsensus-009",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam kerangka Negara Kesatuan Republik Indonesia, hubungan antara pemerintah pusat dan pemerintah daerah yang tepat menurut UUD 1945 adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Daerah dibagi menjadi negara bagian yang memiliki konstitusi sendiri"
+   },
+   {
+    "key": "B",
+    "text": "Pemerintah daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang menurut undang-undang menjadi urusan Pemerintah Pusat"
+   },
+   {
+    "key": "C",
+    "text": "Pemerintah daerah berwenang penuh atas seluruh urusan, termasuk pertahanan dan politik luar negeri"
+   },
+   {
+    "key": "D",
+    "text": "Seluruh urusan ditentukan pusat dan daerah hanya melaksanakan perintah"
+   },
+   {
+    "key": "E",
+    "text": "Otonomi hanya berlaku bagi daerah yang memiliki kekayaan alam besar"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Pasal 18 ayat (5) menyatakan pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Konstitusi sendiri bagi daerah ada pada negara federal, bukan negara kesatuan. |\n| C | Pertahanan dan politik luar negeri adalah urusan pusat. |\n| D | Otonomi seluas-luasnya berarti daerah punya kewenangan nyata, bukan sekadar pelaksana. |\n| E | Otonomi berlaku bagi semua daerah, bukan hanya yang kaya sumber daya alam. |\n\n> **Trik cepat:** Negara kesatuan: otonomi luas, kecuali urusan pusat yang ditetapkan undang-undang."
+ },
+ {
+  "id": "twk-konsensus-010",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Semboyan Bhinneka Tunggal Ika paling tepat dijelaskan sebagai ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Semboyan hasil sidang BPUPKI yang dicantumkan pada alinea ketiga Pembukaan UUD 1945"
+   },
+   {
+    "key": "B",
+    "text": "Semboyan buatan para pemuda pada Kongres Pemuda Kedua yang dicantumkan dalam Pasal 36"
+   },
+   {
+    "key": "C",
+    "text": "Kutipan dari Pararaton yang dipakai sejak masa Kerajaan Sriwijaya"
+   },
+   {
+    "key": "D",
+    "text": "Kutipan dari Negarakertagama karya Mpu Prapanca yang ditetapkan dalam Pasal 35 UUD 1945"
+   },
+   {
+    "key": "E",
+    "text": "Kutipan dari Kakawin Sutasoma karya Mpu Tantular yang kemudian ditegaskan sebagai semboyan pada Lambang Negara dalam Pasal 36A UUD 1945"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular dan berarti berbeda-beda tetapi tetap satu. Pasal 36A menyebut Lambang Negara adalah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Semboyan itu tidak berasal dari sidang BPUPKI dan tidak tertulis pada Pembukaan. |\n| B | Semboyan itu bukan hasil Kongres Pemuda, dan Pasal 36 mengatur bahasa negara. |\n| C | Semboyan itu tidak berasal dari Pararaton dan bukan dari Sriwijaya. |\n| D | Negarakertagama ditulis Mpu Prapanca, dan Pasal 35 mengatur bendera negara. |\n\n> **Trik cepat:** Sutasoma, Mpu Tantular, Pasal 36A."
+ },
+ {
+  "id": "twk-konsensus-011",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pernyataan yang paling tepat tentang penerapan Bhinneka Tunggal Ika dalam bernegara adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kelompok mayoritas menentukan aturan bagi seluruh warga demi kepraktisan"
+   },
+   {
+    "key": "B",
+    "text": "Perbedaan suku, agama, ras, dan budaya diakui sebagai kekayaan yang diikat oleh tujuan dan identitas bersama sebagai bangsa Indonesia"
+   },
+   {
+    "key": "C",
+    "text": "Perbedaan dibiarkan berjalan sendiri-sendiri tanpa kepentingan bersama"
+   },
+   {
+    "key": "D",
+    "text": "Bhinneka Tunggal Ika hanya semboyan simbolik tanpa konsekuensi dalam kebijakan"
+   },
+   {
+    "key": "E",
+    "text": "Perbedaan harus diseragamkan agar persatuan lebih mudah dijaga"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Bhinneka Tunggal Ika mengakui keberagaman sambil mengikatnya dalam kesatuan sebagai bangsa. Persatuan bukan penyeragaman.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Mayoritas tidak boleh meniadakan hak kelompok lain. |\n| C | Tanpa kepentingan bersama, tidak ada kesatuan. |\n| D | Semboyan ini menjadi dasar kebijakan, termasuk jaminan hak masyarakat adat dan kebebasan beragama. |\n| E | Penyeragaman meniadakan keberagaman yang justru diakui. |\n\n> **Trik cepat:** Beragam tetapi satu: diakui dan diikat, bukan diseragamkan."
+ },
+ {
+  "id": "twk-konsensus-012",
+  "subtest": "TWK",
+  "kategori": "Empat konsensus kebangsaan",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pancasila disebut sebagai ideologi terbuka. Pengertian yang paling tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rumusan sila-silanya boleh diubah kapan saja sesuai kehendak penguasa"
+   },
+   {
+    "key": "B",
+    "text": "Nilai dasarnya tetap, sedangkan nilai instrumental dan praktiknya dapat berkembang mengikuti zaman tanpa menyimpang dari nilai dasar"
+   },
+   {
+    "key": "C",
+    "text": "Pancasila bersifat tertutup sehingga tidak memerlukan tafsir baru"
+   },
+   {
+    "key": "D",
+    "text": "Pancasila hanya berlaku di lingkungan pemerintahan"
+   },
+   {
+    "key": "E",
+    "text": "Pancasila boleh dicampur dengan ideologi lain tanpa batas"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Ideologi terbuka berarti nilai dasarnya kokoh, tetapi penjabaran dan penerapannya dapat menyesuaikan perkembangan tanpa meninggalkan nilai dasar.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Rumusan dasar tidak berubah menurut kehendak penguasa. |\n| C | Ideologi tertutup adalah kebalikan konsep ini. |\n| D | Pancasila berlaku bagi seluruh warga dan seluruh kehidupan bernegara. |\n| E | Keterbukaan bukan berarti tanpa batas. |\n\n> **Trik cepat:** Terbuka pada penjabaran, tertutup pada perubahan nilai dasar."
+ },
+ {
+  "id": "twk-bahasa-001",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kalimat yang efektif adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kepada peserta rapat diminta mengisi daftar hadir sebelum acara dimulai."
+   },
+   {
+    "key": "B",
+    "text": "Para peserta-peserta rapat diminta mengisi daftar hadir sebelum acara dimulai."
+   },
+   {
+    "key": "C",
+    "text": "Peserta rapat diminta mengisi daftar hadir sebelum acara dimulai."
+   },
+   {
+    "key": "D",
+    "text": "Agar supaya acara berjalan lancar, peserta rapat diminta mengisi daftar hadir."
+   },
+   {
+    "key": "E",
+    "text": "Peserta rapat diminta untuk supaya mengisi daftar hadir sebelum acara dimulai."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Kalimat ini hemat kata, memiliki subjek jelas (peserta rapat), dan tidak ada unsur mubazir.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Awalan Kepada di depan membuat kalimat tidak bersubjek. |\n| B | Para dan pengulangan peserta-peserta sama-sama menyatakan jamak (mubazir). |\n| D | Agar dan supaya bermakna sama sehingga mubazir. |\n| E | Untuk dan supaya sama-sama menyatakan tujuan (mubazir). |\n\n> **Trik cepat:** Cek tiga hal: subjek ada, tidak mubazir, tidak berlebihan sinonim."
+ },
+ {
+  "id": "twk-bahasa-002",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Penulisan yang benar terdapat pada kalimat ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Disamping itu, ia ditugaskan mendampingi tim yang bekerja dilapangan."
+   },
+   {
+    "key": "B",
+    "text": "Disamping itu, ia ditugaskan mendampingi tim yang bekerja di lapangan."
+   },
+   {
+    "key": "C",
+    "text": "Di samping itu, ia ditugaskan mendampingi tim yang bekerja di lapangan."
+   },
+   {
+    "key": "D",
+    "text": "Di samping itu, ia ditugaskan mendampingi tim yang bekerja dilapangan."
+   },
+   {
+    "key": "E",
+    "text": "Di samping itu, ia di tugaskan mendampingi tim yang bekerja di lapangan."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Di samping dan di lapangan berfungsi sebagai kata depan sehingga dipisah. Ditugaskan memakai awalan di- sehingga ditulis serangkai.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Disamping dan dilapangan keduanya salah; kata depan dipisah. |\n| B | Disamping salah; seharusnya di samping. |\n| D | Dilapangan salah; seharusnya di lapangan. |\n| E | Di tugaskan salah karena di- awalan harus serangkai. |\n\n> **Trik cepat:** Tanya: menunjukkan tempat (pisah) atau pembentuk kata kerja pasif (serangkai)?"
+ },
+ {
+  "id": "twk-bahasa-003",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pasangan kata yang semuanya baku adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "analisis, risiko, praktek, ijin"
+   },
+   {
+    "key": "B",
+    "text": "analisa, resiko, praktek, ijin"
+   },
+   {
+    "key": "C",
+    "text": "analisis, resiko, praktek, izin"
+   },
+   {
+    "key": "D",
+    "text": "analisis, risiko, praktik, izin"
+   },
+   {
+    "key": "E",
+    "text": "analisa, risiko, praktik, ijin"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Bentuk baku: analisis, risiko, praktik, izin.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Praktek dan ijin tidak baku. |\n| B | Keempatnya tidak baku. |\n| C | Resiko dan praktek tidak baku. |\n| E | Analisa dan ijin tidak baku. |\n\n> **Trik cepat:** Hafal empat serangkai: analisis, risiko, praktik, izin."
+ },
+ {
+  "id": "twk-bahasa-004",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Penulisan huruf kapital yang tepat terdapat pada kalimat ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rapat itu dihadiri direktur Jenderal Pajak dan para direktur di lingkungan Kementerian keuangan."
+   },
+   {
+    "key": "B",
+    "text": "Rapat itu dihadiri Direktur Jenderal Pajak dan para direktur di lingkungan Kementerian Keuangan."
+   },
+   {
+    "key": "C",
+    "text": "Rapat itu dihadiri Direktur Jenderal Pajak dan para Direktur di lingkungan kementerian Keuangan."
+   },
+   {
+    "key": "D",
+    "text": "Rapat itu dihadiri Direktur jenderal pajak dan para direktur di lingkungan Kementerian Keuangan."
+   },
+   {
+    "key": "E",
+    "text": "Rapat itu dihadiri direktur jenderal pajak dan para Direktur di lingkungan kementerian keuangan."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Nama jabatan yang diikuti nama instansi ditulis dengan huruf kapital (Direktur Jenderal Pajak). Kata para direktur bersifat umum sehingga huruf kecil. Nama instansi resmi ditulis kapital pada tiap unsurnya (Kementerian Keuangan).\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Direktur Jenderal Pajak harus kapital seluruh unsurnya. |\n| C | Para Direktur seharusnya huruf kecil karena tidak diikuti nama orang atau instansi. |\n| D | Direktur Jenderal Pajak harus kapital seluruh unsurnya. |\n| E | Nama jabatan berinstansi dan nama instansi resmi harus kapital. |\n\n> **Trik cepat:** Jabatan + nama instansi: kapital. Jabatan umum tanpa nama: huruf kecil."
+ },
+ {
+  "id": "twk-bahasa-005",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kalimat dengan tanda baca yang tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Saya ingin membeli buku itu, tetapi uang saya belum cukup."
+   },
+   {
+    "key": "B",
+    "text": "Ia membeli apel, jeruk dan, anggur."
+   },
+   {
+    "key": "C",
+    "text": "Mereka menunggu, di ruang rapat sampai petugas memanggil nama mereka."
+   },
+   {
+    "key": "D",
+    "text": "Ayah berkata, bahwa ia akan pulang malam."
+   },
+   {
+    "key": "E",
+    "text": "Karena macet pegawai itu terlambat."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Koma dipakai sebelum kata penghubung tetapi. Pilihan lain melanggar kaidah koma.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Koma pada perincian diletakkan sebelum dan, bukan sesudahnya (apel, jeruk, dan anggur). |\n| C | Koma tidak boleh memisahkan predikat dari keterangan tempat. |\n| D | Koma tidak dipakai sebelum bahwa pada kalimat tidak langsung. |\n| E | Anak kalimat yang mendahului induk kalimat diikuti koma (Karena macet, pegawai itu terlambat). |\n\n> **Trik cepat:** Koma sebelum tetapi/melainkan; koma setelah anak kalimat di depan; tidak sebelum bahwa."
+ },
+ {
+  "id": "twk-bahasa-006",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perhatikan paragraf berikut.\n\nTransformasi digital di instansi pemerintah tidak cukup dengan membeli perangkat baru. Pegawai perlu dilatih agar mampu memanfaatkan sistem secara tepat. Prosedur kerja juga harus disederhanakan agar teknologi benar-benar mempercepat layanan. Tanpa ketiga hal itu, perangkat canggih hanya menjadi pajangan.\n\nGagasan utama paragraf tersebut adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Perangkat canggih sering hanya menjadi pajangan di kantor pemerintah"
+   },
+   {
+    "key": "B",
+    "text": "Transformasi digital pemerintah memerlukan kesiapan pegawai dan prosedur, tidak hanya pengadaan perangkat"
+   },
+   {
+    "key": "C",
+    "text": "Pegawai instansi pemerintah harus dilatih menggunakan perangkat baru"
+   },
+   {
+    "key": "D",
+    "text": "Prosedur kerja di instansi pemerintah perlu disederhanakan"
+   },
+   {
+    "key": "E",
+    "text": "Pengadaan perangkat digital merupakan syarat utama transformasi digital"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Kalimat pertama memuat gagasan utama, dan kalimat berikutnya menjelaskan dua syarat tambahan (pelatihan dan prosedur). Kesimpulannya merangkum ketiganya.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Pajangan hanya ungkapan akibat pada kalimat terakhir. |\n| C | Pelatihan hanya satu dari dua pendukung. |\n| D | Penyederhanaan prosedur hanya satu pendukung. |\n| E | Bertentangan dengan kalimat pertama paragraf. |\n\n> **Trik cepat:** Gagasan utama merangkum semua pendukung, bukan satu bagian saja."
+ },
+ {
+  "id": "twk-bahasa-007",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Hasil survei menunjukkan tingkat kepuasan layanan meningkat dari tahun lalu. ..., jumlah pengaduan terkait waktu tunggu masih tergolong tinggi.\n\nKata penghubung antarkalimat yang tepat untuk mengisi bagian rumpang adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Selain itu"
+   },
+   {
+    "key": "B",
+    "text": "Namun"
+   },
+   {
+    "key": "C",
+    "text": "Dengan demikian"
+   },
+   {
+    "key": "D",
+    "text": "Oleh karena itu"
+   },
+   {
+    "key": "E",
+    "text": "Misalnya"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Kenapa paling tepat:** Dua kalimat berlawanan: kepuasan meningkat, tetapi pengaduan masih tinggi. Hubungan pertentangan diungkapkan dengan namun.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Selain itu menyatakan tambahan sejalan. |\n| C | Dengan demikian menyatakan simpulan. |\n| D | Oleh karena itu menyatakan akibat. |\n| E | Misalnya menyatakan contoh. |\n\n> **Trik cepat:** Cek hubungan: pertentangan (namun), akibat (oleh karena itu), tambahan (selain itu), contoh (misalnya)."
+ },
+ {
+  "id": "twk-bahasa-008",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Makna kata mitigasi dalam kalimat Pemerintah menyusun rencana mitigasi bencana di wilayah pesisir adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Perkiraan waktu terjadinya bencana"
+   },
+   {
+    "key": "B",
+    "text": "Pemberian bantuan kepada korban bencana"
+   },
+   {
+    "key": "C",
+    "text": "Pendataan kerugian akibat bencana"
+   },
+   {
+    "key": "D",
+    "text": "Penanganan korban setelah bencana terjadi"
+   },
+   {
+    "key": "E",
+    "text": "Tindakan mengurangi risiko dan dampak bencana"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Mitigasi adalah serangkaian upaya mengurangi risiko dan dampak bencana, baik melalui pembangunan fisik maupun penyadaran dan peningkatan kemampuan menghadapi ancaman bencana.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Itu prakiraan atau peringatan dini, bukan mitigasi. |\n| B | Itu bantuan atau tanggap darurat. |\n| C | Itu pendataan dampak, bukan upaya mengurangi risiko. |\n| D | Itu tanggap darurat dan pemulihan, tahap setelah bencana. |\n\n> **Trik cepat:** Mitigasi = sebelum bencana (mengurangi risiko). Tanggap darurat dan pemulihan = sesudah."
+ },
+ {
+  "id": "twk-bahasa-009",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pasangan kata yang semuanya baku adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "apotek, nasihat, sekadar, silakan"
+   },
+   {
+    "key": "B",
+    "text": "apotek, nasihat, sekedar, silahkan"
+   },
+   {
+    "key": "C",
+    "text": "apotik, nasihat, sekadar, silahkan"
+   },
+   {
+    "key": "D",
+    "text": "apotek, nasehat, sekedar, silakan"
+   },
+   {
+    "key": "E",
+    "text": "apotik, nasehat, sekedar, silahkan"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Bentuk baku: apotek, nasihat, sekadar, silakan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Sekedar dan silahkan tidak baku. |\n| C | Apotik dan silahkan tidak baku. |\n| D | Nasehat dan sekedar tidak baku. |\n| E | Keempatnya tidak baku. |\n\n> **Trik cepat:** Hafal: apotek, nasihat, sekadar, silakan."
+ },
+ {
+  "id": "twk-bahasa-010",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kalimat yang menggunakan kata daripada dengan tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Kinerja unit pelayanan itu lebih baik daripada tahun lalu."
+   },
+   {
+    "key": "B",
+    "text": "Kinerja unit pelayanan itu lebih baik dari pada tahun lalu."
+   },
+   {
+    "key": "C",
+    "text": "Laporan itu dikirim daripada kantor cabang kemarin."
+   },
+   {
+    "key": "D",
+    "text": "Ia berasal daripada keluarga petani di Sumatera Utara."
+   },
+   {
+    "key": "E",
+    "text": "Saya mengambil buku daripada rak paling atas itu."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Kenapa paling tepat:** Kata daripada dipakai untuk membandingkan. Untuk menyatakan asal, tempat, atau titik awal dipakai kata dari.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| B | Dari pada ditulis serangkai sebagai daripada. |\n| C | Asal pengiriman memakai dari, bukan daripada. |\n| D | Asal keluarga memakai dari, bukan daripada. |\n| E | Asal tempat memakai dari, bukan daripada. |\n\n> **Trik cepat:** Membandingkan = daripada. Menyatakan asal = dari."
+ },
+ {
+  "id": "twk-bahasa-011",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perbaikan yang paling tepat untuk kalimat Dalam rapat itu membahas anggaran tahun depan adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Dalam rapat itu membahas tentang anggaran tahun depan."
+   },
+   {
+    "key": "B",
+    "text": "Rapat itu telah membahas tentang anggaran tahun depan."
+   },
+   {
+    "key": "C",
+    "text": "Di dalam rapat itu dibahas tentang anggaran tahun depan."
+   },
+   {
+    "key": "D",
+    "text": "Dalam rapat itu, para peserta membahas tentang anggaran tahun depan."
+   },
+   {
+    "key": "E",
+    "text": "Rapat itu membahas anggaran tahun depan."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Kenapa paling tepat:** Kalimat asli tidak bersubjek karena didahului kata depan dalam. Menghilangkan dalam membuat rapat itu menjadi subjek dan tidak ada kata mubazir.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Masih tanpa subjek, ditambah tentang yang mubazir. |\n| B | Masih memuat tentang yang mubazir setelah membahas. |\n| C | Dibahas tentang masih memuat tentang yang mubazir. |\n| D | Subjek ada, tetapi tentang setelah membahas mubazir. |\n\n> **Trik cepat:** Hapus kata depan di depan subjek, dan buang tentang setelah membahas."
+ },
+ {
+  "id": "twk-bahasa-012",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Bahasa Indonesia ditetapkan sebagai bahasa negara dalam Pasal 36 UUD 1945. Sebuah kantor pemerintah menulis surat dinas antarinstansi dalam negeri hanya dengan bahasa asing. Sikap yang paling tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memakai bahasa campuran Indonesia dan asing agar semua pihak paham"
+   },
+   {
+    "key": "B",
+    "text": "Memakai bahasa yang dipilih penulis karena surat dinas bersifat internal"
+   },
+   {
+    "key": "C",
+    "text": "Tetap memakai bahasa asing karena lebih berkesan modern dan internasional"
+   },
+   {
+    "key": "D",
+    "text": "Menulis surat dinas dalam bahasa Indonesia, dan bila perlu disertai terjemahan untuk keperluan tertentu"
+   },
+   {
+    "key": "E",
+    "text": "Memakai bahasa daerah karena lebih akrab bagi sebagian pegawai"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Kenapa paling tepat:** Bahasa Indonesia wajib dipakai dalam dokumen resmi negara. Penggunaan bahasa asing atau terjemahan hanya pelengkap untuk keperluan tertentu.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Campuran tidak sesuai kaidah bahasa resmi. |\n| B | Surat dinas antarinstansi merupakan dokumen resmi negara, bukan urusan pribadi. |\n| C | Kesan modern bukan alasan untuk mengabaikan kewajiban berbahasa Indonesia. |\n| E | Bahasa daerah dihormati, tetapi dokumen resmi memakai bahasa negara. |\n\n> **Trik cepat:** Dokumen resmi negara: bahasa Indonesia. Terjemahan boleh sebagai pelengkap."
+ },
+ {
+  "id": "twk-bahasa-013",
+  "subtest": "TWK",
+  "kategori": "Bahasa Indonesia",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kalimat yang sepenuhnya baku dan efektif adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pemerintah berupaya meningkatkan kwalitas pelayanan publik secara berkelanjutan."
+   },
+   {
+    "key": "B",
+    "text": "Pemerintah berupaya mempertinggi lebih meningkatkan kualitas pelayanan publik."
+   },
+   {
+    "key": "C",
+    "text": "Pemerintah berupaya meningkatkan kualitas pelayanan publik secara berkelanjutan."
+   },
+   {
+    "key": "D",
+    "text": "Pemerintah berusaha untuk meningkatkan lebih tinggi kwalitas pelayanan publik secara terus menerus."
+   },
+   {
+    "key": "E",
+    "text": "Pemerintah mengupayakan supaya agar kualitas pelayanan publik meningkat."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Kenapa paling tepat:** Kalimat ini hemat kata, kata kualitas tertulis baku, dan frasa secara berkelanjutan tidak berlebihan.\n\n**Kenapa pilihan lain kurang tepat?**\n\n| Opsi | Alasan |\n|---|---|\n| A | Kwalitas tidak baku. |\n| B | Mempertinggi lebih meningkatkan mubazir. |\n| D | Meningkatkan lebih tinggi mubazir, dan kwalitas tidak baku. |\n| E | Supaya agar mubazir. |\n\n> **Trik cepat:** Cek ejaan baku dulu (kualitas), lalu buang kata sinonim berlebihan."
+ }
+]

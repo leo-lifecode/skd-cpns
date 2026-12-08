@@ -44,6 +44,7 @@ export async function POST() {
       started_at: new Date(now).toISOString(),
       deadline_at: new Date(now + DURATION_MIN * 60_000).toISOString(),
       repeat_count: picked.filter((p) => p.is_repeat).length,
+      total_questions: picked.length,
     })
     .select('id')
     .single();

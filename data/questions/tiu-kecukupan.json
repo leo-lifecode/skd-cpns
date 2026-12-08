@@ -1,0 +1,794 @@
+[
+ {
+  "id": "tiu-kecukupan-001",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A × B lebih dari 225?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) rata-rata A dan B adalah 16\n\n(2) A = B + 2",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (11, 21), dan ada yang memberi *tidak*, yaitu (A, B) = (1, 31). Jawabannya tidak pasti. |\n| Pernyataan (2) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (17, 15), dan ada yang memberi *tidak*, yaitu (A, B) = (3, 1). Jawabannya tidak pasti. |\n| Keduanya | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **ya**. Contoh: (A, B) = (17, 15). |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-002",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A lebih besar dari 2B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) B = A + 2\n\n(2) B lebih besar dari A",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 3). |\n| Pernyataan (2) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 2). |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-003",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A sama dengan B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) B kurang dari 20\n\n(2) A lebih dari 14",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (1, 1), dan ada yang memberi *tidak*, yaitu (A, B) = (1, 2). Jawabannya tidak pasti. |\n| Pernyataan (2) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (15, 15), dan ada yang memberi *tidak*, yaitu (A, B) = (15, 1). Jawabannya tidak pasti. |\n| Keduanya | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (15, 15), dan ada yang memberi *tidak*, yaitu (A, B) = (15, 1). Jawabannya tidak pasti. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-004",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 9 orang dan menyelesaikan suatu pekerjaan dalam 8 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x = 4\n\n(2) x kurang dari 6",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Satu-satunya kemungkinan: x = 4, sehingga y = 9 × 8 ÷ 4 = **18**. |\n| Pernyataan (2) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 0,5 (y = 144) dan x = 5,5 (y = 13,09). Nilai y tidak pasti. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\nHubungan dasarnya: banyak orang × jam = 9 × 8 = 72, jadi y = 72 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-005",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui p, q, dan r adalah bilangan real. Berapakah nilai p + 3q + 2r?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) −2p − q − 3r = −17\n\n(2) −p − 2q + r = −4 dan 2p + 5q + r = 19",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (3, 2, 3) dan (−4, −5, 10) sama-sama memenuhi, tetapi p + 3q + 2r bernilai 15 dan 1. Nilainya bisa berbeda. |\n| Pernyataan (2) | Ya | p + 3q + 2r dapat dibentuk dari persamaan yang diberikan: 1 × (−p − 2q + r) + 1 × (2p + 5q + r). Nilainya 1 × −4 + 1 × 19 = **15**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-006",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 8 orang dan menyelesaikan suatu pekerjaan dalam 9 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x lebih dari 15\n\n(2) x kurang dari 26",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 15,5 (y = 4,65) dan x = 100 (y = 0,72). Nilai y tidak pasti. |\n| Pernyataan (2) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 0,5 (y = 144) dan x = 25,5 (y = 2,82). Nilai y tidak pasti. |\n| Keduanya | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 15,5 (y = 4,65) dan x = 25,5 (y = 2,82). Nilai y tidak pasti. |\n\nHubungan dasarnya: banyak orang × jam = 8 × 9 = 72, jadi y = 72 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-007",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui a, b, dan c adalah bilangan real. Berapakah nilai −2b + 2c?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) −2a − c = −20\n\n(2) −3a + 3b − c = −9 dan 3a − 5b + 3c = 9",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (7, 6, 6) dan (4, −1, 12) sama-sama memenuhi, tetapi −2b + 2c bernilai 0 dan 26. Nilainya bisa berbeda. |\n| Pernyataan (2) | Ya | −2b + 2c dapat dibentuk dari persamaan yang diberikan: 1 × (−3a + 3b − c) + 1 × (3a − 5b + 3c). Nilainya 1 × −9 + 1 × 9 = **0**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-008",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A lebih besar dari B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) A × B = 1088\n\n(2) B = A + 2",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (34, 32), dan ada yang memberi *tidak*, yaitu (A, B) = (32, 34). Jawabannya tidak pasti. |\n| Pernyataan (2) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 3). |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-009",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui a, b, dan c adalah bilangan real. Berapakah nilai 3a + 3b − c?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) a − b − 3c = −10\n\n(2) −a + 2b − 3c = −18",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (7, 2, 5) dan (0, −5, 5) sama-sama memenuhi, tetapi 3a + 3b − c bernilai 22 dan −20. Nilainya bisa berbeda. |\n| Pernyataan (2) | Tidak | (7, 2, 5) dan (0, −3, 4) sama-sama memenuhi, tetapi 3a + 3b − c bernilai 22 dan −13. Nilainya bisa berbeda. |\n| Keduanya | Tidak | (7, 2, 5) dan (16, 8, 6) sama-sama memenuhi, tetapi 3a + 3b − c bernilai 22 dan 66. Nilainya bisa berbeda. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-010",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui x, y, dan z adalah bilangan real. Berapakah nilai −3x + 2y + 3z?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) −3x + 3z = 3 dan 2y = 2\n\n(2) −6x + 4y + 6z = 10",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | −3x + 2y + 3z dapat dibentuk dari persamaan yang diberikan: 1 × (−3x + 3z) + 1 × (2y). Nilainya 1 × 3 + 1 × 2 = **5**. |\n| Pernyataan (2) | Ya | −3x + 2y + 3z dapat dibentuk dari persamaan yang diberikan: 0,5 × (−6x + 4y + 6z). Nilainya 0,5 × 10 = **5**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-011",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 6 orang dan menyelesaikan suatu pekerjaan dalam 10 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x − y = 28\n\n(2) x lebih dari 28",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Satu-satunya kemungkinan: x = 30, sehingga y = 6 × 10 ÷ 30 = **2**. |\n| Pernyataan (2) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 28,5 (y = 2,11) dan x = 100 (y = 0,6). Nilai y tidak pasti. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\nHubungan dasarnya: banyak orang × jam = 6 × 10 = 60, jadi y = 60 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-012",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A lebih besar dari B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) B lebih besar dari A\n\n(2) A lebih dari 12",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 2). |\n| Pernyataan (2) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (13, 1), dan ada yang memberi *tidak*, yaitu (A, B) = (13, 13). Jawabannya tidak pasti. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-013",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A lebih besar dari B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) B = A + 2\n\n(2) A kurang dari 15",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 3). |\n| Pernyataan (2) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (2, 1), dan ada yang memberi *tidak*, yaitu (A, B) = (1, 1). Jawabannya tidak pasti. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-014",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A + B lebih dari 63?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) A kurang dari 37\n\n(2) rata-rata A dan B adalah 30",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (4, 60), dan ada yang memberi *tidak*, yaitu (A, B) = (1, 1). Jawabannya tidak pasti. |\n| Pernyataan (2) | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **tidak**. Contoh: (A, B) = (1, 59). |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-015",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 9 orang dan menyelesaikan suatu pekerjaan dalam 12 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x = 18\n\n(2) x − y = 12",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | Satu-satunya kemungkinan: x = 18, sehingga y = 9 × 12 ÷ 18 = **6**. |\n| Pernyataan (2) | Ya | Satu-satunya kemungkinan: x = 18, sehingga y = 9 × 12 ÷ 18 = **6**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\nHubungan dasarnya: banyak orang × jam = 9 × 12 = 108, jadi y = 108 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-016",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 12 orang dan menyelesaikan suatu pekerjaan dalam 10 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x kurang dari 10\n\n(2) x = 4",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 0,5 (y = 240) dan x = 9,5 (y = 12,63). Nilai y tidak pasti. |\n| Pernyataan (2) | Ya | Satu-satunya kemungkinan: x = 4, sehingga y = 12 × 10 ÷ 4 = **30**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\nHubungan dasarnya: banyak orang × jam = 12 × 10 = 120, jadi y = 120 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-017",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "A dan B adalah bilangan positif. Apakah A lebih besar dari 2B?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) A × B = 592\n\n(2) A = B + 21",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (37, 16), dan ada yang memberi *tidak*, yaitu (A, B) = (16, 37). Jawabannya tidak pasti. |\n| Pernyataan (2) | Tidak | Ada pasangan yang memberi jawaban *ya*, yaitu (A, B) = (22, 1), dan ada yang memberi *tidak*, yaitu (A, B) = (42, 21). Jawabannya tidak pasti. |\n| Keduanya | Ya | Semua pasangan A dan B yang memenuhi memberi jawaban yang sama: **ya**. Contoh: (A, B) = (37, 16). |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-018",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui x, y, dan z adalah bilangan real. Berapakah nilai −x − 2y − 2z?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) −3x − 6y − 6z = −36\n\n(2) 3x − y − 2z = −2",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | −x − 2y − 2z dapat dibentuk dari persamaan yang diberikan: 0,33 × (−3x − 6y − 6z). Nilainya 0,33 × −36 = **−12**. |\n| Pernyataan (2) | Tidak | (2, 2, 3) dan (−5, −5, −4) sama-sama memenuhi, tetapi −x − 2y − 2z bernilai −12 dan 23. Nilainya bisa berbeda. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-019",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui a, b, dan c adalah bilangan real. Berapakah nilai 2a + 5b + 5c?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) 3a + 3b + 3c = 30\n\n(2) −a + 2b + 2c = 11",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (3, 2, 5) dan (−4, 2, 12) sama-sama memenuhi, tetapi 2a + 5b + 5c bernilai 41 dan 62. Nilainya bisa berbeda. |\n| Pernyataan (2) | Tidak | (3, 2, 5) dan (−3, −5, 9) sama-sama memenuhi, tetapi 2a + 5b + 5c bernilai 41 dan 14. Nilainya bisa berbeda. |\n| Keduanya | Ya | 2a + 5b + 5c dapat dibentuk dari persamaan yang diberikan: 1 × (3a + 3b + 3c) + 1 × (−a + 2b + 2c). Nilainya 1 × 30 + 1 × 11 = **41**. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-020",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Tim A terdiri dari 12 orang dan menyelesaikan suatu pekerjaan dalam 12 jam. Tim B menyelesaikan pekerjaan yang sama dengan x orang dalam y jam. Setiap orang bekerja dengan laju yang sama dan tetap. Berapakah nilai y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) x + y = 74\n\n(2) x kurang dari 7",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 2 (y = 72) dan x = 72 (y = 2). Nilai y tidak pasti. |\n| Pernyataan (2) | Tidak | Masih ada lebih dari satu kemungkinan, misalnya x = 0,5 (y = 288) dan x = 6,5 (y = 22,15). Nilai y tidak pasti. |\n| Keduanya | Ya | Satu-satunya kemungkinan: x = 2, sehingga y = 12 × 12 ÷ 2 = **72**. |\n\nHubungan dasarnya: banyak orang × jam = 12 × 12 = 144, jadi y = 144 ÷ x (makin banyak orang, makin singkat waktunya).\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-021",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui p, q, dan r adalah bilangan real. Berapakah nilai −3p + q?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) 3p + 3q + r = 39 dan −6p − 2q − r = −48\n\n(2) 2p + 2r = 22",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | −3p + q dapat dibentuk dari persamaan yang diberikan: 1 × (3p + 3q + r) + 1 × (−6p − 2q − r). Nilainya 1 × 39 + 1 × −48 = **−9**. |\n| Pernyataan (2) | Tidak | (5, 6, 6) dan (−2, −1, 13) sama-sama memenuhi, tetapi −3p + q bernilai −9 dan 5. Nilainya bisa berbeda. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-022",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui a, b, dan c adalah bilangan real. Berapakah nilai −a − 3c?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) −3a − 9c = −45\n\n(2) −3b + c = −9 dan −a + 3b − 4c = −6",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Ya | −a − 3c dapat dibentuk dari persamaan yang diberikan: 0,33 × (−3a − 9c). Nilainya 0,33 × −45 = **−15**. |\n| Pernyataan (2) | Ya | −a − 3c dapat dibentuk dari persamaan yang diberikan: 1 × (−3b + c) + 1 × (−a + 3b − 4c). Nilainya 1 × −9 + 1 × −6 = **−15**. |\n| Keduanya | Ya | Sudah cukup karena salah satu pernyataan sudah cukup. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-023",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui x, y, dan z adalah bilangan real. Berapakah nilai 3x + 3y?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) 3y + z = 28\n\n(2) 3x + 2y − 2z = 20",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (4, 8, 4) dan (−3, 6, 10) sama-sama memenuhi, tetapi 3x + 3y bernilai 36 dan 9. Nilainya bisa berbeda. |\n| Pernyataan (2) | Tidak | (4, 8, 4) dan (−2, 10, −3) sama-sama memenuhi, tetapi 3x + 3y bernilai 36 dan 24. Nilainya bisa berbeda. |\n| Keduanya | Tidak | (4, 8, 4) dan (−4, 11, −5) sama-sama memenuhi, tetapi 3x + 3y bernilai 36 dan 21. Nilainya bisa berbeda. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ },
+ {
+  "id": "tiu-kecukupan-024",
+  "subtest": "TIU",
+  "kategori": "Kecukupan data",
+  "difficulty": 3,
+  "official_format": false,
+  "body": "Diketahui x, y, dan z adalah bilangan real. Berapakah nilai 5x − y + 8z?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.\n\n(1) 2x − 2y + 3z = 27\n\n(2) −x − 3y − 2z = −42",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+   },
+   {
+    "key": "B",
+    "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+   },
+   {
+    "key": "C",
+    "text": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup."
+   },
+   {
+    "key": "D",
+    "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+   },
+   {
+    "key": "E",
+    "text": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** uji pernyataan (1), lalu (2), lalu gabungkan bila perlu.\n\n| Yang dipakai | Cukup? | Alasan |\n|---|---|---|\n| Pernyataan (1) | Tidak | (6, 6, 9) dan (−1, −1, 9) sama-sama memenuhi, tetapi 5x − y + 8z bernilai 96 dan 68. Nilainya bisa berbeda. |\n| Pernyataan (2) | Tidak | (6, 6, 9) dan (−1, 5, 14) sama-sama memenuhi, tetapi 5x − y + 8z bernilai 96 dan 102. Nilainya bisa berbeda. |\n| Keduanya | Ya | 5x − y + 8z dapat dibentuk dari persamaan yang diberikan: 2 × (2x − 2y + 3z) + −1 × (−x − 3y − 2z). Nilainya 2 × 27 + −1 × −42 = **96**. |\n\n> **Trik cepat:** *cukup* berarti jawabannya **pasti satu nilai atau satu jawaban (ya saja atau tidak saja)**, bukan harus ya. Uji pernyataan (1) sendirian, lalu (2) sendirian, dan baru gabungkan bila keduanya gagal. Cari satu contoh yang membuat jawaban berubah untuk membuktikan *tidak cukup*."
+ }
+]

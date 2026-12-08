@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
+import { NavButton } from '@/components/nav-button';
 import { MAX_SCORE, PASSING } from '@/lib/exam';
 import { formatDateId } from '@/lib/utils';
 
@@ -49,13 +49,11 @@ export function HistoryCard({ attempt: a }: { attempt: Attempt }) {
       <div className="flex flex-wrap items-center gap-2 sm:justify-end">
         {finished && <Badge variant={a.passed ? 'success' : 'danger'}>{a.passed ? 'Lolos' : 'Belum lolos'}</Badge>}
         {finished ? (
-          <Button asChild variant="outline">
-            <Link href={`/review/${a.id}`}>Review soal</Link>
-          </Button>
+          <NavButton variant="outline" href={`/review/${a.id}`}>
+            Review soal
+          </NavButton>
         ) : (
-          <Button asChild>
-            <Link href={href}>{active ? 'Lanjutkan' : 'Lihat nilai'}</Link>
-          </Button>
+          <NavButton href={href}>{active ? 'Lanjutkan' : 'Lihat nilai'}</NavButton>
         )}
       </div>
     </div>

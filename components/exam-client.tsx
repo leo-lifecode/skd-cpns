@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ChevronLeft, ChevronRight, Clock3, Flag, ListChecks, SkipForward } from 'lucide-react';
 import { Markdown } from '@/components/markdown';
+import { BlockingOverlay } from '@/components/page-loading';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { SUBTESTS, SUBTEST_LABEL } from '@/lib/exam';
@@ -311,6 +312,8 @@ export function ExamClient({ attemptId, deadlineAt, serverNow, userName, questio
           </div>
         </section>
       </div>
+
+      {finishing && <BlockingOverlay label="Menghitung nilaimu..." hint="Jangan tutup halaman ini. Hasil akan terbuka otomatis." />}
 
       {confirmOpen && (
         <div

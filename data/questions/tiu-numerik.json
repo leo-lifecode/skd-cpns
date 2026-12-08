@@ -1978,5 +1978,797 @@
   ],
   "answer": "D",
   "explanation": "**Jawaban: D**\n\n**Langkah:**\n\n| Kelas | Jumlah siswa | Rata-rata | Jumlah nilai |\n|---|---|---|---|\n| A | 10 | 60 | 600 |\n| B | 30 | 68 | 2040 |\n| **Gabungan** | **40** | **66** | **2640** |\n\nRata-rata gabungan = 2640 ÷ 40 = **66**.\n\n> **Trik cepat:** rata-rata gabungan selalu lebih dekat ke kelas yang siswanya lebih banyak. Itu sebabnya merata-ratakan dua rata-rata begitu saja (64) keliru, kecuali jumlah siswanya sama."
+ },
+ {
+  "id": "tiu-kali-001",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Panitia menata kursi pada beberapa susunan. Setiap susunan ditulis (jumlah baris × jumlah kursi tiap baris). Pasangan susunan manakah yang menghasilkan jumlah kursi yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "36 × 27 dan 36 × 29"
+   },
+   {
+    "key": "B",
+    "text": "36 × 27 dan 52 × 18"
+   },
+   {
+    "key": "C",
+    "text": "36 × 29 dan 54 × 18"
+   },
+   {
+    "key": "D",
+    "text": "54 × 18 dan 55 × 18"
+   },
+   {
+    "key": "E",
+    "text": "36 × 27 dan 54 × 18"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 36 × 27 = 972 | 36 × 29 = 1044 | Beda 72 |\n| B | 36 × 27 = 972 | 52 × 18 = 936 | Beda 36 |\n| C | 36 × 29 = 1044 | 54 × 18 = 972 | Beda 72 |\n| D | 54 × 18 = 972 | 55 × 18 = 990 | Beda 18 |\n| E | 36 × 27 = 972 | 54 × 18 = 972 | Sama |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 36 ÷ 54 = 2/3 dan 18 ÷ 27 = 2/3, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-002",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah toko mengemas telur dalam beberapa pola. Setiap pola ditulis (jumlah kotak × jumlah butir tiap kotak). Pasangan susunan manakah yang menghasilkan jumlah butir telur yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "21 × 42 dan 24 × 35"
+   },
+   {
+    "key": "B",
+    "text": "24 × 35 dan 21 × 40"
+   },
+   {
+    "key": "C",
+    "text": "22 × 35 dan 24 × 35"
+   },
+   {
+    "key": "D",
+    "text": "21 × 40 dan 21 × 41"
+   },
+   {
+    "key": "E",
+    "text": "21 × 42 dan 21 × 40"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 21 × 42 = 882 | 24 × 35 = 840 | Beda 42 |\n| B | 24 × 35 = 840 | 21 × 40 = 840 | Sama |\n| C | 22 × 35 = 770 | 24 × 35 = 840 | Beda 70 |\n| D | 21 × 40 = 840 | 21 × 41 = 861 | Beda 21 |\n| E | 21 × 42 = 882 | 21 × 40 = 840 | Beda 42 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 24 ÷ 21 = 8/7 dan 40 ÷ 35 = 8/7, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-003",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dinas pertamanan menanam pohon dalam beberapa pola. Setiap pola ditulis (jumlah baris × jumlah pohon tiap baris). Pasangan susunan manakah yang menghasilkan jumlah pohon yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "15 × 36 dan 30 × 18"
+   },
+   {
+    "key": "B",
+    "text": "15 × 36 dan 30 × 17"
+   },
+   {
+    "key": "C",
+    "text": "15 × 38 dan 30 × 18"
+   },
+   {
+    "key": "D",
+    "text": "15 × 34 dan 30 × 18"
+   },
+   {
+    "key": "E",
+    "text": "30 × 18 dan 29 × 18"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 15 × 36 = 540 | 30 × 18 = 540 | Sama |\n| B | 15 × 36 = 540 | 30 × 17 = 510 | Beda 30 |\n| C | 15 × 38 = 570 | 30 × 18 = 540 | Beda 30 |\n| D | 15 × 34 = 510 | 30 × 18 = 540 | Beda 30 |\n| E | 30 × 18 = 540 | 29 × 18 = 522 | Beda 18 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 15 ÷ 30 = 1/2 dan 18 ÷ 36 = 1/2, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-004",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang tukang memasang ubin dengan beberapa pola. Setiap pola ditulis (jumlah baris × jumlah ubin tiap baris). Pasangan susunan manakah yang menghasilkan jumlah ubin yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "40 × 62 dan 40 × 63"
+   },
+   {
+    "key": "B",
+    "text": "45 × 56 dan 40 × 63"
+   },
+   {
+    "key": "C",
+    "text": "38 × 63 dan 40 × 63"
+   },
+   {
+    "key": "D",
+    "text": "45 × 56 dan 44 × 56"
+   },
+   {
+    "key": "E",
+    "text": "40 × 65 dan 40 × 63"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 40 × 62 = 2480 | 40 × 63 = 2520 | Beda 40 |\n| B | 45 × 56 = 2520 | 40 × 63 = 2520 | Sama |\n| C | 38 × 63 = 2394 | 40 × 63 = 2520 | Beda 126 |\n| D | 45 × 56 = 2520 | 44 × 56 = 2464 | Beda 56 |\n| E | 40 × 65 = 2600 | 40 × 63 = 2520 | Beda 80 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 45 ÷ 40 = 9/8 dan 63 ÷ 56 = 9/8, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-005",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah perpustakaan menata buku dalam beberapa pola. Setiap pola ditulis (jumlah rak × jumlah buku tiap rak). Pasangan susunan manakah yang menghasilkan jumlah buku yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "40 × 45 dan 25 × 72"
+   },
+   {
+    "key": "B",
+    "text": "25 × 73 dan 40 × 45"
+   },
+   {
+    "key": "C",
+    "text": "25 × 72 dan 40 × 47"
+   },
+   {
+    "key": "D",
+    "text": "40 × 45 dan 40 × 44"
+   },
+   {
+    "key": "E",
+    "text": "40 × 45 dan 24 × 72"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 40 × 45 = 1800 | 25 × 72 = 1800 | Sama |\n| B | 25 × 73 = 1825 | 40 × 45 = 1800 | Beda 25 |\n| C | 25 × 72 = 1800 | 40 × 47 = 1880 | Beda 80 |\n| D | 40 × 45 = 1800 | 40 × 44 = 1760 | Beda 40 |\n| E | 40 × 45 = 1800 | 24 × 72 = 1728 | Beda 72 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 40 ÷ 25 = 8/5 dan 72 ÷ 45 = 8/5, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-006",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Panitia menata kursi pada beberapa susunan. Setiap susunan ditulis (jumlah baris × jumlah kursi tiap baris). Pasangan susunan manakah yang menghasilkan jumlah kursi yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "40 × 10 dan 16 × 27"
+   },
+   {
+    "key": "B",
+    "text": "16 × 25 dan 16 × 26"
+   },
+   {
+    "key": "C",
+    "text": "16 × 24 dan 16 × 25"
+   },
+   {
+    "key": "D",
+    "text": "15 × 25 dan 40 × 10"
+   },
+   {
+    "key": "E",
+    "text": "16 × 25 dan 40 × 10"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 40 × 10 = 400 | 16 × 27 = 432 | Beda 32 |\n| B | 16 × 25 = 400 | 16 × 26 = 416 | Beda 16 |\n| C | 16 × 24 = 384 | 16 × 25 = 400 | Beda 16 |\n| D | 15 × 25 = 375 | 40 × 10 = 400 | Beda 25 |\n| E | 16 × 25 = 400 | 40 × 10 = 400 | Sama |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 16 ÷ 40 = 2/5 dan 10 ÷ 25 = 2/5, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-007",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah toko mengemas telur dalam beberapa pola. Setiap pola ditulis (jumlah kotak × jumlah butir tiap kotak). Pasangan susunan manakah yang menghasilkan jumlah butir telur yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "18 × 17 dan 18 × 15"
+   },
+   {
+    "key": "B",
+    "text": "27 × 10 dan 18 × 15"
+   },
+   {
+    "key": "C",
+    "text": "20 × 15 dan 27 × 10"
+   },
+   {
+    "key": "D",
+    "text": "18 × 15 dan 18 × 14"
+   },
+   {
+    "key": "E",
+    "text": "18 × 14 dan 27 × 10"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 18 × 17 = 306 | 18 × 15 = 270 | Beda 36 |\n| B | 27 × 10 = 270 | 18 × 15 = 270 | Sama |\n| C | 20 × 15 = 300 | 27 × 10 = 270 | Beda 30 |\n| D | 18 × 15 = 270 | 18 × 14 = 252 | Beda 18 |\n| E | 18 × 14 = 252 | 27 × 10 = 270 | Beda 18 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 27 ÷ 18 = 3/2 dan 15 ÷ 10 = 3/2, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-008",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dinas pertamanan menanam pohon dalam beberapa pola. Setiap pola ditulis (jumlah baris × jumlah pohon tiap baris). Pasangan susunan manakah yang menghasilkan jumlah pohon yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "30 × 21 dan 15 × 41"
+   },
+   {
+    "key": "B",
+    "text": "15 × 42 dan 32 × 21"
+   },
+   {
+    "key": "C",
+    "text": "30 × 21 dan 29 × 21"
+   },
+   {
+    "key": "D",
+    "text": "15 × 42 dan 30 × 21"
+   },
+   {
+    "key": "E",
+    "text": "30 × 21 dan 17 × 42"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 30 × 21 = 630 | 15 × 41 = 615 | Beda 15 |\n| B | 15 × 42 = 630 | 32 × 21 = 672 | Beda 42 |\n| C | 30 × 21 = 630 | 29 × 21 = 609 | Beda 21 |\n| D | 15 × 42 = 630 | 30 × 21 = 630 | Sama |\n| E | 30 × 21 = 630 | 17 × 42 = 714 | Beda 84 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 15 ÷ 30 = 1/2 dan 21 ÷ 42 = 1/2, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-009",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang tukang memasang ubin dengan beberapa pola. Setiap pola ditulis (jumlah baris × jumlah ubin tiap baris). Pasangan susunan manakah yang menghasilkan jumlah ubin yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "36 × 28 dan 63 × 16"
+   },
+   {
+    "key": "B",
+    "text": "63 × 16 dan 36 × 26"
+   },
+   {
+    "key": "C",
+    "text": "36 × 28 dan 34 × 28"
+   },
+   {
+    "key": "D",
+    "text": "63 × 16 dan 37 × 28"
+   },
+   {
+    "key": "E",
+    "text": "63 × 16 dan 65 × 16"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 36 × 28 = 1008 | 63 × 16 = 1008 | Sama |\n| B | 63 × 16 = 1008 | 36 × 26 = 936 | Beda 72 |\n| C | 36 × 28 = 1008 | 34 × 28 = 952 | Beda 56 |\n| D | 63 × 16 = 1008 | 37 × 28 = 1036 | Beda 28 |\n| E | 63 × 16 = 1008 | 65 × 16 = 1040 | Beda 32 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 36 ÷ 63 = 4/7 dan 16 ÷ 28 = 4/7, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-010",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah perpustakaan menata buku dalam beberapa pola. Setiap pola ditulis (jumlah rak × jumlah buku tiap rak). Pasangan susunan manakah yang menghasilkan jumlah buku yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "47 × 10 dan 48 × 10"
+   },
+   {
+    "key": "B",
+    "text": "50 × 10 dan 12 × 40"
+   },
+   {
+    "key": "C",
+    "text": "12 × 42 dan 12 × 40"
+   },
+   {
+    "key": "D",
+    "text": "12 × 40 dan 48 × 10"
+   },
+   {
+    "key": "E",
+    "text": "48 × 10 dan 49 × 10"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 47 × 10 = 470 | 48 × 10 = 480 | Beda 10 |\n| B | 50 × 10 = 500 | 12 × 40 = 480 | Beda 20 |\n| C | 12 × 42 = 504 | 12 × 40 = 480 | Beda 24 |\n| D | 12 × 40 = 480 | 48 × 10 = 480 | Sama |\n| E | 48 × 10 = 480 | 49 × 10 = 490 | Beda 10 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 12 ÷ 48 = 1/4 dan 10 ÷ 40 = 1/4, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-011",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Panitia menata kursi pada beberapa susunan. Setiap susunan ditulis (jumlah baris × jumlah kursi tiap baris). Pasangan susunan manakah yang menghasilkan jumlah kursi yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "28 × 20 dan 25 × 24"
+   },
+   {
+    "key": "B",
+    "text": "30 × 20 dan 24 × 24"
+   },
+   {
+    "key": "C",
+    "text": "30 × 20 dan 30 × 18"
+   },
+   {
+    "key": "D",
+    "text": "26 × 24 dan 30 × 20"
+   },
+   {
+    "key": "E",
+    "text": "30 × 20 dan 25 × 24"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 28 × 20 = 560 | 25 × 24 = 600 | Beda 40 |\n| B | 30 × 20 = 600 | 24 × 24 = 576 | Beda 24 |\n| C | 30 × 20 = 600 | 30 × 18 = 540 | Beda 60 |\n| D | 26 × 24 = 624 | 30 × 20 = 600 | Beda 24 |\n| E | 30 × 20 = 600 | 25 × 24 = 600 | Sama |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 30 ÷ 25 = 6/5 dan 24 ÷ 20 = 6/5, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-kali-012",
+  "subtest": "TIU",
+  "kategori": "Perbandingan kuantitatif",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah toko mengemas telur dalam beberapa pola. Setiap pola ditulis (jumlah kotak × jumlah butir tiap kotak). Pasangan susunan manakah yang menghasilkan jumlah butir telur yang sama?",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "25 × 18 dan 44 × 10"
+   },
+   {
+    "key": "B",
+    "text": "45 × 11 dan 45 × 10"
+   },
+   {
+    "key": "C",
+    "text": "47 × 10 dan 45 × 10"
+   },
+   {
+    "key": "D",
+    "text": "25 × 18 dan 45 × 10"
+   },
+   {
+    "key": "E",
+    "text": "45 × 11 dan 25 × 18"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** hitung kedua hasil kali pada tiap opsi lalu bandingkan.\n\n| Opsi | Susunan kiri | Susunan kanan | Selisih |\n|---|---|---|---|\n| A | 25 × 18 = 450 | 44 × 10 = 440 | Beda 10 |\n| B | 45 × 11 = 495 | 45 × 10 = 450 | Beda 45 |\n| C | 47 × 10 = 470 | 45 × 10 = 450 | Beda 20 |\n| D | 25 × 18 = 450 | 45 × 10 = 450 | Sama |\n| E | 45 × 11 = 495 | 25 × 18 = 450 | Beda 45 |\n\n> **Trik cepat (tanpa mengalikan semuanya):** a × b = c × d berarti a ÷ c = d ÷ b. Untuk pasangan yang benar: 25 ÷ 45 = 5/9 dan 10 ÷ 18 = 5/9, hasilnya sama. Pada pasangan lain pecahannya berbeda. Boleh juga menguraikan ke faktor prima: kedua sisi harus memuat faktor yang sama. Hati-hati, pengecohnya sengaja dibuat selisih tipis sehingga perkiraan kasar tidak cukup."
+ },
+ {
+  "id": "tiu-ceritalanjut-001",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah proyek direncanakan selesai oleh 15 pekerja dalam 30 hari. Setelah 12 hari bekerja, proyek terhenti selama 3 hari karena cuaca buruk. Agar proyek tetap selesai tepat waktu, jumlah pekerja yang harus ditambahkan adalah ... orang.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "5 orang"
+   },
+   {
+    "key": "B",
+    "text": "1 orang"
+   },
+   {
+    "key": "C",
+    "text": "18 orang"
+   },
+   {
+    "key": "D",
+    "text": "3 orang"
+   },
+   {
+    "key": "E",
+    "text": "45 orang"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** hitung sisa pekerjaan dalam satuan *orang-hari*, lalu bagi dengan waktu yang tersisa setelah terhenti.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pekerjaan (orang × hari) | 15 × 30 | 450 |\n| Sudah dikerjakan 12 hari | 15 × 12 | 180 |\n| Sisa pekerjaan | 450 − 180 | 270 |\n| Waktu tersisa | 30 − 12 − 3 | 15 hari |\n| Pekerja yang dibutuhkan | 270 ÷ 15 | 18 |\n| **Tambahan** | 18 − 15 | **3 orang** |\n\n> **Trik cepat:** hari berhenti mengurangi waktu, bukan pekerjaan. Jadi sisa pekerjaan tetap 270 orang-hari, sedangkan waktunya menyusut menjadi 15 hari. Jangan lupa mengurangi hasilnya dengan pekerja yang sudah ada."
+ },
+ {
+  "id": "tiu-ceritalanjut-002",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Persediaan pakan di sebuah peternakan cukup untuk 20 ekor kambing selama 30 hari. Setelah 17 hari, 10 ekor kambing dijual. Sisa pakan akan cukup untuk seluruh kambing selama ... hari berikutnya.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "13 hari"
+   },
+   {
+    "key": "B",
+    "text": "60 hari"
+   },
+   {
+    "key": "C",
+    "text": "24 hari"
+   },
+   {
+    "key": "D",
+    "text": "28 hari"
+   },
+   {
+    "key": "E",
+    "text": "26 hari"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** ukur pakan dalam satuan *ekor-hari* supaya perubahan jumlah kambing mudah dihitung.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pakan (ekor × hari) | 20 × 30 | 600 |\n| Terpakai 17 hari pertama | 20 × 17 | 340 |\n| Sisa pakan | 600 − 340 | 260 |\n| Jumlah kambing sekarang | 20 − 10 | 10 |\n| Lama sisa pakan | 260 ÷ 10 | **26 hari** |\n\n> **Trik cepat:** jangan hanya mengurangi hari (30 − 17 = 13). Jumlah kambing berubah, jadi lama pakan ikut berubah. Gunakan total ekor-hari lalu bagi dengan jumlah ekor yang baru."
+ },
+ {
+  "id": "tiu-ceritalanjut-003",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "10 pekerja menyelesaikan 1/4 bagian suatu pekerjaan dalam 6 hari. Sisa pekerjaan harus selesai dalam 3 hari berikutnya dengan laju kerja tiap pekerja yang sama. Jumlah pekerja yang dibutuhkan pada tahap kedua adalah ... orang.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "60 orang"
+   },
+   {
+    "key": "B",
+    "text": "10 orang"
+   },
+   {
+    "key": "C",
+    "text": "62 orang"
+   },
+   {
+    "key": "D",
+    "text": "58 orang"
+   },
+   {
+    "key": "E",
+    "text": "61 orang"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** ubah semuanya ke *orang-hari*. Dari tahap pertama kita tahu berapa orang-hari yang setara dengan sebagian pekerjaan.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Pekerjaan tahap 1 (orang-hari) | 10 × 6 | 60 orang-hari untuk 1/4 bagian |\n| Seluruh pekerjaan | 60 ÷ (1/4) | 240 orang-hari |\n| Sisa pekerjaan | 240 × 3/4 | 180 orang-hari |\n| Pekerja tahap 2 | 180 ÷ 3 | **60 orang** |\n\n> **Trik cepat:** kalau pekerjaan dinyatakan dalam pecahan, cari dulu nilai 1 bagian utuh dalam orang-hari, lalu kalikan dengan pecahan sisanya."
+ },
+ {
+  "id": "tiu-ceritalanjut-004",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah pabrik dapat menyelesaikan satu pesanan dengan 8 pekerja yang bekerja 8 jam per hari dalam 15 hari. Jika pesanan yang sama dikerjakan 4 pekerja dengan 5 jam per hari, pesanan selesai dalam ... hari.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "50 hari"
+   },
+   {
+    "key": "B",
+    "text": "46 hari"
+   },
+   {
+    "key": "C",
+    "text": "30 hari"
+   },
+   {
+    "key": "D",
+    "text": "52 hari"
+   },
+   {
+    "key": "E",
+    "text": "48 hari"
+   }
+  ],
+  "answer": "E",
+  "explanation": "**Jawaban: E**\n\n**Langkah:** semua faktor (orang, jam per hari, hari) saling berbalik nilai, jadi hasil kali ketiganya tetap.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total jam kerja orang | 8 × 8 × 15 | 960 |\n| Jam kerja orang per hari yang baru | 4 × 5 | 20 |\n| Lama pengerjaan | 960 ÷ 20 | **48 hari** |\n\n> **Trik cepat:** jangan hanya membandingkan jumlah pekerja. Jam kerja per hari juga berubah. Hitung total *jam kerja orang* lalu bagi dengan kapasitas baru per hari."
+ },
+ {
+  "id": "tiu-ceritalanjut-005",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah proyek direncanakan selesai oleh 12 pekerja dalam 12 hari. Setelah 4 hari bekerja, proyek terhenti selama 6 hari karena cuaca buruk. Agar proyek tetap selesai tepat waktu, jumlah pekerja yang harus ditambahkan adalah ... orang.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "72 orang"
+   },
+   {
+    "key": "B",
+    "text": "48 orang"
+   },
+   {
+    "key": "C",
+    "text": "38 orang"
+   },
+   {
+    "key": "D",
+    "text": "36 orang"
+   },
+   {
+    "key": "E",
+    "text": "34 orang"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** hitung sisa pekerjaan dalam satuan *orang-hari*, lalu bagi dengan waktu yang tersisa setelah terhenti.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pekerjaan (orang × hari) | 12 × 12 | 144 |\n| Sudah dikerjakan 4 hari | 12 × 4 | 48 |\n| Sisa pekerjaan | 144 − 48 | 96 |\n| Waktu tersisa | 12 − 4 − 6 | 2 hari |\n| Pekerja yang dibutuhkan | 96 ÷ 2 | 48 |\n| **Tambahan** | 48 − 12 | **36 orang** |\n\n> **Trik cepat:** hari berhenti mengurangi waktu, bukan pekerjaan. Jadi sisa pekerjaan tetap 96 orang-hari, sedangkan waktunya menyusut menjadi 2 hari. Jangan lupa mengurangi hasilnya dengan pekerja yang sudah ada."
+ },
+ {
+  "id": "tiu-ceritalanjut-006",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Persediaan pakan di sebuah peternakan cukup untuk 36 ekor kambing selama 24 hari. Setelah 16 hari, 4 ekor kambing dijual. Sisa pakan akan cukup untuk seluruh kambing selama ... hari berikutnya.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "27 hari"
+   },
+   {
+    "key": "B",
+    "text": "9 hari"
+   },
+   {
+    "key": "C",
+    "text": "11 hari"
+   },
+   {
+    "key": "D",
+    "text": "8 hari"
+   },
+   {
+    "key": "E",
+    "text": "7 hari"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** ukur pakan dalam satuan *ekor-hari* supaya perubahan jumlah kambing mudah dihitung.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pakan (ekor × hari) | 36 × 24 | 864 |\n| Terpakai 16 hari pertama | 36 × 16 | 576 |\n| Sisa pakan | 864 − 576 | 288 |\n| Jumlah kambing sekarang | 36 − 4 | 32 |\n| Lama sisa pakan | 288 ÷ 32 | **9 hari** |\n\n> **Trik cepat:** jangan hanya mengurangi hari (24 − 16 = 8). Jumlah kambing berubah, jadi lama pakan ikut berubah. Gunakan total ekor-hari lalu bagi dengan jumlah ekor yang baru."
+ },
+ {
+  "id": "tiu-ceritalanjut-007",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Persediaan pakan di sebuah peternakan cukup untuk 20 ekor kambing selama 20 hari. Setelah 16 hari, 4 ekor kambing dijual. Sisa pakan akan cukup untuk seluruh kambing selama ... hari berikutnya.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "5 hari"
+   },
+   {
+    "key": "B",
+    "text": "25 hari"
+   },
+   {
+    "key": "C",
+    "text": "3 hari"
+   },
+   {
+    "key": "D",
+    "text": "7 hari"
+   },
+   {
+    "key": "E",
+    "text": "4 hari"
+   }
+  ],
+  "answer": "A",
+  "explanation": "**Jawaban: A**\n\n**Langkah:** ukur pakan dalam satuan *ekor-hari* supaya perubahan jumlah kambing mudah dihitung.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pakan (ekor × hari) | 20 × 20 | 400 |\n| Terpakai 16 hari pertama | 20 × 16 | 320 |\n| Sisa pakan | 400 − 320 | 80 |\n| Jumlah kambing sekarang | 20 − 4 | 16 |\n| Lama sisa pakan | 80 ÷ 16 | **5 hari** |\n\n> **Trik cepat:** jangan hanya mengurangi hari (20 − 16 = 4). Jumlah kambing berubah, jadi lama pakan ikut berubah. Gunakan total ekor-hari lalu bagi dengan jumlah ekor yang baru."
+ },
+ {
+  "id": "tiu-ceritalanjut-008",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah proyek direncanakan selesai oleh 10 pekerja dalam 18 hari. Setelah 6 hari bekerja, proyek terhenti selama 4 hari karena cuaca buruk. Pada saat dilanjutkan, 2 orang pekerja tidak dapat kembali. Agar proyek tetap selesai tepat waktu, jumlah pekerja yang harus ditambahkan adalah ... orang.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "15 orang"
+   },
+   {
+    "key": "B",
+    "text": "40 orang"
+   },
+   {
+    "key": "C",
+    "text": "7 orang"
+   },
+   {
+    "key": "D",
+    "text": "5 orang"
+   },
+   {
+    "key": "E",
+    "text": "9 orang"
+   }
+  ],
+  "answer": "C",
+  "explanation": "**Jawaban: C**\n\n**Langkah:** hitung sisa pekerjaan dalam satuan *orang-hari*, lalu bagi dengan waktu yang tersisa setelah terhenti.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total pekerjaan (orang × hari) | 10 × 18 | 180 |\n| Sudah dikerjakan 6 hari | 10 × 6 | 60 |\n| Sisa pekerjaan | 180 − 60 | 120 |\n| Waktu tersisa | 18 − 6 − 4 | 8 hari |\n| Pekerja yang dibutuhkan | 120 ÷ 8 | 15 |\n| Pekerja yang tersedia | 10 − 2 | 8 |\n| **Tambahan** | 15 − 8 | **7 orang** |\n\n> **Trik cepat:** hari berhenti mengurangi waktu, bukan pekerjaan. Jadi sisa pekerjaan tetap 120 orang-hari, sedangkan waktunya menyusut menjadi 8 hari. Jangan lupa mengurangi hasilnya dengan pekerja yang sudah ada."
+ },
+ {
+  "id": "tiu-ceritalanjut-009",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Biaya sewa sebuah ruang kantor bersama selama 6 bulan adalah Rp2.900.000, sudah termasuk biaya administrasi tetap Rp200.000 yang hanya dibayar satu kali. Dengan tarif bulanan yang sama, biaya sewa selama 4 bulan adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rp1.933.000"
+   },
+   {
+    "key": "B",
+    "text": "Rp1.550.000"
+   },
+   {
+    "key": "C",
+    "text": "Rp2.450.000"
+   },
+   {
+    "key": "D",
+    "text": "Rp2.000.000"
+   },
+   {
+    "key": "E",
+    "text": "Rp1.800.000"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** biaya tetap tidak ikut berubah saat lama sewa berubah, jadi pisahkan dulu.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Pisahkan biaya tetap | Rp2.900.000 − Rp200.000 | Rp2.700.000 |\n| Tarif per bulan | Rp2.700.000 ÷ 6 | Rp450.000 |\n| Sewa 4 bulan | Rp450.000 × 4 | Rp1.800.000 |\n| Tambahkan biaya tetap | Rp1.800.000 + Rp200.000 | **Rp2.000.000** |\n\n> **Trik cepat:** jangan langsung membandingkan 4/6 dari total. Kalau ada biaya tetap, kurangi dulu, hitung bagian yang berubah, lalu tambahkan lagi. Cara salah (4/6 × Rp2.900.000) akan memberi angka lain."
+ },
+ {
+  "id": "tiu-ceritalanjut-010",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Biaya sewa sebuah ruang kantor bersama selama 6 bulan adalah Rp5.300.000, sudah termasuk biaya administrasi tetap Rp200.000 yang hanya dibayar satu kali. Dengan tarif bulanan yang sama, biaya sewa selama 3 bulan adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Rp3.600.000"
+   },
+   {
+    "key": "B",
+    "text": "Rp2.750.000"
+   },
+   {
+    "key": "C",
+    "text": "Rp2.650.000"
+   },
+   {
+    "key": "D",
+    "text": "Rp1.900.000"
+   },
+   {
+    "key": "E",
+    "text": "Rp2.550.000"
+   }
+  ],
+  "answer": "B",
+  "explanation": "**Jawaban: B**\n\n**Langkah:** biaya tetap tidak ikut berubah saat lama sewa berubah, jadi pisahkan dulu.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Pisahkan biaya tetap | Rp5.300.000 − Rp200.000 | Rp5.100.000 |\n| Tarif per bulan | Rp5.100.000 ÷ 6 | Rp850.000 |\n| Sewa 3 bulan | Rp850.000 × 3 | Rp2.550.000 |\n| Tambahkan biaya tetap | Rp2.550.000 + Rp200.000 | **Rp2.750.000** |\n\n> **Trik cepat:** jangan langsung membandingkan 3/6 dari total. Kalau ada biaya tetap, kurangi dulu, hitung bagian yang berubah, lalu tambahkan lagi. Cara salah (3/6 × Rp5.300.000) akan memberi Rp2.650.000."
+ },
+ {
+  "id": "tiu-ceritalanjut-011",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "8 pekerja menyelesaikan 1/3 bagian suatu pekerjaan dalam 6 hari. Sisa pekerjaan harus selesai dalam 2 hari berikutnya dengan laju kerja tiap pekerja yang sama. Jumlah pekerja yang dibutuhkan pada tahap kedua adalah ... orang.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "50 orang"
+   },
+   {
+    "key": "B",
+    "text": "8 orang"
+   },
+   {
+    "key": "C",
+    "text": "49 orang"
+   },
+   {
+    "key": "D",
+    "text": "48 orang"
+   },
+   {
+    "key": "E",
+    "text": "46 orang"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** ubah semuanya ke *orang-hari*. Dari tahap pertama kita tahu berapa orang-hari yang setara dengan sebagian pekerjaan.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Pekerjaan tahap 1 (orang-hari) | 8 × 6 | 48 orang-hari untuk 1/3 bagian |\n| Seluruh pekerjaan | 48 ÷ (1/3) | 144 orang-hari |\n| Sisa pekerjaan | 144 × 2/3 | 96 orang-hari |\n| Pekerja tahap 2 | 96 ÷ 2 | **48 orang** |\n\n> **Trik cepat:** kalau pekerjaan dinyatakan dalam pecahan, cari dulu nilai 1 bagian utuh dalam orang-hari, lalu kalikan dengan pecahan sisanya."
+ },
+ {
+  "id": "tiu-ceritalanjut-012",
+  "subtest": "TIU",
+  "kategori": "Soal cerita",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah pabrik dapat menyelesaikan satu pesanan dengan 6 pekerja yang bekerja 8 jam per hari dalam 12 hari. Jika pesanan yang sama dikerjakan 4 pekerja dengan 4 jam per hari, pesanan selesai dalam ... hari.",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "38 hari"
+   },
+   {
+    "key": "B",
+    "text": "40 hari"
+   },
+   {
+    "key": "C",
+    "text": "18 hari"
+   },
+   {
+    "key": "D",
+    "text": "36 hari"
+   },
+   {
+    "key": "E",
+    "text": "34 hari"
+   }
+  ],
+  "answer": "D",
+  "explanation": "**Jawaban: D**\n\n**Langkah:** semua faktor (orang, jam per hari, hari) saling berbalik nilai, jadi hasil kali ketiganya tetap.\n\n| Langkah | Hitungan | Hasil |\n|---|---|---|\n| Total jam kerja orang | 6 × 8 × 12 | 576 |\n| Jam kerja orang per hari yang baru | 4 × 4 | 16 |\n| Lama pengerjaan | 576 ÷ 16 | **36 hari** |\n\n> **Trik cepat:** jangan hanya membandingkan jumlah pekerja. Jam kerja per hari juga berubah. Hitung total *jam kerja orang* lalu bagi dengan kapasitas baru per hari."
  }
 ]

@@ -103,7 +103,36 @@ npm run validate && npm run verify && npm run seed
 ```
 
 Soal penalaran induktif jenis "kesimpulan paling kuat" (6 soal) ditulis tangan di `tools/gen/verbal.py` (`KESIMPULAN`). Tambah entri di sana untuk soal baru.
-TWK dan TKP belum diisi (tahap 3), jadi try out saat ini hampir seluruhnya TIU. Halaman hasil memberi catatan bila subtes belum lengkap.
+Halaman hasil memberi catatan bila suatu subtes belum memiliki cukup soal.
+
+## Bank soal TWK dan TKP (tahap 3)
+
+`data/questions/twk.json` (61 soal) dan `tkp.json` (90 soal) dibuat dari data tulisan tangan di `tools/bank/` mengikuti definisi aspek di KepmenPANRB 674/2026.
+Dengan TIU yang sudah ada, satu sesi lengkap 110 soal (TWK 30, TIU 35, TKP 45) tersedia, dan dua sesi pertama tidak mengulang soal TWK dan TKP.
+
+| Subtes | Aspek (jumlah soal) |
+|---|---|
+| TWK | Nasionalisme 12, Integritas 12, Bela negara 12, Empat konsensus kebangsaan 12, Bahasa Indonesia 13 |
+| TKP | Pelayanan publik 15, Jejaring kerja 15, Sosial budaya 15, Adaptasi TIK 15, Profesionalisme 15, Anti radikalisme 15 |
+
+- TWK berbentuk skenario dengan semua opsi terdengar wajar, dan pembahasan menjelaskan tiap pengecoh. Rujukan pasal UUD 1945 diperiksa dari naskah resmi.
+- TKP memakai skor 1 sampai 5 yang berbeda di tiap opsi. Skor adalah penilaian penyusun berdasarkan sikap melayani, kejujuran, kepatuhan aturan, dan kolaborasi. Itu bukan kunci resmi.
+- **Keterbatasan yang diketahui:** kunci TWK adalah opsi terpanjang pada sekitar 79% soal, dan skor 5 TKP adalah opsi terpanjang pada hampir semua soal. Jangan memakai panjang opsi sebagai strategi. `npm run validate` menampilkan peringatan ini. Soal baru sebaiknya menyeimbangkan panjang opsi.
+
+```bash
+python3 tools/build_bank.py        # buat ulang twk.json dan tkp.json dari tools/bank/*.py
+npm run validate && npm run seed
+```
+
+## Peringkat harian dan pembaruan basis data
+
+Beranda menampilkan 10 peringkat teratas hari ini (zona WIB). Dihitung dari skor tertinggi try out lengkap 110 soal yang selesai pada hari itu; imbang dipecah oleh waktu selesai tercepat.
+Fitur ini butuh tabel profil nama dan fungsi SQL baru, jadi **jalankan ulang seluruh `supabase/schema.sql`** di SQL Editor (aman diulang). Sesi lama otomatis ikut dihitung bila jumlah soalnya 110.
+Nama yang diisi saat daftar tampil kepada sesama peserta.
+
+## Loading
+
+Tombol Masuk, Daftar, dan Keluar menampilkan spinner saat memproses. Tiap rute punya `loading.tsx`, tombol navigasi memakai `NavButton` dengan spinner sampai halaman terbuka, dan layar penuh menampilkan proses saat memulai ujian dan menghitung nilai.
 
 ## Struktur
 

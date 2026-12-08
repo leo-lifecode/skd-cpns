@@ -112,6 +112,14 @@ for f in sorted(DATA.glob("tiu-*.json")):
                 check("hitung", it, ok, f"{b} vs {a}")
                 continue
             check("hitung", it, False, "pola berhitung tak dikenali: " + b)
+
+        elif "Pasangan susunan manakah" in body:
+            eqs = []
+            for o in it["options"]:
+                m = re.fullmatch(r"(\d+) × (\d+) dan (\d+) × (\d+)", o["text"])
+                x1, x2, x3, x4 = map(int, m.groups())
+                eqs.append((o["key"], x1 * x2 == x3 * x4))
+            check("kali-setara", it, [kk for kk, e_ in eqs if e_] == [it["answer"]], f"opsi yang sama hasilnya: {[kk for kk, e_ in eqs if e_]}")
         elif k == "Perbandingan kuantitatif":
             data = dict(re.findall(r"^- ([PQR]) = (.*)$", body, re.M))
             if "Urutan dari yang terbesar" in body:
@@ -157,6 +165,95 @@ for f in sorted(DATA.glob("tiu-*.json")):
                         good.append(o["key"])
                 check("kuant-skema", it, good == [it["answer"]], f"benar menurut hitung ulang: {good}, kunci {it['answer']}")
 
+
+        elif k == "Kecukupan data":
+            from gen.tiu_ext import in_span
+
+            stm = [re.search(rf"^\({i}\) (.*)$", body, re.M)[1] for i in (1, 2)]
+            letter = lambda s1, s2, b: "D" if s1 and s2 else ("A" if s1 else ("B" if s2 else ("C" if b else "E")))
+            m = re.search(r"Diketahui (\w), (\w), dan (\w) adalah bilangan real\. Berapakah nilai (.+)\?", body)
+            if m:
+                names = m.groups()[:3]
+
+                def vec(expr):
+                    v_ = [Fraction(0)] * 3
+                    for sg, co, nm in re.findall(r"([+−-]?)\s*(\d*)([a-z])", expr.replace(" ", "")):
+                        v_[names.index(nm)] += (-1 if sg in ("−", "-") else 1) * int(co or 1)
+                    return v_
+                t = vec(m[4])
+                rows = [[vec(eq.split(" = ")[0]) for eq in s.split(" dan ")] for s in stm]
+                s1, s2, b = in_span(t, rows[0]), in_span(t, rows[1]), in_span(t, rows[0] + rows[1])
+                check("ds-nilai", it, letter(s1, s2, b) == it["answer"], f"hitung ulang {letter(s1, s2, b)} vs kunci {it['answer']}")
+                continue
+            m = re.search(r"A dan B adalah bilangan positif\. Apakah (.+)\?", body)
+            if m:
+                grid = [Fraction(i, 2) for i in range(1, 121)]
+                pairs = [(a_, b_) for a_ in grid for b_ in grid]
+                q = m[1]
+
+                def pred(t):
+                    t = t.strip()
+                    M = re.fullmatch
+                    if M(r"A = B \+ (\d+)", t): d = int(M(r"A = B \+ (\d+)", t)[1]); return lambda A, B: A == B + d
+                    if M(r"B = A \+ (\d+)", t): d = int(M(r"B = A \+ (\d+)", t)[1]); return lambda A, B: B == A + d
+                    if t == "A lebih besar dari B": return lambda A, B: A > B
+                    if t == "B lebih besar dari A": return lambda A, B: B > A
+                    if t == "A sama dengan B": return lambda A, B: A == B
+                    if t == "A lebih besar dari 2B": return lambda A, B: A > 2 * B
+                    x = M(r"A \+ B = (\d+)", t)
+                    if x: s_ = int(x[1]); return lambda A, B: A + B == s_
+                    x = M(r"A × B = (\d+)", t)
+                    if x: p_ = int(x[1]); return lambda A, B: A * B == p_
+                    x = M(r"rata-rata A dan B adalah ([\d,]+)", t)
+                    if x: s_ = num(x[1]) * 2; return lambda A, B: A + B == s_
+                    x = M(r"A = (\d+)B", t)
+                    if x: k_ = int(x[1]); return lambda A, B: A == k_ * B
+                    x = M(r"A \+ B lebih dari (\d+)", t)
+                    if x: c_ = int(x[1]); return lambda A, B: A + B > c_
+                    x = M(r"A × B lebih dari (\d+)", t)
+                    if x: c_ = int(x[1]); return lambda A, B: A * B > c_
+                    x = M(r"([AB]) (lebih dari|kurang dari) (\d+)", t)
+                    if x:
+                        c_ = int(x[3]); gt = x[2] == "lebih dari"
+                        return (lambda A, B: (A if x[1] == "A" else B) > c_) if gt else (lambda A, B: (A if x[1] == "A" else B) < c_)
+                    raise ValueError("pernyataan tak dikenal: " + t)
+                qf = pred(q)
+                f1, f2 = pred(stm[0]), pred(stm[1])
+                sets = [[p_ for p_ in pairs if f1(*p_)], [p_ for p_ in pairs if f2(*p_)], [p_ for p_ in pairs if f1(*p_) and f2(*p_)]]
+                suff = [len({qf(*p_) for p_ in S}) == 1 and len(S) > 0 for S in sets]
+                check("ds-yatidak", it, bool(sets[2]) and letter(*suff) == it["answer"], f"hitung ulang {letter(*suff)} vs kunci {it['answer']}")
+                continue
+            m = re.search(r"Tim A terdiri dari (\d+) orang .* dalam (\d+) jam", body)
+            if m:
+                w1, d1 = int(m[1]), int(m[2])
+                K = w1 * d1
+                pts = [(Fraction(i, 2), Fraction(K) / Fraction(i, 2)) for i in range(1, 201)]
+
+                def predt(t):
+                    M = re.fullmatch
+                    x = M(r"x = (\d+)", t)
+                    if x: v_ = int(x[1]); return lambda X, Y: X == v_
+                    x = M(rf"x = (\d+) × {w1}", t)
+                    if x: v_ = int(x[1]) * w1; return lambda X, Y: X == v_
+                    x = M(r"x lebih dari (\d+)", t)
+                    if x: v_ = int(x[1]); return lambda X, Y: X > v_
+                    x = M(r"x kurang dari (\d+)", t)
+                    if x: v_ = int(x[1]); return lambda X, Y: X < v_
+                    x = M(r"y kurang dari (\d+)", t)
+                    if x: v_ = int(x[1]); return lambda X, Y: Y < v_
+                    x = M(r"x \+ y = ([\d,]+)", t)
+                    if x: v_ = num(x[1]); return lambda X, Y: X + Y == v_
+                    x = M(rf"x {MINUS} y = ([\d,]+)", t)
+                    if x: v_ = num(x[1]); return lambda X, Y: X - Y == v_
+                    if t == f"x lebih banyak dari {w1}": return lambda X, Y: X > w1
+                    if t == f"x lebih sedikit dari {w1}": return lambda X, Y: X < w1
+                    raise ValueError("pernyataan tak dikenal: " + t)
+                f1, f2 = predt(stm[0]), predt(stm[1])
+                sets = [[p_ for p_ in pts if f1(*p_)], [p_ for p_ in pts if f2(*p_)], [p_ for p_ in pts if f1(*p_) and f2(*p_)]]
+                suff = [len({y for _, y in S}) == 1 and len(S) > 0 for S in sets]
+                check("ds-proporsi", it, bool(sets[2]) and letter(*suff) == it["answer"], f"hitung ulang {letter(*suff)} vs kunci {it['answer']}")
+                continue
+            check("ds", it, False, "pola kecukupan data tak dikenali")
         elif k == "Soal cerita":
             def anum():
                 m = re.match(r"(?:Rp)?([\d.,\u2212-]+)", a)
@@ -223,6 +320,37 @@ for f in sorted(DATA.glob("tiu-*.json")):
             if m:
                 w1, d1, w2 = map(int, m.groups())
                 check("cerita", it, Fraction(w1 * d1, w2) == anum(), f"berbalik nilai vs {a}")
+                continue
+
+            m = re.search(r"selama (\d+) bulan adalah Rp([\d.]+), sudah termasuk biaya administrasi tetap Rp([\d.]+).*?selama (\d+) bulan adalah", body)
+            if m:
+                m1, P1, F, m2 = int(m[1]), int(m[2].replace(".", "")), int(m[3].replace(".", "")), int(m[4])
+                M_ = Fraction(P1 - F, m1)
+                check("cerita-sewa", it, F + M_ * m2 == anum(), f"sewa vs {a}")
+                continue
+            m = re.search(r"cukup untuk (\d+) ekor kambing selama (\d+) hari\. Setelah (\d+) hari, (\d+) ekor kambing (dijual|ditambahkan ke kandang)", body)
+            if m:
+                n1, d1, t_, dn = (int(m[i]) for i in (1, 2, 3, 4))
+                n2 = n1 - dn if m[5] == "dijual" else n1 + dn
+                check("cerita-pakan", it, Fraction(n1 * (d1 - t_), n2) == anum(), f"pakan vs {a}")
+                continue
+            m = re.search(r"selesai oleh (\d+) pekerja dalam (\d+) hari\. Setelah (\d+) hari bekerja, proyek terhenti selama (\d+) hari karena cuaca buruk\.(?: Pada saat dilanjutkan, (\d+) orang pekerja tidak dapat kembali\.)?", body)
+            if m:
+                w_, d_, t_, s_ = (int(m[i]) for i in (1, 2, 3, 4))
+                lv = int(m[5] or 0)
+                need = Fraction(w_ * (d_ - t_), d_ - t_ - s_)
+                check("cerita-terhenti", it, need - (w_ - lv) == anum() and need.denominator == 1, f"terhenti vs {a}")
+                continue
+            m = re.search(r"(\d+) pekerja menyelesaikan (\d+)/(\d+) bagian suatu pekerjaan dalam (\d+) hari\. Sisa pekerjaan harus selesai dalam (\d+) hari berikutnya", body)
+            if m:
+                w_, p_, q_, t_, r_ = (int(m[i]) for i in range(1, 6))
+                rate = Fraction(p_, q_) / (w_ * t_)
+                check("cerita-dua-tahap", it, Fraction(q_ - p_, q_) / (rate * r_) == anum(), f"dua tahap vs {a}")
+                continue
+            m = re.search(r"dengan (\d+) pekerja yang bekerja (\d+) jam per hari dalam (\d+) hari\..*?dikerjakan (\d+) pekerja dengan (\d+) jam per hari", body)
+            if m:
+                w1, h1, d1, w2, h2 = (int(m[i]) for i in range(1, 6))
+                check("cerita-jam", it, Fraction(w1 * h1 * d1, w2 * h2) == anum(), f"jam kerja vs {a}")
                 continue
             check("cerita", it, False, "pola cerita tak dikenali")
         elif k == "Silogisme":

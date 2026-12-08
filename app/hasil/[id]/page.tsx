@@ -1,7 +1,6 @@
-import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
+import { NavButton } from '@/components/nav-button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { MAX_SCORE, PASSING, QUOTA, SUBTESTS, SUBTEST_LABEL } from '@/lib/exam';
 import { finalizeAttempt } from '@/lib/finalize';
@@ -138,12 +137,12 @@ export default async function HasilPage({ params }: { params: { id: string } }) 
       </div>
 
       <div className="mt-8 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between">
-        <Button asChild variant="outline" size="lg">
-          <Link href="/">Kembali</Link>
-        </Button>
-        <Button asChild size="lg">
-          <Link href={`/review/${attempt.id}`}>Review soal</Link>
-        </Button>
+        <NavButton variant="outline" size="lg" href="/">
+          Kembali
+        </NavButton>
+        <NavButton size="lg" href={`/review/${attempt.id}`}>
+          Review soal
+        </NavButton>
       </div>
     </main>
   );

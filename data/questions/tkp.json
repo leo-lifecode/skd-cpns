@@ -1,0 +1,3512 @@
+[
+ {
+  "id": "tkp-pelayanan-001",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Menjelang jam tutup layanan, seorang warga datang dari luar kota dengan berkas yang kurang satu dokumen, dan ia tampak lelah serta kesal. Sikap Anda adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan bahwa layanan segera tutup dan meminta warga datang besok"
+   },
+   {
+    "key": "B",
+    "text": "Meminta rekan yang lebih senior menangani warga agar tidak terjadi perdebatan"
+   },
+   {
+    "key": "C",
+    "text": "Menerima berkas yang kurang dan mengurus kekurangannya sendiri secara diam-diam agar warga puas"
+   },
+   {
+    "key": "D",
+    "text": "Menjelaskan dengan sopan dokumen yang kurang lalu menyarankan warga kembali setelah melengkapinya"
+   },
+   {
+    "key": "E",
+    "text": "Menenangkan warga, menjelaskan dokumen yang kurang, mengecek apakah dapat dilengkapi hari itu, dan bila tidak, memberi daftar tertulis dan jadwal layanan berikutnya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 1,
+   "D": 4,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Nilai tertinggi untuk sikap yang melayani sambil menaati aturan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menolak tanpa membantu, warga tetap bingung. |\n| B | 3 | Tidak merusak suasana, tetapi melempar tanggung jawab. |\n| C | 1 | Menyimpang dari prosedur dan berpotensi merugikan kedua pihak. |\n| D | 4 | Sopan dan benar prosedur, tetapi tidak membantu mencari jalan keluar. |\n| E | 5 | Ramah, sesuai aturan, dan memberi solusi serta informasi tertulis. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-002",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sistem layanan daring mendadak gangguan saat antrean menumpuk. Beberapa warga mulai marah dan merekam petugas. Tindakan Anda yang paling tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meninggalkan loket sementara untuk menghindari amarah warga sampai sistem normal"
+   },
+   {
+    "key": "B",
+    "text": "Mengumumkan gangguan lalu meminta warga datang lain hari tanpa penjelasan lanjutan"
+   },
+   {
+    "key": "C",
+    "text": "Menyampaikan informasi gangguan kepada seluruh pengantre dengan tenang, menawarkan layanan manual bila diperbolehkan prosedur, mencatat data mereka, dan memberi perkiraan waktu pemulihan"
+   },
+   {
+    "key": "D",
+    "text": "Meminta seluruh pengantre menunggu sambil terus berupaya menghubungi tim teknis"
+   },
+   {
+    "key": "E",
+    "text": "Meminta warga berhenti merekam dan menegur yang marah agar tidak membuat keributan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Layanan yang baik tetap hadir dan transparan saat terjadi gangguan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menghindari tanggung jawab layanan. |\n| B | 3 | Informasi disampaikan, tetapi tidak membantu. |\n| C | 5 | Komunikatif, solutif, dan tetap dalam prosedur. |\n| D | 4 | Berupaya, tetapi tidak memberi kejelasan dan alternatif. |\n| E | 2 | Reaktif dan menutup kritik, bukan menyelesaikan masalah. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-003",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang warga lanjut usia kesulitan memakai aplikasi untuk mendaftar layanan, sedangkan antrean di belakangnya mulai tidak sabar. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyarankan warga mengajak anggota keluarga yang paham aplikasi lalu datang kembali"
+   },
+   {
+    "key": "B",
+    "text": "Meminta pengantre lain mengambil alih membantu warga itu karena Anda sibuk"
+   },
+   {
+    "key": "C",
+    "text": "Membantu warga itu sampai selesai tanpa memedulikan keluhan pengantre lain"
+   },
+   {
+    "key": "D",
+    "text": "Mendampingi warga itu dengan sabar sampai pendaftaran selesai, sambil meminta pengertian antrean dan memanggil rekan untuk membantu pengantre lain"
+   },
+   {
+    "key": "E",
+    "text": "Meminta warga menepi supaya tidak menghambat antrean"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Pelayanan yang prima memperhatikan kelompok rentan tanpa menelantarkan yang lain.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Benar secara prosedur, tetapi kurang membantu. |\n| B | 1 | Melempar tugas dan melanggar sikap melayani. |\n| C | 4 | Peduli, tetapi mengabaikan pengantre lain. |\n| D | 5 | Peduli, tetap melayani semua, dan mengelola antrean. |\n| E | 2 | Mengorbankan warga yang butuh bantuan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-004",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Selama beberapa bulan, warga sering mengeluhkan prosedur layanan di unit Anda yang berbelit. Atasan berkata, Ikuti saja SOP yang ada. Tindakan Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengubah sendiri langkah layanan yang dianggap menghambat agar warga lebih cepat dilayani"
+   },
+   {
+    "key": "B",
+    "text": "Menjelaskan kepada warga bahwa prosedur memang demikian dan di luar kewenangan Anda"
+   },
+   {
+    "key": "C",
+    "text": "Mengumpulkan data keluhan, menganalisis langkah yang paling menghambat, lalu mengusulkan penyederhanaan tertulis kepada atasan melalui jalur resmi sambil tetap melaksanakan SOP"
+   },
+   {
+    "key": "D",
+    "text": "Mengabaikan keluhan karena atasan sudah memberi arahan"
+   },
+   {
+    "key": "E",
+    "text": "Terus melayani sesuai SOP dan mencatat keluhan untuk dilaporkan pada rapat evaluasi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Perbaikan layanan dilakukan melalui jalur resmi, bukan melanggar SOP.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menyimpang dari SOP tanpa persetujuan. |\n| B | 3 | Jujur, tetapi pasif. |\n| C | 5 | Perbaikan berkelanjutan yang tertib dan berbasis data. |\n| D | 1 | Tidak peduli terhadap masukan warga. |\n| E | 4 | Taat prosedur dan mencatat, tetapi belum mengusulkan perbaikan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-005",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang warga menanyakan urusan yang ternyata menjadi kewenangan unit lain di gedung berbeda. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menjelaskan unit yang berwenang beserta alamatnya"
+   },
+   {
+    "key": "B",
+    "text": "Menjelaskan unit yang berwenang, alamat dan syarat yang perlu dibawa, serta menghubungi unit tersebut untuk memastikan warga dapat dilayani"
+   },
+   {
+    "key": "C",
+    "text": "Menyarankan warga mencari informasi di situs resmi atau layanan telepon"
+   },
+   {
+    "key": "D",
+    "text": "Menyuruh warga bertanya ke petugas lain yang lewat"
+   },
+   {
+    "key": "E",
+    "text": "Menyatakan itu bukan urusan unit Anda"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 5,
+   "C": 3,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Warga yang salah alamat tetap harus terbantu.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Informatif, tetapi tidak memastikan tindak lanjut. |\n| B | 5 | Memberi arah yang lengkap dan memastikan tindak lanjut. |\n| C | 3 | Memberi arahan umum, kurang membantu. |\n| D | 1 | Mengalihkan tanpa tanggung jawab. |\n| E | 2 | Menolak tanpa arahan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-006",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Keluhan tentang lambatnya layanan unit Anda viral di media sosial, lengkap dengan foto petugas yang sedang tidak berada di loket. Sebagai pegawai unit tersebut, Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan keluhan itu kepada atasan dan menunggu arahan"
+   },
+   {
+    "key": "B",
+    "text": "Mengakui keluhan, menyampaikan informasi ke atasan, ikut menelusuri penyebabnya, dan mendukung klarifikasi resmi unit yang menjelaskan perbaikan"
+   },
+   {
+    "key": "C",
+    "text": "Memberi komentar pribadi di media sosial untuk meluruskan hal yang dianggap tidak benar"
+   },
+   {
+    "key": "D",
+    "text": "Meminta rekan mengabaikannya karena nanti akan reda sendiri"
+   },
+   {
+    "key": "E",
+    "text": "Mencari tahu siapa pengunggahnya lalu menegurnya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Kritik publik ditanggapi dengan perbaikan, bukan dengan menyerang.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Melapor, tetapi pasif. |\n| B | 5 | Terbuka terhadap kritik dan menempuh jalur resmi. |\n| C | 3 | Niat baik, tetapi di luar jalur komunikasi resmi. |\n| D | 2 | Mengabaikan kritik masyarakat. |\n| E | 1 | Menyerang pengkritik dan melanggar etika. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-007",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan senior menyarankan agar Anda menerima uang terima kasih dari warga supaya urusannya dipercepat, sebab katanya sudah biasa. Tak lama, seorang warga menyodorkan amplop kepada Anda. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak dengan sopan, menjelaskan bahwa layanan tidak dipungut biaya dan dilayani sesuai antrean, lalu melaporkan kejadian itu kepada atasan atau unit pengendali gratifikasi"
+   },
+   {
+    "key": "B",
+    "text": "Menerima amplop dan mempercepat urusan warga sesuai saran rekan senior"
+   },
+   {
+    "key": "C",
+    "text": "Menolak dengan sopan dan menjelaskan bahwa layanan tidak dipungut biaya"
+   },
+   {
+    "key": "D",
+    "text": "Menolak, lalu menyarankan warga memberikan amplop itu ke kotak amal kantor"
+   },
+   {
+    "key": "E",
+    "text": "Menerima amplop agar warga tidak tersinggung dan berjanji tidak memberi perlakuan khusus"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Pemberian terkait layanan harus ditolak, dan sebaiknya dilaporkan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Menolak, melayani sesuai aturan, dan melapor. |\n| B | 1 | Menerima suap dan melanggar prinsip pelayanan. |\n| C | 4 | Benar, tetapi tidak melaporkan. |\n| D | 3 | Menolak, tetapi mengarahkan tindakan di luar aturan. |\n| E | 2 | Tetap menerima pemberian yang dilarang. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-008",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang penyandang disabilitas pengguna kursi roda datang untuk layanan yang loketnya berada di lantai dua tanpa lift yang berfungsi. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meminta warga menunjuk wakil agar dapat naik ke lantai dua"
+   },
+   {
+    "key": "B",
+    "text": "Meminta warga menunggu sampai lift diperbaiki"
+   },
+   {
+    "key": "C",
+    "text": "Menyarankan warga mengurus di kantor lain yang lebih mudah diakses"
+   },
+   {
+    "key": "D",
+    "text": "Memindahkan proses layanan ke lantai satu dengan koordinasi bersama rekan dan atasan, menyelesaikannya, lalu mengusulkan perbaikan akses fisik secara tertulis"
+   },
+   {
+    "key": "E",
+    "text": "Memindahkan proses layanan ke lantai satu dan menyelesaikannya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Layanan inklusif mengubah cara melayani, bukan menolak warga.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Memberi jalan keluar, tetapi membebani warga. |\n| B | 2 | Tidak memberi alternatif yang layak. |\n| C | 1 | Mengalihkan tanggung jawab layanan. |\n| D | 5 | Melayani langsung dan memperbaiki penyebab masalah. |\n| E | 4 | Menyelesaikan kebutuhan hari itu, tetapi tidak memperbaiki akar masalah. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-009",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Warga mengeluh bahwa mereka dimintai biaya oleh petugas di bagian lain padahal layanan di unit Anda seharusnya gratis. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyatakan bahwa hal itu di luar urusan bagian Anda"
+   },
+   {
+    "key": "B",
+    "text": "Menjelaskan bahwa layanan gratis, mencatat identitas petugas yang disebutkan, dan melaporkannya ke atasan atau kanal pengaduan resmi untuk ditindaklanjuti"
+   },
+   {
+    "key": "C",
+    "text": "Menjelaskan bahwa layanan gratis dan meminta warga melaporkan sendiri ke kanal pengaduan"
+   },
+   {
+    "key": "D",
+    "text": "Meminta warga membayar saja agar urusannya cepat selesai"
+   },
+   {
+    "key": "E",
+    "text": "Meminta warga menunjukkan bukti pembayaran dahulu sebelum menanggapi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 5,
+   "C": 4,
+   "D": 1,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Dugaan pungutan harus dijelaskan kepada warga dan ditindaklanjuti.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tidak peduli pada dugaan pelanggaran. |\n| B | 5 | Menjelaskan hak warga dan menindaklanjuti dugaan pungutan. |\n| C | 4 | Memberi informasi, tetapi tidak menindaklanjuti. |\n| D | 1 | Membenarkan pungutan. |\n| E | 3 | Membutuhkan bukti, tetapi bisa menghambat warga. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-010",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang pemohon mengaku kenal pimpinan Anda dan meminta didahulukan, sementara beberapa warga sudah menunggu lebih lama. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak dengan sopan dan menyuruh pemohon menunggu giliran"
+   },
+   {
+    "key": "B",
+    "text": "Menghubungi pimpinan untuk menanyakan apakah pemohon boleh didahulukan"
+   },
+   {
+    "key": "C",
+    "text": "Mengatakan kepada warga lain bahwa pemohon itu orang penting sehingga harus dilayani lebih dulu"
+   },
+   {
+    "key": "D",
+    "text": "Mendahulukan pemohon itu karena khawatir berurusan dengan pimpinan"
+   },
+   {
+    "key": "E",
+    "text": "Menjelaskan dengan sopan bahwa layanan berjalan sesuai antrean, menawarkan percepatan hanya bila ada ketentuan prioritas yang berlaku, dan memastikan pemohon tetap dilayani dengan baik"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 1,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Layanan tidak membeda-bedakan, kecuali prioritas yang diatur resmi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Adil dan sopan, tetapi kurang memberi penjelasan. |\n| B | 3 | Mengaitkan layanan dengan permintaan pribadi. |\n| C | 1 | Membenarkan diskriminasi. |\n| D | 2 | Tunduk pada tekanan dan merugikan warga lain. |\n| E | 5 | Adil, sopan, dan berdasar aturan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-011",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang warga datang pada jam istirahat membawa surat dari rumah sakit yang menyatakan urusan administrasinya mendesak untuk perawatan keluarganya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menanyakan kebutuhan warga, memeriksa surat dan ketentuan layanan darurat, lalu melayaninya atau memanggil rekan yang berwenang bila memang diperbolehkan"
+   },
+   {
+    "key": "B",
+    "text": "Menyarankan warga kembali setelah jam istirahat dengan antrean seperti biasa"
+   },
+   {
+    "key": "C",
+    "text": "Menolak karena jam istirahat tidak boleh dilanggar apa pun alasannya"
+   },
+   {
+    "key": "D",
+    "text": "Meminta warga mencari petugas lain yang mungkin bersedia melayani"
+   },
+   {
+    "key": "E",
+    "text": "Meminta warga menunggu sebentar sampai jam istirahat selesai lalu mendahulukannya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Kondisi mendesak yang jelas dasarnya perlu ditanggapi tanpa melanggar aturan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Tanggap terhadap kebutuhan mendesak dan taat aturan. |\n| B | 3 | Sesuai jam layanan, tetapi tidak peka. |\n| C | 1 | Kaku dan mengabaikan kebutuhan mendesak. |\n| D | 2 | Tidak membantu. |\n| E | 4 | Cukup baik, tetapi menunda urusan mendesak. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-012",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Karena kekeliruan petugas, seorang warga sudah dua kali bolak-balik ke kantor untuk berkas yang sama. Ia datang lagi dengan kesal. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meminta maaf, memeriksa kekeliruannya, menyelesaikan berkas saat itu juga bila mungkin, dan melaporkan penyebabnya agar tidak terulang"
+   },
+   {
+    "key": "B",
+    "text": "Menjelaskan bahwa kekeliruan itu dibuat petugas lain, lalu membantu menyelesaikannya"
+   },
+   {
+    "key": "C",
+    "text": "Meminta warga bersabar dan datang kembali setelah berkas diperbaiki"
+   },
+   {
+    "key": "D",
+    "text": "Menyatakan bahwa warga sendiri yang kurang teliti memeriksa berkas"
+   },
+   {
+    "key": "E",
+    "text": "Meminta maaf dan menyelesaikan berkas warga hari itu juga"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Kesalahan layanan diakui, diperbaiki, dan dicegah.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Bertanggung jawab, menyelesaikan, dan mencegah pengulangan. |\n| B | 3 | Menyalahkan rekan meski membantu. |\n| C | 2 | Menambah beban warga. |\n| D | 1 | Menyalahkan warga atas kesalahan petugas. |\n| E | 4 | Menyelesaikan masalah, tetapi tidak mencegah pengulangan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-013",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Survei kepuasan menunjukkan waktu tunggu di unit Anda paling banyak dikeluhkan, dan penyebabnya melibatkan beberapa bagian. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menganggap keluhan itu wajar karena beban pekerjaan tinggi"
+   },
+   {
+    "key": "B",
+    "text": "Mengusulkan perbaikan di bagian Anda sendiri dan melaporkannya ke atasan"
+   },
+   {
+    "key": "C",
+    "text": "Mempertanyakan keabsahan survei karena dianggap tidak mewakili"
+   },
+   {
+    "key": "D",
+    "text": "Menunggu arahan pimpinan terkait tindak lanjut survei"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak bagian terkait membahas hasil survei, memetakan titik penyumbat waktu tunggu, dan mengusulkan perbaikan terukur kepada pimpinan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 4,
+   "C": 1,
+   "D": 3,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Perbaikan layanan dimulai dari data dan kerja sama.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menerima masalah sebagai hal biasa. |\n| B | 4 | Memperbaiki bagian sendiri, tetapi tidak lintas bagian. |\n| C | 1 | Menolak masukan tanpa dasar. |\n| D | 3 | Pasif. |\n| E | 5 | Proaktif, kolaboratif, dan berbasis data. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-014",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang warga yang tinggal di daerah pelosok kurang memahami bahasa Indonesia formal dan bingung dengan istilah pada formulir layanan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menjelaskan isi formulir dan membantu mengisinya sampai selesai"
+   },
+   {
+    "key": "B",
+    "text": "Meminta warga membawa orang yang lebih paham untuk mendampingi"
+   },
+   {
+    "key": "C",
+    "text": "Menjelaskan isi formulir dengan bahasa sederhana, membantu mengisinya, memastikan ia paham, lalu mengusulkan formulir yang lebih mudah dipahami"
+   },
+   {
+    "key": "D",
+    "text": "Meminta warga membaca petunjuk di dinding dengan teliti"
+   },
+   {
+    "key": "E",
+    "text": "Menyuruh warga mengisi sebisanya lalu mengembalikan formulir jika ada kesalahan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 5,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Melayani berarti memastikan warga paham.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Membantu tuntas, tanpa perbaikan jangka panjang. |\n| B | 3 | Membebani warga. |\n| C | 5 | Membantu langsung dan memperbaiki sumber masalah. |\n| D | 2 | Tidak membantu warga yang kesulitan. |\n| E | 1 | Mengabaikan kesulitan warga. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-pelayanan-015",
+  "subtest": "TKP",
+  "kategori": "Pelayanan publik",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang warga yang puas menyodorkan bingkisan makanan ringan sebagai tanda terima kasih setelah urusannya selesai. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menerimanya lalu membagikan kepada rekan agar tidak dianggap pribadi"
+   },
+   {
+    "key": "B",
+    "text": "Menerima karena nilainya kecil, dengan alasan tidak berpengaruh pada layanan"
+   },
+   {
+    "key": "C",
+    "text": "Menolak, lalu meminta warga memberikan bingkisan itu kepada orang lain yang membutuhkan"
+   },
+   {
+    "key": "D",
+    "text": "Menolak dengan ramah, menjelaskan bahwa petugas tidak boleh menerima pemberian terkait layanan, dan mengapresiasi ucapan terima kasih warga"
+   },
+   {
+    "key": "E",
+    "text": "Menerima dan meminta warga memberikan lagi bila ada urusan berikutnya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Pemberian terkait layanan ditolak dengan santun, tanpa memutus hubungan baik.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tetap menerima dan memperluas masalah. |\n| B | 3 | Meremehkan ketentuan gratifikasi. |\n| C | 4 | Menolak, tetapi menyuruh tindakan lain. |\n| D | 5 | Sesuai aturan, santun, dan menghargai warga. |\n| E | 1 | Mengisyaratkan permintaan imbalan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tetap ramah, mengikuti aturan, dan tidak berhenti pada penolakan, melainkan memberi solusi atau jalan keluar yang jelas."
+ },
+ {
+  "id": "tkp-jejaring-001",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam tim lintas unit, seorang rekan beberapa kali terlambat menyerahkan bagiannya sehingga tenggat tim terancam. Sikap Anda adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengeluhkan keterlambatan itu kepada anggota tim lain agar ikut menekannya"
+   },
+   {
+    "key": "B",
+    "text": "Berbicara langsung dengan rekan itu untuk memahami kendalanya, menawarkan bantuan, menyepakati jadwal baru, dan melapor ke ketua tim bila tetap terlambat"
+   },
+   {
+    "key": "C",
+    "text": "Mengerjakan bagian rekan itu sendirian tanpa memberi tahu siapa pun"
+   },
+   {
+    "key": "D",
+    "text": "Melaporkan ke atasan hari itu juga tanpa berbicara dengan rekan tersebut"
+   },
+   {
+    "key": "E",
+    "text": "Mengingatkan lewat pesan singkat dan meminta rekan itu menyerahkan secepatnya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Nilai tertinggi untuk komunikasi langsung dan penyelesaian bersama.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menggunjing dan merusak kerja sama. |\n| B | 5 | Mencari akar masalah, membantu, menyepakati, lalu eskalasi bertahap. |\n| C | 3 | Tugas selesai, tetapi masalah tersembunyi dan bisa terulang. |\n| D | 2 | Melompati komunikasi langsung. |\n| E | 4 | Mengingatkan, tetapi tanpa memahami kendala. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-002",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dua rekan di tim Anda berselisih paham dan tidak saling menyapa sehingga koordinasi pekerjaan terganggu. Anda diminta ketua tim membantu. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membagi pekerjaan agar keduanya tidak perlu berinteraksi"
+   },
+   {
+    "key": "B",
+    "text": "Berbicara dengan masing-masing untuk mendengar sudut pandangnya, lalu mempertemukan keduanya dengan fokus pada tujuan pekerjaan dan kesepakatan cara berkoordinasi"
+   },
+   {
+    "key": "C",
+    "text": "Melaporkan keduanya ke atasan agar diberi peringatan"
+   },
+   {
+    "key": "D",
+    "text": "Memihak salah satu yang dianggap lebih benar dan mendukungnya di depan tim"
+   },
+   {
+    "key": "E",
+    "text": "Menyarankan keduanya berdamai demi kebaikan tim"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Mediasi yang adil mengutamakan tujuan bersama.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Menghindari konflik tanpa menyelesaikannya. |\n| B | 5 | Mendengarkan semua pihak dan mencari solusi bersama. |\n| C | 2 | Mengeskalasi tanpa upaya penyelesaian. |\n| D | 1 | Memperuncing konflik. |\n| E | 4 | Niat baik, tetapi dangkal. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-003",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda membutuhkan data dari unit lain untuk menyelesaikan laporan, tetapi permintaan Anda belum direspons selama beberapa hari. Tenggat tinggal dua hari. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengeluhkan lambatnya unit itu kepada rekan-rekan dan atasan Anda"
+   },
+   {
+    "key": "B",
+    "text": "Menunggu sampai ada respons sambil menyiapkan bagian laporan lain"
+   },
+   {
+    "key": "C",
+    "text": "Mengirim pengingat tertulis yang sopan dan menembuskannya kepada atasan unit tersebut"
+   },
+   {
+    "key": "D",
+    "text": "Menghubungi langsung petugas unit tersebut untuk menjelaskan urgensi dan format data yang dibutuhkan, menawarkan kemudahan, lalu menembuskan permintaan ke atasan kedua unit bila belum ada respons"
+   },
+   {
+    "key": "E",
+    "text": "Menyusun laporan memakai data lama tanpa memberi tahu pihak mana pun"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Kerja sama lintas unit butuh komunikasi proaktif dan eskalasi yang wajar.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menyalahkan tanpa upaya komunikasi. |\n| B | 3 | Pasif. |\n| C | 4 | Sopan dan resmi, tetapi kurang personal. |\n| D | 5 | Komunikasi langsung, memudahkan pihak lain, dan eskalasi tepat waktu. |\n| E | 2 | Mengambil risiko kualitas tanpa transparansi. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-004",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Mitra eksternal pengadaan memajukan jadwal serah terima barang secara sepihak sehingga tim Anda belum siap. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meminta atasan menghubungi mitra dan menunggu hasilnya"
+   },
+   {
+    "key": "B",
+    "text": "Membiarkan mitra menyerahkan barang tanpa pemeriksaan agar jadwal terkejar"
+   },
+   {
+    "key": "C",
+    "text": "Menolak jadwal baru dan berpegang pada jadwal awal tanpa diskusi"
+   },
+   {
+    "key": "D",
+    "text": "Menerima jadwal baru dan meminta tim bekerja lembur agar siap"
+   },
+   {
+    "key": "E",
+    "text": "Menghubungi mitra untuk memahami alasannya, menegosiasikan jadwal yang realistis dengan mempertimbangkan kesiapan kedua pihak, dan mengonfirmasinya secara tertulis"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 4,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Negosiasi yang terbuka menjaga hubungan dan kualitas.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Melepas tanggung jawab komunikasi. |\n| B | 1 | Mengorbankan kendali mutu. |\n| C | 3 | Tegas, tetapi tidak membuka dialog. |\n| D | 4 | Menjaga hubungan, tetapi membebani tim. |\n| E | 5 | Negosiasi terbuka dan dokumentasi tertulis. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-005",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pada proyek lintas instansi, peran masing-masing pihak belum jelas sehingga pekerjaan saling menunggu. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menanyakan kepada atasan siapa yang seharusnya mengerjakan tiap bagian"
+   },
+   {
+    "key": "B",
+    "text": "Menunggu pihak lain mengambil inisiatif lebih dulu"
+   },
+   {
+    "key": "C",
+    "text": "Mengusulkan rapat singkat untuk memetakan peran, tanggung jawab, dan tenggat setiap pihak, lalu mendokumentasikan hasilnya dan membagikannya"
+   },
+   {
+    "key": "D",
+    "text": "Mengerjakan bagian yang tampaknya belum dipegang siapa pun"
+   },
+   {
+    "key": "E",
+    "text": "Menyalahkan pihak lain karena tidak jelas membagi tugas"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Kerja sama lintas instansi butuh kejelasan peran yang disepakati.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Mencari kejelasan, tetapi mengandalkan atasan. |\n| B | 2 | Pasif. |\n| C | 5 | Inisiatif menyusun kejelasan peran bersama. |\n| D | 3 | Membantu, tetapi berisiko tumpang tindih. |\n| E | 1 | Menyalahkan tanpa solusi. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-006",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan baru kesulitan beradaptasi di unit Anda dan sering terlihat bingung. Atasan meminta Anda membimbingnya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengenalkannya kepada tim, menjelaskan alur kerja dan tempat mencari informasi, memberi tugas bertahap dengan umpan balik, serta menjadi tempat bertanya"
+   },
+   {
+    "key": "B",
+    "text": "Memberikan dokumen panduan untuk dipelajari sendiri"
+   },
+   {
+    "key": "C",
+    "text": "Membiarkannya belajar sendiri agar cepat mandiri"
+   },
+   {
+    "key": "D",
+    "text": "Menyuruhnya bertanya langsung kepada atasan"
+   },
+   {
+    "key": "E",
+    "text": "Menjelaskan alur kerja utama lalu mempersilakannya bertanya bila perlu"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Membimbing berarti hadir dan memberi arahan bertahap.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Membimbing terstruktur dan suportif. |\n| B | 3 | Membantu minimal. |\n| C | 1 | Mengabaikan permintaan atasan. |\n| D | 2 | Mengalihkan tugas membimbing. |\n| E | 4 | Membantu, tetapi pasif. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-007",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Informasi penting tentang perubahan prosedur baru hanya diketahui sebagian anggota tim, sehingga beberapa rekan bekerja dengan cara lama. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan perubahan itu kepada seluruh anggota tim, menyiapkan ringkasan tertulis, dan mengusulkan kanal informasi rutin agar tidak terulang"
+   },
+   {
+    "key": "B",
+    "text": "Menunggu atasan mengumumkannya secara resmi"
+   },
+   {
+    "key": "C",
+    "text": "Membiarkan karena itu urusan masing-masing mencari tahu"
+   },
+   {
+    "key": "D",
+    "text": "Menyampaikan perubahan itu langsung kepada rekan-rekan yang belum tahu"
+   },
+   {
+    "key": "E",
+    "text": "Memberi tahu hanya rekan dekat agar tidak ribut"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 2,
+   "D": 4,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Informasi dibagikan merata dan sistemnya diperbaiki.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Berbagi informasi dan memperbaiki sistem komunikasi. |\n| B | 3 | Pasif. |\n| C | 2 | Tidak peduli pada kerja sama. |\n| D | 4 | Menolong, tetapi belum mencegah pengulangan. |\n| E | 1 | Membuat kesenjangan informasi. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-008",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan memberi tugas kepada Anda yang ternyata tumpang tindih dengan pekerjaan unit lain. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyerahkan tugas itu kepada unit lain karena dianggap bukan bagiannya"
+   },
+   {
+    "key": "B",
+    "text": "Mengerjakan sebisanya karena toh sudah ada pihak lain yang mengerjakan"
+   },
+   {
+    "key": "C",
+    "text": "Menghubungi pihak unit lain untuk memetakan cakupan masing-masing, melaporkan temuan itu kepada atasan, dan mengusulkan pembagian pekerjaan agar tidak ganda"
+   },
+   {
+    "key": "D",
+    "text": "Tetap mengerjakan tugas sesuai instruksi tanpa membahasnya"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan kepada atasan bahwa tugasnya tumpang tindih lalu menunggu arahan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Pekerjaan tumpang tindih perlu dikoordinasikan, bukan diabaikan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Melempar tugas. |\n| B | 1 | Mengabaikan kualitas dan kerja sama. |\n| C | 5 | Memastikan efisiensi dan koordinasi. |\n| D | 3 | Patuh, tetapi berpotensi menimbulkan pemborosan. |\n| E | 4 | Melapor, tetapi tidak berinisiatif. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-009",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam rapat, ide Anda ditolak oleh rekan senior dengan nada merendahkan. Setelah rapat Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membalas dengan menolak pendapat rekan itu pada rapat berikutnya"
+   },
+   {
+    "key": "B",
+    "text": "Menemui rekan itu secara pribadi, menanyakan alasan penolakannya, meminta masukan agar ide bisa diperbaiki, dan menjaga hubungan baik"
+   },
+   {
+    "key": "C",
+    "text": "Menceritakan kejadian itu kepada rekan lain agar mereka berpihak"
+   },
+   {
+    "key": "D",
+    "text": "Menyimpan ide itu dan tidak mengusulkan lagi di forum"
+   },
+   {
+    "key": "E",
+    "text": "Meminta pendapat atasan apakah idenya layak dilanjutkan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Sikap dewasa: tanya alasan, perbaiki ide, jaga hubungan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Membalas dendam. |\n| B | 5 | Dialog langsung yang dewasa dan konstruktif. |\n| C | 2 | Menarik dukungan tanpa menyelesaikan masalah. |\n| D | 3 | Menghindari konflik. |\n| E | 4 | Mencari masukan, tetapi tidak menyelesaikan hubungan. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-010",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Instansi Anda bermitra dengan komunitas lokal untuk sebuah program, tetapi komunikasi dengan komunitas itu sering terputus karena perbedaan kebiasaan kerja. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengurangi pelibatan komunitas karena dianggap menyulitkan"
+   },
+   {
+    "key": "B",
+    "text": "Menunggu komunitas menghubungi lebih dulu"
+   },
+   {
+    "key": "C",
+    "text": "Menugaskan satu rekan sebagai penghubung tetap dengan komunitas"
+   },
+   {
+    "key": "D",
+    "text": "Menjadwalkan pertemuan rutin, menyepakati kanal dan jadwal komunikasi, memahami cara kerja komunitas, dan merangkum kesepakatan tertulis bersama"
+   },
+   {
+    "key": "E",
+    "text": "Mengirim laporan perkembangan program secara berkala tanpa meminta tanggapan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Kemitraan eksternal dibangun dengan komunikasi dua arah yang teratur.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Merusak kemitraan. |\n| B | 2 | Pasif. |\n| C | 4 | Struktur baik, tetapi belum menyentuh perbedaan kebiasaan. |\n| D | 5 | Membangun relasi dengan kesepakatan yang jelas. |\n| E | 3 | Informasi searah. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-011",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan memuji Anda secara khusus atas keberhasilan sebuah proyek, padahal hasilnya merupakan kerja seluruh tim. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menerima pujian itu dan mengajak tim merayakan bersama setelahnya"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan kepada rekan secara pribadi bahwa Anda tidak enak hati"
+   },
+   {
+    "key": "C",
+    "text": "Menerima pujian itu sepenuhnya sebagai hasil kerja Anda"
+   },
+   {
+    "key": "D",
+    "text": "Mengucapkan terima kasih, lalu menyampaikan bahwa keberhasilan itu hasil kerja tim dan menyebut kontribusi anggota satu per satu"
+   },
+   {
+    "key": "E",
+    "text": "Menerima pujian dengan diam"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 2,
+   "C": 1,
+   "D": 5,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Kolaborasi berarti membagikan penghargaan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Baik, tetapi tidak meluruskan penghargaan. |\n| B | 2 | Tidak menyelesaikan masalah di depan atasan. |\n| C | 1 | Mengklaim hasil kerja orang lain. |\n| D | 5 | Rendah hati dan mengakui kontribusi tim. |\n| E | 3 | Netral tetapi tidak adil bagi tim. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-012",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Rapat lintas unit berlarut-larut karena tiap unit mempertahankan prioritasnya masing-masing. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mendukung prioritas unit Anda dengan data yang kuat"
+   },
+   {
+    "key": "B",
+    "text": "Meminta rapat dihentikan dan dilanjutkan lain waktu"
+   },
+   {
+    "key": "C",
+    "text": "Mengusulkan agar rapat berfokus pada tujuan bersama, mengurutkan prioritas berdasarkan dampak dan tenggat, dan menyepakati langkah berikutnya secara tertulis"
+   },
+   {
+    "key": "D",
+    "text": "Meninggalkan rapat karena merasa tidak ada gunanya"
+   },
+   {
+    "key": "E",
+    "text": "Diam saja menunggu hasil perdebatan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Perbedaan prioritas diselesaikan dengan tujuan bersama dan kriteria objektif.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Argumentatif, tetapi kurang kolaboratif. |\n| B | 3 | Menunda tanpa solusi. |\n| C | 5 | Memfasilitasi kesepakatan berbasis tujuan bersama. |\n| D | 1 | Menghindari tanggung jawab. |\n| E | 2 | Pasif. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-013",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan dari unit lain meminta bantuan Anda di luar jam kerja, sementara Anda sedang kewalahan menyelesaikan tugas sendiri. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Berjanji membantu, lalu tidak menepatinya"
+   },
+   {
+    "key": "B",
+    "text": "Menolak dengan alasan sedang sibuk tanpa penawaran lain"
+   },
+   {
+    "key": "C",
+    "text": "Membantu sebisanya meski tugas sendiri menjadi terlambat"
+   },
+   {
+    "key": "D",
+    "text": "Mengabaikan pesan tersebut"
+   },
+   {
+    "key": "E",
+    "text": "Menjelaskan kondisi Anda dengan jujur, menawarkan waktu bantuan yang realistis atau mengarahkan ke rekan lain yang bisa membantu, dan menepatinya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Bantuan yang realistis dan ditepati menjaga kepercayaan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tidak dapat dipercaya. |\n| B | 3 | Jujur, tetapi kurang membantu. |\n| C | 4 | Murah hati, tetapi mengorbankan tugas sendiri. |\n| D | 1 | Mengabaikan permintaan rekan. |\n| E | 5 | Jujur, realistis, dan tetap membantu. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-014",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda menemukan cara kerja yang lebih efisien untuk menyusun laporan rutin. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyimpan caranya agar tetap unggul dibanding rekan"
+   },
+   {
+    "key": "B",
+    "text": "Memakai cara itu sendiri untuk menyelesaikan pekerjaan lebih cepat"
+   },
+   {
+    "key": "C",
+    "text": "Membagikan caranya kepada rekan yang bertanya"
+   },
+   {
+    "key": "D",
+    "text": "Menolak berbagi karena dianggap sebagai hasil jerih payah pribadi"
+   },
+   {
+    "key": "E",
+    "text": "Mendokumentasikan langkah-langkahnya, mengujinya bersama tim, dan mengusulkannya kepada atasan agar dapat menjadi praktik bersama"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Praktik baik dibagikan dan diusulkan menjadi standar tim.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tidak kolaboratif. |\n| B | 3 | Menguntungkan diri sendiri. |\n| C | 4 | Berbagi secara pasif. |\n| D | 1 | Menghambat kerja sama. |\n| E | 5 | Berbagi pengetahuan dan memperbaiki kerja tim. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-jejaring-015",
+  "subtest": "TKP",
+  "kategori": "Jejaring kerja",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam kolaborasi dengan lembaga lain, data yang Anda terima tidak sinkron dengan data milik unit Anda. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menghubungi pihak lembaga untuk menelusuri sumber perbedaan, menyepakati sumber data yang sah, dan mendokumentasikan hasil rekonsiliasinya"
+   },
+   {
+    "key": "B",
+    "text": "Menyembunyikan perbedaan itu agar tidak memicu perdebatan"
+   },
+   {
+    "key": "C",
+    "text": "Memakai data milik unit Anda dan memberi tahu lembaga lain tentang pilihan itu"
+   },
+   {
+    "key": "D",
+    "text": "Meminta lembaga lain memperbaiki datanya"
+   },
+   {
+    "key": "E",
+    "text": "Menggabungkan kedua data tanpa verifikasi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Perbedaan data diselesaikan lewat rekonsiliasi bersama.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Menelusuri akar perbedaan dan menyepakati rujukan bersama. |\n| B | 1 | Tidak transparan. |\n| C | 4 | Transparan, tetapi tanpa rekonsiliasi. |\n| D | 3 | Menyerahkan tanggung jawab. |\n| E | 2 | Berisiko merusak kualitas data. |\n\n> **Trik cepat:** Pola jawaban terbaik: komunikasi langsung dan terbuka, menawarkan bantuan, menyepakati langkah bersama, lalu baru eskalasi bila diperlukan."
+ },
+ {
+  "id": "tkp-sosbud-001",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tim Anda hendak mengadakan makan siang bersama pada hari ketika beberapa rekan sedang berpuasa. Anda sebagai penanggung jawab acara ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyindir rekan yang berpuasa agar tidak mengganggu kebersamaan"
+   },
+   {
+    "key": "B",
+    "text": "Berdiskusi dengan seluruh anggota untuk memilih waktu dan format yang memungkinkan semua ikut, misalnya berbuka bersama atau acara setelah jam kerja"
+   },
+   {
+    "key": "C",
+    "text": "Tetap mengadakannya dan meminta yang berpuasa memaklumi"
+   },
+   {
+    "key": "D",
+    "text": "Membatalkan acara agar tidak ada yang merasa terganggu"
+   },
+   {
+    "key": "E",
+    "text": "Menjadwalkan makan siang seperti biasa dan menyilakan yang berpuasa ikut duduk saja"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Inklusif berarti mencari format yang bisa diikuti semua orang.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Merendahkan keyakinan rekan. |\n| B | 5 | Melibatkan semua dan mencari solusi inklusif. |\n| C | 2 | Menuntut pemakluman sepihak. |\n| D | 3 | Menghindari masalah tanpa mencari solusi. |\n| E | 4 | Tidak melarang, tetapi kurang peka. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-002",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan baru dari daerah lain berlogat berbeda ditertawakan beberapa rekan saat presentasi. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Ikut tertawa agar tidak dikucilkan"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan kepada atasan bahwa ada perilaku yang kurang pantas di tim"
+   },
+   {
+    "key": "C",
+    "text": "Mengatakan kepada rekan baru bahwa ia sebaiknya menyesuaikan logatnya"
+   },
+   {
+    "key": "D",
+    "text": "Menegur dengan santun bahwa logat adalah bagian dari identitas, lalu mendekati rekan baru itu dan memberi dukungan agar ia nyaman"
+   },
+   {
+    "key": "E",
+    "text": "Tidak ikut tertawa dan diam saja"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 4,
+   "C": 2,
+   "D": 5,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Menghargai perbedaan berarti bertindak, bukan hanya diam.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Ikut merendahkan. |\n| B | 4 | Melapor, tetapi tidak langsung menolong. |\n| C | 2 | Menyalahkan korban. |\n| D | 5 | Meluruskan perilaku dan mendukung korban. |\n| E | 3 | Tidak ikut menyakiti, tetapi tidak menolong. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-003",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda dimutasi ke daerah yang adat dan kebiasaannya berbeda dari daerah asal Anda. Pada minggu pertama Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengharapkan lingkungan baru yang menyesuaikan diri dengan kebiasaan Anda"
+   },
+   {
+    "key": "B",
+    "text": "Mempelajari adat dan kebiasaan setempat dengan bertanya kepada rekan dan warga, menyesuaikan sikap yang wajar, serta tetap menjalankan tugas sesuai aturan"
+   },
+   {
+    "key": "C",
+    "text": "Berinteraksi hanya dengan rekan yang berasal dari daerah yang sama"
+   },
+   {
+    "key": "D",
+    "text": "Mengkritik adat setempat di depan rekan sebagai kuno"
+   },
+   {
+    "key": "E",
+    "text": "Mengamati kebiasaan sekitar dan mengikuti seperlunya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 5,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Adaptasi budaya dimulai dari belajar dan menghormati.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tidak mau beradaptasi. |\n| B | 5 | Beradaptasi dengan hormat tanpa melanggar aturan. |\n| C | 3 | Nyaman, tetapi menutup diri. |\n| D | 1 | Merendahkan budaya setempat. |\n| E | 4 | Menyesuaikan diri, tetapi pasif. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-004",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Warga masyarakat adat meminta agar layanan di kantor Anda disesuaikan dengan hari upacara adat desa mereka. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan kepada atasan agar diputuskan oleh pimpinan"
+   },
+   {
+    "key": "B",
+    "text": "Menjelaskan bahwa jadwal tidak bisa diubah karena aturan berlaku sama untuk semua"
+   },
+   {
+    "key": "C",
+    "text": "Menyetujui permintaan warga saat itu juga tanpa koordinasi"
+   },
+   {
+    "key": "D",
+    "text": "Mencatat permintaan, memeriksa kewenangan dan aturan layanan, lalu mengusulkan kepada atasan penyesuaian jadwal atau alternatif layanan tanpa mengabaikan aturan"
+   },
+   {
+    "key": "E",
+    "text": "Menganggap permintaan itu mengada-ada dan menolak"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 5,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Budaya lokal dihormati melalui jalur dan aturan yang berlaku.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Melapor, tetapi pasif. |\n| B | 3 | Taat aturan, tetapi tidak mencari solusi. |\n| C | 2 | Mengabaikan kewenangan dan aturan. |\n| D | 5 | Menghormati adat dan tetap taat aturan. |\n| E | 1 | Meremehkan adat. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-005",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam rapat santai, seorang rekan melontarkan lelucon yang menyindir suku tertentu, dan beberapa orang tertawa. Salah satu rekan satu suku itu tampak tersinggung. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menegur rekan itu setelah rapat secara pribadi"
+   },
+   {
+    "key": "B",
+    "text": "Mengalihkan topik pembicaraan tanpa mengomentari lelucon itu"
+   },
+   {
+    "key": "C",
+    "text": "Menganggapnya biasa karena hanya candaan"
+   },
+   {
+    "key": "D",
+    "text": "Menambah lelucon serupa agar suasana tetap cair"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan dengan tenang bahwa lelucon seperti itu bisa menyakiti dan sebaiknya dihindari, lalu menemui rekan yang tersinggung untuk memastikan ia baik-baik saja"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Humor yang merendahkan kelompok tertentu perlu diluruskan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Menegur, tetapi tidak menolong korban. |\n| B | 3 | Menghentikan situasi, tetapi tidak meluruskan. |\n| C | 2 | Menormalkan stereotip. |\n| D | 1 | Memperkuat perendahan. |\n| E | 5 | Menegur santun dan memulihkan rasa hormat. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-006",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan penyandang disabilitas netra bergabung di unit Anda, tetapi dokumen kerja unit belum dapat diakses olehnya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menanyakan kebutuhan aksesnya, mengusulkan penyediaan dokumen yang dapat dibaca perangkat bantu, dan membantu selama masa penyesuaian"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan kepada atasan agar menyediakan pendamping"
+   },
+   {
+    "key": "C",
+    "text": "Membacakan dokumen untuk rekan itu bila ia meminta"
+   },
+   {
+    "key": "D",
+    "text": "Berpendapat bahwa penempatannya kurang tepat"
+   },
+   {
+    "key": "E",
+    "text": "Membiarkan rekan itu mencari cara sendiri agar mandiri"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Kerja inklusif menyediakan akses, bukan menyalahkan kondisi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Memenuhi kebutuhan akses dan membantu. |\n| B | 3 | Melapor, tetapi tidak membantu. |\n| C | 4 | Membantu, tetapi hanya reaktif. |\n| D | 1 | Diskriminatif. |\n| E | 2 | Tidak menyediakan dukungan. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-007",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Di grup pesan kantor muncul perdebatan keras tentang pilihan politik yang mulai menyindir pribadi. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengunggah pendapat sendiri agar perdebatan seimbang"
+   },
+   {
+    "key": "B",
+    "text": "Keluar dari grup agar tidak terseret"
+   },
+   {
+    "key": "C",
+    "text": "Meminta admin grup membatasi topik pembicaraan"
+   },
+   {
+    "key": "D",
+    "text": "Membalas dengan sindiran kepada kelompok yang berseberangan"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak anggota grup mengingat bahwa grup dibuat untuk koordinasi kerja, menyarankan perbedaan pandangan dibahas di luar grup dengan saling menghormati, dan tidak ikut berdebat"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Perbedaan pilihan politik tidak boleh merusak hubungan kerja.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menambah ketegangan. |\n| B | 3 | Menghindar. |\n| C | 4 | Menyerahkan penyelesaian pada admin. |\n| D | 1 | Memperuncing konflik. |\n| E | 5 | Meredakan dan mengembalikan fungsi grup. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-008",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam sebuah rapat resmi lintas agama di kantor, seorang rekan mengusulkan doa pembuka hanya menurut keyakinan mayoritas. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengusulkan doa dilakukan menurut keyakinan masing-masing secara hening atau bergiliran sesuai kesepakatan, agar semua merasa dihormati"
+   },
+   {
+    "key": "B",
+    "text": "Menolak usulan dengan keras di depan peserta rapat"
+   },
+   {
+    "key": "C",
+    "text": "Meminta rekan yang berbeda keyakinan menunggu di luar saat doa"
+   },
+   {
+    "key": "D",
+    "text": "Mengikuti usulan karena mayoritas hadirin berkeyakinan sama"
+   },
+   {
+    "key": "E",
+    "text": "Menyarankan rapat dimulai langsung tanpa doa agar tidak menimbulkan masalah"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Ruang bersama harus nyaman bagi seluruh keyakinan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Inklusif dan menghormati semua keyakinan. |\n| B | 1 | Tidak santun dan memicu konflik. |\n| C | 2 | Mengucilkan. |\n| D | 3 | Mengabaikan minoritas. |\n| E | 4 | Netral, tetapi mengurangi hak yang ingin berdoa. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-009",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Perbedaan cara kerja antara pegawai senior dan junior di unit Anda menimbulkan ketegangan karena masing-masing merasa caranya lebih baik. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mendukung cara pegawai senior karena lebih berpengalaman"
+   },
+   {
+    "key": "B",
+    "text": "Membiarkan masing-masing bekerja dengan caranya sendiri"
+   },
+   {
+    "key": "C",
+    "text": "Meminta atasan menetapkan satu cara kerja untuk semua"
+   },
+   {
+    "key": "D",
+    "text": "Mengajak keduanya berbagi alasan dan keunggulan cara masing-masing, lalu bersama menyusun praktik kerja yang menggabungkan yang terbaik"
+   },
+   {
+    "key": "E",
+    "text": "Mendukung pegawai junior karena dianggap lebih modern"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Perbedaan generasi dikelola dengan saling belajar.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Berpihak berdasarkan senioritas. |\n| B | 3 | Menghindari konflik tanpa penyelesaian. |\n| C | 4 | Menyederhanakan, tetapi tanpa dialog. |\n| D | 5 | Menghargai pengalaman dan gagasan baru. |\n| E | 1 | Berpihak berdasarkan usia. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-010",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Di lingkungan tempat tinggal Anda, kelompok warga yang berbeda keyakinan hendak membangun tempat ibadah dan sebagian tetangga menolak. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengajak pengurus lingkungan memfasilitasi dialog antarwarga, menjelaskan ketentuan perizinan yang berlaku, dan menjamin hak semua pihak dihormati"
+   },
+   {
+    "key": "B",
+    "text": "Mendukung penolakan karena mayoritas tetangga menolak"
+   },
+   {
+    "key": "C",
+    "text": "Tidak terlibat karena urusan itu bukan tugas Anda"
+   },
+   {
+    "key": "D",
+    "text": "Menyarankan kedua pihak menyelesaikannya sendiri melalui pengurus lingkungan"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak warga menghalangi pembangunan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 4,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Hak beribadah dijamin, dan penyelesaian ditempuh melalui dialog dan aturan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Memfasilitasi dialog sesuai aturan dan hak. |\n| B | 2 | Mengabaikan hak minoritas. |\n| C | 3 | Menghindar. |\n| D | 4 | Menyerahkan tanpa terlibat. |\n| E | 1 | Menyulut konflik. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-011",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang tamu dari budaya berbeda menolak berjabat tangan dengan Anda karena keyakinannya, padahal Anda biasa berjabat tangan saat menyambut tamu. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengomentari kebiasaan tamu itu di depan hadirin"
+   },
+   {
+    "key": "B",
+    "text": "Menerima penolakan itu dengan menjelaskan kepada rekan di belakang layar"
+   },
+   {
+    "key": "C",
+    "text": "Menyapa dengan hormat dengan salam yang sesuai, tersenyum, dan melanjutkan acara tanpa membuat tamu merasa canggung"
+   },
+   {
+    "key": "D",
+    "text": "Merasa tersinggung lalu mengurangi keramahan"
+   },
+   {
+    "key": "E",
+    "text": "Tetap mengulurkan tangan agar tamu terbiasa"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 4,
+   "C": 5,
+   "D": 2,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Etika menyambut tamu mengikuti kenyamanan tamu.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Mempermalukan tamu. |\n| B | 4 | Menghormati, tetapi tidak langsung menyesuaikan. |\n| C | 5 | Menghargai kebiasaan tamu dengan santun. |\n| D | 2 | Salah menafsirkan dan merusak suasana. |\n| E | 3 | Memaksakan kebiasaan sendiri. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-012",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan perempuan di unit Anda selalu diberi tugas administratif dan tidak pernah dilibatkan pada tugas lapangan, padahal ia berkompeten dan berminat. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengajak rekan itu bergabung bila ada tugas lapangan tambahan"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan kepada atasan, dengan contoh konkret, kompetensi rekan itu dan mengusulkan pelibatannya, serta mendukungnya bila ditugaskan"
+   },
+   {
+    "key": "C",
+    "text": "Menyarankan rekan itu mengajukan sendiri minatnya kepada atasan"
+   },
+   {
+    "key": "D",
+    "text": "Menganggap pembagian tugas itu sudah wajar"
+   },
+   {
+    "key": "E",
+    "text": "Berpendapat bahwa tugas lapangan memang tidak cocok untuk perempuan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Pembagian tugas didasarkan pada kompetensi, bukan stereotip.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Membantu sesekali tanpa mengubah pola. |\n| B | 5 | Mendorong kesempatan yang adil berdasarkan kompetensi. |\n| C | 4 | Mendorong, tetapi tidak mendukung langsung. |\n| D | 2 | Menormalkan ketidakadilan. |\n| E | 1 | Bias gender. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-013",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah keluarga pendatang di lingkungan Anda tampak kesulitan bergaul dan jarang berinteraksi dengan warga. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan kepada pengurus lingkungan agar menyambut mereka"
+   },
+   {
+    "key": "B",
+    "text": "Menyapa bila bertemu di jalan"
+   },
+   {
+    "key": "C",
+    "text": "Menyapa mereka, mengenalkan lingkungan dan kegiatan warga, serta mengajak mereka bergabung dengan menghormati kebiasaan mereka"
+   },
+   {
+    "key": "D",
+    "text": "Menjauh karena khawatir mereka membawa kebiasaan yang berbeda"
+   },
+   {
+    "key": "E",
+    "text": "Menunggu mereka sendiri yang memperkenalkan diri"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Keramahan aktif membantu pendatang diterima.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Peduli, tetapi tidak terlibat langsung. |\n| B | 3 | Ramah, tetapi pasif. |\n| C | 5 | Membangun keterhubungan dengan hormat. |\n| D | 1 | Prasangka terhadap pendatang. |\n| E | 2 | Menunggu tanpa inisiatif. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-014",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kantor Anda mengadakan hari berbusana adat nusantara. Seorang rekan mengaku tidak memiliki pakaian adat dan merasa canggung. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyindir bahwa ia kurang menghargai budaya"
+   },
+   {
+    "key": "B",
+    "text": "Menyarankan rekan itu tidak usah ikut agar tidak merasa canggung"
+   },
+   {
+    "key": "C",
+    "text": "Menyarankan rekan itu memakai pakaian daerah apa pun yang ia punya"
+   },
+   {
+    "key": "D",
+    "text": "Menyampaikan kepada panitia agar acara tidak mengharuskan pakaian adat"
+   },
+   {
+    "key": "E",
+    "text": "Menawarkan meminjamkan atau membantu mencarikan pakaian, mengajak rekan lain memberi ide yang terjangkau, dan menekankan bahwa keikutsertaan lebih penting daripada kemewahan busana"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 3,
+   "C": 4,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Kegiatan budaya seharusnya mempersatukan, bukan membebani.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Mempermalukan rekan. |\n| B | 3 | Menghindarkan masalah, tetapi mengucilkan. |\n| C | 4 | Memberi solusi sederhana. |\n| D | 2 | Mengubah acara tanpa menanyakan rekan. |\n| E | 5 | Membantu dan menjaga martabat rekan. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-sosbud-015",
+  "subtest": "TKP",
+  "kategori": "Sosial budaya",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Setelah muncul berita kerusuhan antarkelompok, seorang teman Anda mengirim pesan berisi ujaran kebencian terhadap kelompok tertentu. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Tidak meneruskan pesan itu dan menghapusnya"
+   },
+   {
+    "key": "B",
+    "text": "Meneruskan pesan itu agar orang lain waspada"
+   },
+   {
+    "key": "C",
+    "text": "Menanggapi dengan tenang bahwa kerusuhan tidak mewakili seluruh kelompok, mengingatkan bahaya menyebarkan kebencian, dan tidak meneruskan pesan itu"
+   },
+   {
+    "key": "D",
+    "text": "Meneruskannya ke grup lain dengan komentar tidak setuju"
+   },
+   {
+    "key": "E",
+    "text": "Membalas pesan itu dengan emoji tanpa komentar"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 5,
+   "D": 2,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Kebencian dihentikan, bukan diteruskan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Tidak ikut menyebarkan, tetapi tidak meluruskan. |\n| B | 1 | Ikut menyebarkan kebencian. |\n| C | 5 | Meluruskan dan memutus rantai ujaran kebencian. |\n| D | 2 | Tetap menyebarkan kontennya. |\n| E | 3 | Tidak menolak dan tidak menyetujui. |\n\n> **Trik cepat:** Pola jawaban terbaik: menghormati perbedaan secara aktif, memastikan semua pihak merasa diterima, dan meluruskan perilaku yang merendahkan dengan cara yang santun."
+ },
+ {
+  "id": "tkp-tik-001",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan meminta draf laporan evaluasi program secepatnya. Anda ingin memanfaatkan layanan kecerdasan buatan generatif publik dan memiliki data internal yang belum dipublikasikan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyusun kerangka sendiri, memakai kecerdasan buatan hanya untuk merapikan bahasa pada bagian yang tidak memuat data internal"
+   },
+   {
+    "key": "B",
+    "text": "Menyusun draf sepenuhnya secara manual tanpa memakai alat apa pun karena khawatir risikonya"
+   },
+   {
+    "key": "C",
+    "text": "Memakai layanan resmi yang disetujui instansi atau hanya memasukkan data yang sudah dianonimkan dan tidak sensitif, lalu memeriksa serta menyunting hasilnya sebelum diserahkan"
+   },
+   {
+    "key": "D",
+    "text": "Menyerahkan hasil kecerdasan buatan tanpa memeriksanya agar cepat selesai"
+   },
+   {
+    "key": "E",
+    "text": "Menyalin seluruh data internal ke layanan publik agar hasilnya lebih akurat"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 5,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Teknologi dimanfaatkan dengan menjaga data dan memeriksa hasil.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Aman, tetapi manfaat teknologi belum optimal. |\n| B | 3 | Aman, tetapi tidak beradaptasi. |\n| C | 5 | Memanfaatkan teknologi dengan melindungi data dan memverifikasi hasil. |\n| D | 1 | Tidak bertanggung jawab atas akurasi. |\n| E | 2 | Berisiko membocorkan data. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-002",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda menerima surel yang tampak berasal dari bagian teknologi informasi, meminta Anda segera mengklik tautan dan memasukkan kata sandi untuk verifikasi akun. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengklik tautan untuk melihat isinya tanpa memasukkan kata sandi"
+   },
+   {
+    "key": "B",
+    "text": "Tidak mengklik tautan dan menghapus surel itu"
+   },
+   {
+    "key": "C",
+    "text": "Tidak mengklik tautan, memeriksa alamat pengirim, melaporkan surel itu ke tim keamanan informasi, dan mengingatkan rekan agar waspada"
+   },
+   {
+    "key": "D",
+    "text": "Menanyakan kepada rekan apakah mereka juga menerimanya"
+   },
+   {
+    "key": "E",
+    "text": "Memasukkan kata sandi agar akun tidak diblokir"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Surel mencurigakan: jangan klik, laporkan, dan ingatkan rekan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tetap berisiko terpapar tautan berbahaya. |\n| B | 4 | Aman, tetapi tidak melapor. |\n| C | 5 | Mengenali pencurian data, melapor, dan mengedukasi. |\n| D | 3 | Mencari informasi, tetapi menunda tindakan. |\n| E | 1 | Memberikan kredensial kepada penipu. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-003",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Instansi Anda mengganti sistem arsip manual dengan aplikasi baru, dan seorang rekan senior menolak memakainya karena sudah nyaman dengan cara lama. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyarankan rekan itu mengikuti pelatihan yang disediakan"
+   },
+   {
+    "key": "B",
+    "text": "Membiarkan rekan itu bekerja dengan cara lama selama hasilnya sama"
+   },
+   {
+    "key": "C",
+    "text": "Mengeluhkan sikap rekan itu kepada atasan di depan tim"
+   },
+   {
+    "key": "D",
+    "text": "Mendampingi rekan itu mencoba fitur dasar aplikasi, menunjukkan manfaat nyata untuk pekerjaannya, dan mengumpulkan kendala untuk diteruskan ke pengembang"
+   },
+   {
+    "key": "E",
+    "text": "Mengerjakan bagian rekan itu di aplikasi agar proses tetap berjalan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 3,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Adaptasi teknologi dibantu dengan pendampingan, bukan paksaan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Mengarahkan, tetapi kurang membantu. |\n| B | 3 | Menghindari perselisihan. |\n| C | 1 | Mempermalukan rekan. |\n| D | 5 | Membantu adaptasi dan memperbaiki sistem. |\n| E | 2 | Menghambat adaptasinya. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-004",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda perlu membagikan dokumen kerja yang berisi data pribadi warga kepada rekan di unit lain secepatnya. Cara yang paling tepat adalah ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengirimnya lewat aplikasi pesan pribadi karena tercepat"
+   },
+   {
+    "key": "B",
+    "text": "Membagikannya di grup pesan kantor agar semua dapat mengakses"
+   },
+   {
+    "key": "C",
+    "text": "Mengunggahnya ke penyimpanan awan pribadi dengan tautan yang dibagikan"
+   },
+   {
+    "key": "D",
+    "text": "Mengirimnya melalui saluran resmi instansi dengan pembatasan akses dan perlindungan seperti kata sandi, serta mengirim hanya data yang dibutuhkan"
+   },
+   {
+    "key": "E",
+    "text": "Mengirimnya lewat surel resmi tanpa pembatasan tambahan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Data pribadi dibagikan lewat saluran resmi, terbatas, dan seperlunya.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Saluran tidak resmi dan berisiko. |\n| B | 1 | Membuka data pribadi kepada banyak pihak. |\n| C | 3 | Praktis, tetapi di luar kendali instansi. |\n| D | 5 | Aman, resmi, dan sesuai prinsip data minimum. |\n| E | 4 | Saluran resmi, tetapi perlindungan kurang. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-005",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan meminjam kata sandi akun sistem Anda karena akunnya belum aktif dan pekerjaannya mendesak. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak memberikan kata sandi, membantu menghubungi tim teknologi informasi agar akun rekan itu segera diaktifkan, dan membantu mengerjakan melalui akun Anda di bawah pengawasan hanya bila prosedur mengizinkan"
+   },
+   {
+    "key": "B",
+    "text": "Memberikan kata sandi lalu segera mengubahnya setelah dipakai"
+   },
+   {
+    "key": "C",
+    "text": "Menolak memberikan kata sandi dan menyarankan rekan itu meminta aktivasi ke tim teknologi informasi"
+   },
+   {
+    "key": "D",
+    "text": "Membiarkan rekan itu memakai akun Anda setiap saat sampai akunnya aktif"
+   },
+   {
+    "key": "E",
+    "text": "Memberikan kata sandi dan meminta rekan itu merahasiakannya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Akun bersifat pribadi, bantuan diberikan melalui prosedur.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Menjaga kerahasiaan akun dan tetap membantu. |\n| B | 3 | Tetap membuka akses tidak sah. |\n| C | 4 | Aman, tetapi kurang membantu. |\n| D | 1 | Membuat tindakan tidak dapat dilacak. |\n| E | 2 | Melanggar ketentuan keamanan. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-006",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Unggahan viral menyebut kebijakan baru unit Anda akan menghapus layanan tertentu. Informasi itu keliru dan menimbulkan kecemasan warga. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meneruskan unggahan itu agar mendapat perhatian pimpinan"
+   },
+   {
+    "key": "B",
+    "text": "Memverifikasi kebenaran kebijakan kepada pimpinan, lalu membantu menyiapkan klarifikasi resmi di kanal instansi dengan bahasa yang mudah dipahami"
+   },
+   {
+    "key": "C",
+    "text": "Menunggu pihak lain meluruskan"
+   },
+   {
+    "key": "D",
+    "text": "Meluruskan di kolom komentar unggahan atas nama pribadi"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan kepada atasan agar unit membuat klarifikasi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 5,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Hoaks diluruskan dengan fakta melalui kanal resmi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Ikut menyebarkan informasi keliru. |\n| B | 5 | Memeriksa fakta dan meluruskan lewat kanal resmi. |\n| C | 2 | Pasif. |\n| D | 3 | Niat baik, tetapi di luar kanal resmi. |\n| E | 4 | Melapor, tetapi tidak membantu menindaklanjuti. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-007",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Rekan Anda memasang perangkat lunak berlisensi tanpa membeli lisensinya di komputer kantor karena anggarannya terbatas. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membiarkannya karena memang anggaran terbatas"
+   },
+   {
+    "key": "B",
+    "text": "Meminta salinan perangkat lunak itu untuk komputer Anda"
+   },
+   {
+    "key": "C",
+    "text": "Menyampaikan hal itu kepada atasan tanpa menegur rekan lebih dulu"
+   },
+   {
+    "key": "D",
+    "text": "Menyarankan rekan itu menghapusnya bila ada pemeriksaan"
+   },
+   {
+    "key": "E",
+    "text": "Mengingatkan rekan itu tentang risiko hukum dan keamanannya, lalu mengusulkan kepada atasan alternatif perangkat lunak berlisensi atau bersumber terbuka yang sah"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Penggunaan teknologi harus sah dan aman.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Memaklumi pelanggaran. |\n| B | 1 | Ikut melanggar. |\n| C | 4 | Melapor, tetapi tanpa upaya bersama. |\n| D | 3 | Menutupi pelanggaran. |\n| E | 5 | Mengingatkan dan mencari solusi sah. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-008",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda mengirim data penerima bantuan dalam lembar kerja ke pihak mitra. Data itu memuat nomor identitas dan alamat. Sebelum mengirim, Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengirim berkas lewat aplikasi pesan pribadi karena mitra memintanya"
+   },
+   {
+    "key": "B",
+    "text": "Mengunggahnya ke tautan terbuka agar mitra mudah mengunduh"
+   },
+   {
+    "key": "C",
+    "text": "Memberi kata sandi pada berkas dan mengirimkannya"
+   },
+   {
+    "key": "D",
+    "text": "Memastikan dasar kewenangan pengiriman, menghapus kolom yang tidak diperlukan, melindungi berkas dengan kata sandi, dan mengirim lewat saluran resmi"
+   },
+   {
+    "key": "E",
+    "text": "Mengirim berkas apa adanya lewat surel resmi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Data pribadi: kirim seperlunya, terlindungi, lewat saluran resmi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Saluran tidak resmi. |\n| B | 1 | Membuka data pribadi kepada siapa saja. |\n| C | 4 | Ada perlindungan, tetapi data tidak diminimalkan. |\n| D | 5 | Meminimalkan data dan melindungi pengiriman. |\n| E | 3 | Resmi, tetapi tanpa perlindungan tambahan. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-009",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Instansi mengadakan pelatihan keterampilan digital baru di tengah pekerjaan yang padat. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Meminta rekan mewakili Anda dan menceritakan hasilnya"
+   },
+   {
+    "key": "B",
+    "text": "Mengikuti hanya bagian yang dianggap langsung berguna"
+   },
+   {
+    "key": "C",
+    "text": "Mengikuti pelatihan sambil mengerjakan tugas lain"
+   },
+   {
+    "key": "D",
+    "text": "Tidak mengikuti karena pekerjaan lebih penting"
+   },
+   {
+    "key": "E",
+    "text": "Mengatur ulang prioritas pekerjaan, mengikuti pelatihan dengan sungguh-sungguh, lalu membagikan ringkasan hasilnya kepada tim"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 4,
+   "D": 1,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Kemauan belajar hal baru adalah inti adaptasi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menghindari belajar langsung. |\n| B | 3 | Selektif secara parsial. |\n| C | 4 | Hadir, tetapi tidak fokus. |\n| D | 1 | Menolak adaptasi. |\n| E | 5 | Mau belajar dan berbagi. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-010",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Hasil kecerdasan buatan yang Anda pakai untuk merangkum peraturan memuat nomor pasal yang tampak keliru, dan ringkasan itu akan masuk ke dokumen resmi. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memeriksa semua kutipan terhadap naskah peraturan resmi, memperbaiki yang salah, dan hanya memakai ringkasan yang telah terverifikasi"
+   },
+   {
+    "key": "B",
+    "text": "Menghapus nomor pasal agar tidak terlihat keliru"
+   },
+   {
+    "key": "C",
+    "text": "Memeriksa bagian yang tampak keliru saja lalu memakai sisanya"
+   },
+   {
+    "key": "D",
+    "text": "Meminta kecerdasan buatan memeriksa ulang hasilnya sendiri"
+   },
+   {
+    "key": "E",
+    "text": "Memakai ringkasan itu karena umumnya sudah benar"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 4,
+   "D": 3,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Hasil alat otomatis harus diperiksa terhadap sumber resmi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Verifikasi menyeluruh atas sumber resmi. |\n| B | 1 | Menyamarkan masalah. |\n| C | 4 | Verifikasi parsial. |\n| D | 3 | Mengandalkan alat yang sama. |\n| E | 2 | Menerima tanpa pemeriksaan. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-011",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam rapat daring dengan pihak eksternal, seorang peserta meminta rapat direkam dan rekamannya dibagikan, padahal sebagian pembahasan memuat informasi internal. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Merekam dan membagikan seluruh rapat karena diminta mitra"
+   },
+   {
+    "key": "B",
+    "text": "Merekam diam-diam untuk arsip pribadi"
+   },
+   {
+    "key": "C",
+    "text": "Menolak merekam dan memberi ringkasan rapat sebagai gantinya"
+   },
+   {
+    "key": "D",
+    "text": "Menunda rapat sampai ada persetujuan tanpa kejelasan waktu"
+   },
+   {
+    "key": "E",
+    "text": "Menanyakan tujuan perekaman, memeriksa ketentuan instansi, meminta persetujuan pimpinan, lalu merekam hanya bagian yang diperbolehkan dan membatasi akses rekaman"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Rekaman rapat mengikuti kebijakan dan kebutuhan pembatasan akses.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Memenuhi permintaan tanpa menyaring. |\n| B | 1 | Melanggar etika dan kebijakan. |\n| C | 4 | Aman, tetapi kurang fleksibel. |\n| D | 2 | Tidak efektif. |\n| E | 5 | Mematuhi kebijakan dan melindungi informasi. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-012",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Laptop kerja Anda berisi dokumen penting yang belum tercadangkan, sementara perangkat itu sering mengalami gangguan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyalin dokumen ke flashdisk pribadi"
+   },
+   {
+    "key": "B",
+    "text": "Menyimpan dokumen hanya di laptop karena merasa lebih aman"
+   },
+   {
+    "key": "C",
+    "text": "Segera mencadangkan dokumen ke penyimpanan resmi instansi, membuat jadwal cadangan berkala, dan melaporkan gangguan perangkat ke bagian teknologi informasi"
+   },
+   {
+    "key": "D",
+    "text": "Mencadangkan dokumen ke penyimpanan resmi saat itu juga"
+   },
+   {
+    "key": "E",
+    "text": "Menunggu laptop rusak baru melapor"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 5,
+   "D": 4,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Cadangan data resmi dan berkala adalah kebiasaan dasar.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Cadangan ada, tetapi di luar kontrol instansi. |\n| B | 1 | Mengabaikan risiko kehilangan data. |\n| C | 5 | Mengamankan data dan menangani akar masalah. |\n| D | 4 | Menyelamatkan data, tetapi tidak berkala. |\n| E | 2 | Reaktif dan berisiko kehilangan data. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-013",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Proses rekapitulasi laporan di unit Anda masih manual dan memakan waktu dua hari setiap bulan. Anda mengetahui cara mengotomatiskannya dengan lembar kerja. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengotomatiskan untuk bagian pekerjaan Anda sendiri"
+   },
+   {
+    "key": "B",
+    "text": "Menyusun contoh otomatisasi sederhana, mengujinya pada data nyata, mendokumentasikannya, dan mengusulkannya kepada atasan agar dapat dipakai tim"
+   },
+   {
+    "key": "C",
+    "text": "Tidak mengusulkan karena takut dianggap menambah pekerjaan"
+   },
+   {
+    "key": "D",
+    "text": "Menggunakan otomatisasi tanpa diuji sehingga hasilnya jarang dicek"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan idenya secara lisan kepada atasan tanpa contoh"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Inovasi dibuktikan dengan uji coba dan dibagikan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Bermanfaat, tetapi tidak berbagi. |\n| B | 5 | Berinovasi, menguji, dan berbagi. |\n| C | 2 | Menahan inovasi. |\n| D | 1 | Berisiko menimbulkan kesalahan. |\n| E | 3 | Mengusulkan, tetapi kurang bukti. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-014",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam akun media sosial pribadinya, seorang rekan membahas detail pekerjaan unit yang belum diumumkan, dan Anda menjadi salah satu pengikutnya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan hal itu kepada atasan"
+   },
+   {
+    "key": "B",
+    "text": "Menegur rekan itu secara pribadi dengan santun tentang risiko membuka informasi internal dan mengingatkan ketentuan penggunaan media sosial bagi pegawai"
+   },
+   {
+    "key": "C",
+    "text": "Membagikan ulang unggahan itu agar informasinya tersebar"
+   },
+   {
+    "key": "D",
+    "text": "Membiarkan karena akun itu pribadi"
+   },
+   {
+    "key": "E",
+    "text": "Menyarankan rekan menutup akunnya dari publik"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 5,
+   "C": 1,
+   "D": 2,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Informasi internal tidak boleh dibuka lewat akun pribadi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Melapor, tetapi tidak menegur. |\n| B | 5 | Mengingatkan secara langsung dan konstruktif. |\n| C | 1 | Memperluas pembocoran. |\n| D | 2 | Mengabaikan risiko. |\n| E | 3 | Mengurangi paparan tanpa meluruskan akar masalah. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-tik-015",
+  "subtest": "TKP",
+  "kategori": "Adaptasi teknologi informasi dan komunikasi",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda bekerja dari kafe dan hendak mengakses sistem kantor memakai jaringan wi-fi umum. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memakai koneksi aman yang disediakan instansi seperti jaringan privat virtual atau berbagi data dari ponsel, dan tidak membuka dokumen sensitif di tempat umum"
+   },
+   {
+    "key": "B",
+    "text": "Meminta rekan mengakses sistem kantor lewat akunnya agar lebih aman"
+   },
+   {
+    "key": "C",
+    "text": "Memakai wi-fi umum untuk semua pekerjaan karena kecepatannya tinggi"
+   },
+   {
+    "key": "D",
+    "text": "Menunda pekerjaan sampai tiba di tempat yang aman"
+   },
+   {
+    "key": "E",
+    "text": "Memakai wi-fi umum tetapi hanya untuk dokumen yang tidak sensitif"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Akses ke sistem kantor harus lewat jaringan yang aman.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Memakai koneksi aman dan menjaga kerahasiaan. |\n| B | 1 | Melanggar prinsip akun pribadi. |\n| C | 2 | Mengabaikan risiko penyadapan. |\n| D | 3 | Aman, tetapi menunda pekerjaan. |\n| E | 4 | Membatasi risiko, tetapi tetap rentan. |\n\n> **Trik cepat:** Pola jawaban terbaik: memanfaatkan teknologi untuk membantu pekerjaan, tetapi tetap melindungi data, memverifikasi hasil, dan mengikuti kebijakan instansi."
+ },
+ {
+  "id": "tkp-profesional-001",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tenggat laporan tinggal satu hari, sedangkan Anda baru menyelesaikan sebagian dan masih ada data yang diragukan keakuratannya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyerahkan laporan seadanya dengan catatan bahwa sebagian data belum final"
+   },
+   {
+    "key": "B",
+    "text": "Menyerahkan laporan yang tampak lengkap dengan memperkirakan data yang diragukan"
+   },
+   {
+    "key": "C",
+    "text": "Meminta perpanjangan waktu tanpa menjelaskan alasan rinci"
+   },
+   {
+    "key": "D",
+    "text": "Memverifikasi data yang diragukan, memprioritaskan bagian terpenting, memberi tahu atasan lebih awal tentang kondisi dan perkiraan penyelesaian, lalu menyelesaikan sesuai kualitas yang disepakati"
+   },
+   {
+    "key": "E",
+    "text": "Bekerja lembur untuk menyelesaikan seluruh laporan tepat waktu tanpa memeriksa ulang data"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 5,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Mutu dan kejujuran dijaga bersama, bukan dikorbankan demi tenggat.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Jujur, tetapi kualitas rendah. |\n| B | 1 | Memalsukan keakuratan data. |\n| C | 2 | Kurang transparan. |\n| D | 5 | Menjaga kualitas dan transparan sejak dini. |\n| E | 4 | Berusaha keras, tetapi mengabaikan keakuratan. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-002",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Setelah laporan diserahkan, Anda menyadari ada kesalahan hitung yang belum diketahui siapa pun. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memperbaiki laporan lalu menggantinya diam-diam di berkas bersama"
+   },
+   {
+    "key": "B",
+    "text": "Menyalahkan data masukan dari pihak lain bila ada yang bertanya"
+   },
+   {
+    "key": "C",
+    "text": "Segera memberi tahu atasan, menyampaikan koreksi beserta dampaknya, memperbaiki laporan, dan memastikan pihak yang sudah menerimanya mendapat versi terbaru"
+   },
+   {
+    "key": "D",
+    "text": "Menunggu sampai ada yang menyadari kesalahan itu"
+   },
+   {
+    "key": "E",
+    "text": "Menganggap kesalahan itu kecil sehingga tidak perlu diubah"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 5,
+   "D": 3,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Kesalahan sendiri diakui dan dikoreksi secara terbuka.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Memperbaiki, tetapi tidak transparan. |\n| B | 1 | Mengalihkan kesalahan. |\n| C | 5 | Mengakui kesalahan dan menuntaskan koreksi. |\n| D | 3 | Pasif. |\n| E | 2 | Meremehkan akurasi. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-003",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan menugaskan Anda mengerjakan analisis yang di luar keahlian Anda dan batas waktunya pendek. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menerima tugas dan mempelajarinya sendiri sebisanya"
+   },
+   {
+    "key": "B",
+    "text": "Menerima tugas dan menyerahkan hasil seadanya"
+   },
+   {
+    "key": "C",
+    "text": "Menolak tugas karena bukan bidang Anda"
+   },
+   {
+    "key": "D",
+    "text": "Meminta rekan yang ahli mengerjakannya sambil membantu mengumpulkan data"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan batas kemampuan secara jujur, menanyakan dukungan atau narasumber, mempelajari bagian yang bisa dipelajari, dan memberi tahu perkiraan waktu yang realistis"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 2,
+   "D": 3,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Mengakui batas kemampuan sambil mencari dukungan adalah profesional.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Berusaha, tetapi berisiko tanpa dukungan. |\n| B | 1 | Mengabaikan kualitas. |\n| C | 2 | Tidak mau berkembang. |\n| D | 3 | Pembagian peran, tetapi tidak belajar. |\n| E | 5 | Jujur, mau belajar, dan realistis. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-004",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan menginstruksikan Anda mencairkan dana kegiatan tanpa kelengkapan bukti pertanggungjawaban yang disyaratkan, dengan alasan bukti akan menyusul. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mencairkan sebagian dana saja sebagai kompromi"
+   },
+   {
+    "key": "B",
+    "text": "Meminta instruksi secara tertulis lebih dulu sebelum mencairkan"
+   },
+   {
+    "key": "C",
+    "text": "Mencairkan lalu membuat bukti pengganti agar tampak lengkap"
+   },
+   {
+    "key": "D",
+    "text": "Menyampaikan dengan sopan bahwa pencairan tanpa bukti melanggar ketentuan, mengusulkan langkah yang sah seperti percepatan kelengkapan bukti, dan mendokumentasikan percakapan itu"
+   },
+   {
+    "key": "E",
+    "text": "Mencairkan sesuai instruksi karena atasan bertanggung jawab"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 4,
+   "C": 1,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Perintah yang melanggar aturan tidak dituruti, tetapi disampaikan dengan santun dan solutif.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Tetap melanggar sebagian. |\n| B | 4 | Melindungi diri, tetapi tidak menyelesaikan masalah. |\n| C | 1 | Memalsukan dokumen. |\n| D | 5 | Menolak yang melanggar aturan dengan sopan dan menawarkan jalan keluar. |\n| E | 2 | Melanggar prosedur dengan dalih perintah. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-005",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Beban kerja Anda meningkat karena dua rekan cuti bersamaan, dan beberapa tugas berpotensi terlambat. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyelesaikan tugas dari yang paling mudah agar banyak yang tuntas"
+   },
+   {
+    "key": "B",
+    "text": "Membiarkan sebagian tugas terlambat tanpa pemberitahuan"
+   },
+   {
+    "key": "C",
+    "text": "Mengerjakan semuanya sendiri tanpa memberi tahu siapa pun"
+   },
+   {
+    "key": "D",
+    "text": "Memetakan semua tugas berdasarkan urgensi, mengomunikasikan kondisi dan usulan prioritas kepada atasan, serta meminta penyesuaian tenggat atau bantuan"
+   },
+   {
+    "key": "E",
+    "text": "Mengeluh kepada rekan mengenai ketidakadilan pembagian tugas"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 3,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Beban berlebih dikelola dengan prioritas dan komunikasi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Produktif, tetapi tidak strategis. |\n| B | 1 | Tidak bertanggung jawab. |\n| C | 3 | Berusaha, tetapi berisiko kualitas dan kesehatan. |\n| D | 5 | Mengelola prioritas dan berkomunikasi terbuka. |\n| E | 2 | Mengeluh tanpa tindakan. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-006",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan mengkritik hasil kerja Anda dengan nada keras di depan rekan lain, padahal sebagian kritiknya benar. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menerima kritik itu dan memperbaiki pekerjaan tanpa membahasnya lagi"
+   },
+   {
+    "key": "B",
+    "text": "Membalas dengan mengkritik cara memimpin atasan"
+   },
+   {
+    "key": "C",
+    "text": "Menjelaskan alasan pekerjaan Anda saat itu juga di depan rekan"
+   },
+   {
+    "key": "D",
+    "text": "Diam dan merasa kecil hati sepanjang hari"
+   },
+   {
+    "key": "E",
+    "text": "Mendengarkan dengan tenang, mencatat kritik yang benar, lalu menemui atasan secara pribadi untuk menanyakan harapan perbaikan dan menyampaikan bahwa Anda lebih nyaman menerima umpan balik secara tertutup"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Kritik benar diterima, kritik cara penyampaian dibahas secara pribadi.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Menerima, tetapi tidak membahas cara penyampaian. |\n| B | 1 | Tidak profesional. |\n| C | 3 | Membela diri di depan umum. |\n| D | 2 | Terpengaruh emosi. |\n| E | 5 | Menerima masukan dan menyampaikan preferensi dengan santun. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-007",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda ditugaskan menyiapkan dua pekerjaan penting yang tenggatnya bersamaan: satu dari atasan langsung dan satu dari pimpinan unit lain. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menghubungi kedua pemberi tugas, menjelaskan konflik jadwal, dan meminta kesepakatan prioritas atau penyesuaian tenggat berdasarkan dampak"
+   },
+   {
+    "key": "B",
+    "text": "Menyelesaikan satu tugas dan mengabaikan yang lain tanpa memberi tahu"
+   },
+   {
+    "key": "C",
+    "text": "Menunggu salah satu pemberi tugas mengubah tenggat"
+   },
+   {
+    "key": "D",
+    "text": "Mengerjakan tugas atasan langsung lebih dulu karena merupakan atasan Anda"
+   },
+   {
+    "key": "E",
+    "text": "Mengerjakan keduanya sekaligus sebisanya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 2,
+   "D": 4,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Konflik prioritas dibicarakan, bukan diputuskan diam-diam.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Mengomunikasikan konflik dan mencari kesepakatan. |\n| B | 1 | Tidak bertanggung jawab. |\n| C | 2 | Pasif. |\n| D | 4 | Masuk akal, tetapi tanpa komunikasi. |\n| E | 3 | Berisiko kualitas keduanya. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-008",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan mengutip sebagian besar laporan Anda tanpa menyebut sumbernya untuk dokumen unit. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membicarakannya secara pribadi, meminta rekan mencantumkan sumber, dan menjelaskan pentingnya etika pengutipan, lalu melapor ke atasan bila tidak diperbaiki"
+   },
+   {
+    "key": "B",
+    "text": "Menyindir rekan itu di grup agar malu"
+   },
+   {
+    "key": "C",
+    "text": "Membalas dengan memakai karya rekan itu tanpa menyebut sumber"
+   },
+   {
+    "key": "D",
+    "text": "Meminta atasan menegur rekan itu"
+   },
+   {
+    "key": "E",
+    "text": "Membiarkan karena hasilnya dipakai demi kepentingan unit"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Etika pengutipan dijaga lewat teguran santun.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Menegur santun dan eskalasi bila perlu. |\n| B | 2 | Mempermalukan di depan umum. |\n| C | 1 | Ikut melanggar. |\n| D | 4 | Melapor tanpa dialog. |\n| E | 3 | Mengabaikan etika. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-009",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Instansi menawarkan pelatihan sertifikasi di bidang Anda, tetapi jadwalnya mengurangi waktu kerja selama dua pekan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengajukan keikutsertaan, merencanakan penyelesaian pekerjaan sebelum dan sesudah pelatihan, dan menyiapkan rekan pengganti selama pelatihan"
+   },
+   {
+    "key": "B",
+    "text": "Mengikuti pelatihan tanpa memberi tahu tim agar tidak ditanyai"
+   },
+   {
+    "key": "C",
+    "text": "Menolak karena pelatihan tidak mendesak"
+   },
+   {
+    "key": "D",
+    "text": "Menunda mengikuti pelatihan sampai pekerjaan lebih longgar"
+   },
+   {
+    "key": "E",
+    "text": "Mengajukan keikutsertaan dan memberi tahu atasan bahwa beberapa tugas mungkin tertunda"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 1,
+   "C": 2,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Pengembangan kompetensi direncanakan agar tugas tetap terjaga.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Mengembangkan diri tanpa mengorbankan tugas. |\n| B | 1 | Tidak transparan. |\n| C | 2 | Mengabaikan pengembangan kompetensi. |\n| D | 3 | Aman, tetapi menunda pengembangan. |\n| E | 4 | Mau berkembang, tetapi tanpa perencanaan. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-010",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang kerabat meminta Anda memberi tahu hasil seleksi sebuah penerimaan sebelum diumumkan resmi, padahal Anda menangani datanya. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak, tetapi memberi petunjuk bahwa kerabat itu sebaiknya tidak terlalu khawatir"
+   },
+   {
+    "key": "B",
+    "text": "Menolak dengan sopan, menjelaskan bahwa informasi hanya dapat diumumkan melalui kanal resmi pada waktunya, dan tidak membuka data kepada siapa pun"
+   },
+   {
+    "key": "C",
+    "text": "Memberi tahu secara lisan karena kerabat dekat dan akan merahasiakannya"
+   },
+   {
+    "key": "D",
+    "text": "Memberi tahu sambil meminta kerabat tidak menyebarkannya"
+   },
+   {
+    "key": "E",
+    "text": "Menjanjikan kerabat itu pasti lolos agar ia tenang"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Informasi rahasia pekerjaan tidak dibuka, bahkan kepada kerabat.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Menolak, tetapi memberi isyarat. |\n| B | 5 | Menjaga kerahasiaan dan menjelaskan dengan santun. |\n| C | 3 | Melanggar kerahasiaan. |\n| D | 2 | Membuka informasi sebelum waktunya. |\n| E | 1 | Menjanjikan hal yang tidak boleh dijanjikan. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-011",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pada sistem kerja fleksibel, Anda memiliki banyak waktu luang saat tugas harian selesai lebih cepat, dan atasan sedang di luar kantor. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengerjakan urusan pribadi selama jam kerja karena tugas telah selesai"
+   },
+   {
+    "key": "B",
+    "text": "Beristirahat secukupnya sampai ada tugas baru"
+   },
+   {
+    "key": "C",
+    "text": "Menanyakan tugas atau perbaikan lain yang bisa dikerjakan, memanfaatkan waktu untuk mempelajari keterampilan terkait pekerjaan, dan memperbarui atasan tentang progres"
+   },
+   {
+    "key": "D",
+    "text": "Mengecek ulang pekerjaan yang sudah selesai sambil menunggu tugas baru"
+   },
+   {
+    "key": "E",
+    "text": "Meninggalkan kantor tanpa pemberitahuan karena atasan sedang tidak ada"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 3,
+   "C": 5,
+   "D": 4,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Waktu luang di jam kerja dimanfaatkan untuk hal produktif dan dilaporkan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menggunakan jam kerja untuk keperluan pribadi. |\n| B | 3 | Tidak merugikan, tetapi pasif. |\n| C | 5 | Produktif dan transparan. |\n| D | 4 | Bermanfaat, tetapi kurang proaktif. |\n| E | 1 | Melanggar disiplin. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-012",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan memintakan tanda tangan di daftar hadir untuk dirinya karena ia terlambat dan takut dipotong tunjangan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menandatangani tetapi meminta rekan itu tidak mengulanginya"
+   },
+   {
+    "key": "B",
+    "text": "Menolak dan tidak membahasnya lagi"
+   },
+   {
+    "key": "C",
+    "text": "Menolak dengan sopan, menjelaskan bahwa pencatatan kehadiran harus sesuai kenyataan, dan menyarankan rekan itu menyampaikan alasan keterlambatan kepada atasan"
+   },
+   {
+    "key": "D",
+    "text": "Menyarankan rekan itu menunggu sampai ada yang lain datang agar tidak terlihat"
+   },
+   {
+    "key": "E",
+    "text": "Menandatangani dan mengajak rekan lain melakukan hal serupa bila perlu"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 4,
+   "C": 5,
+   "D": 3,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Pencatatan kehadiran harus jujur.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Tetap melakukan pemalsuan. |\n| B | 4 | Benar, tetapi kurang membantu. |\n| C | 5 | Menjaga integritas dan menawarkan jalan yang benar. |\n| D | 3 | Mencari celah. |\n| E | 1 | Membiasakan pelanggaran. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-013",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda dipindahtugaskan ke wilayah terpencil yang fasilitasnya terbatas dan jauh dari keluarga. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak penugasan karena tidak sesuai harapan"
+   },
+   {
+    "key": "B",
+    "text": "Menerima penugasan, mempersiapkan kebutuhan kerja dan pribadi, mengenal tim setempat, dan berkomitmen memberikan layanan terbaik di tempat baru"
+   },
+   {
+    "key": "C",
+    "text": "Menjalankan penugasan sambil mengeluh tentang keterbatasan di sana"
+   },
+   {
+    "key": "D",
+    "text": "Mengulur waktu keberangkatan dengan berbagai alasan"
+   },
+   {
+    "key": "E",
+    "text": "Menerima penugasan dan berusaha mengajukan kembali mutasi setelah periode minimal"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 5,
+   "C": 3,
+   "D": 2,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** ASN siap ditempatkan di mana pun dengan komitmen.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Melanggar komitmen sebagai ASN. |\n| B | 5 | Berkomitmen dan menyiapkan diri. |\n| C | 3 | Taat, tetapi sikap negatif. |\n| D | 2 | Menghindari tugas. |\n| E | 4 | Menerima, tetapi berorientasi pindah. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-014",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam pembahasan teknis, pendapat Anda berbeda dari atasan, dan Anda yakin data mendukung pendapat Anda. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengikuti pendapat atasan tanpa menyampaikan pandangan Anda"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan analisis dan data dengan sopan pada waktu yang tepat, mendengarkan keberatan atasan, dan menerima keputusan akhir yang ditetapkan secara resmi"
+   },
+   {
+    "key": "C",
+    "text": "Melakukan pekerjaan menurut pendapat sendiri tanpa memberi tahu atasan"
+   },
+   {
+    "key": "D",
+    "text": "Menyampaikan pendapat secara tertulis dan menunggu tanggapan atasan"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan keberatan di depan umum agar didukung rekan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Perbedaan pendapat disampaikan dengan data dan sikap hormat.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Aman, tetapi tidak berkontribusi. |\n| B | 5 | Argumentatif, santun, dan menghormati keputusan. |\n| C | 1 | Membangkang. |\n| D | 4 | Menyampaikan, tetapi kurang interaktif. |\n| E | 2 | Menekan lewat dukungan publik. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-profesional-015",
+  "subtest": "TKP",
+  "kategori": "Profesionalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pekerjaan utama Anda selesai lebih cepat dari rencana, dan Anda melihat dokumentasi unit belum tertata. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan kepada rekan bahwa dokumentasi buruk akibat kelalaian mereka"
+   },
+   {
+    "key": "B",
+    "text": "Menganggap dokumentasi bukan tugas Anda"
+   },
+   {
+    "key": "C",
+    "text": "Menata dokumentasi tanpa memberi tahu siapa pun karena merasa itu baik"
+   },
+   {
+    "key": "D",
+    "text": "Menunggu atasan memberi tugas berikutnya"
+   },
+   {
+    "key": "E",
+    "text": "Menyampaikan kepada atasan bahwa pekerjaan sudah selesai, menawarkan membantu menata dokumentasi, dan mulai menyusun struktur arsip dengan persetujuan"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 2,
+   "C": 4,
+   "D": 3,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Inisiatif perlu dikoordinasikan dengan atasan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menyalahkan tanpa solusi. |\n| B | 2 | Menghindari kontribusi. |\n| C | 4 | Inisiatif, tetapi tidak terkoordinasi. |\n| D | 3 | Pasif. |\n| E | 5 | Proaktif dan terkoordinasi. |\n\n> **Trik cepat:** Pola jawaban terbaik: bertanggung jawab atas hasil, jujur tentang kondisi dan kesalahan, mengikuti prosedur, serta mencari solusi sebelum meminta bantuan."
+ },
+ {
+  "id": "tkp-antiradikal-001",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang teman lama mengajak Anda ke diskusi tertutup yang isinya menyalahkan pemerintah atas semua masalah dan membenarkan kekerasan terhadap kelompok tertentu. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menolak ikut dan menjelaskan bahwa Anda tidak sependapat"
+   },
+   {
+    "key": "B",
+    "text": "Ikut diskusi agar tidak dianggap tidak setia kawan"
+   },
+   {
+    "key": "C",
+    "text": "Datang sekali untuk melihat isinya dan memutuskan setelahnya"
+   },
+   {
+    "key": "D",
+    "text": "Menolak, lalu menjauh dan memutus komunikasi"
+   },
+   {
+    "key": "E",
+    "text": "Menolak ikut, menjelaskan dengan santun bahwa kekerasan tidak dapat dibenarkan, mengajaknya berdialog tentang cara yang sah menyampaikan kritik, dan melapor ke pihak berwenang bila ada indikasi ancaman nyata"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 1,
+   "C": 3,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Kritik terhadap pemerintah sah, kekerasan tidak.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Tegas, tetapi tidak merangkul. |\n| B | 1 | Mengorbankan prinsip demi pertemanan. |\n| C | 3 | Berisiko terpengaruh. |\n| D | 2 | Menghindari tanpa upaya meluruskan. |\n| E | 5 | Menolak kekerasan, merangkul, dan melapor bila perlu. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-002",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Grup pesan lingkungan Anda dipenuhi narasi kebencian terhadap satu kelompok agama, lengkap dengan ajakan untuk mengusir mereka. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan keberatan dengan tenang, mengingatkan bahwa kebencian dan pengusiran bertentangan dengan hukum dan nilai bangsa, menawarkan informasi yang benar, serta melaporkan konten bila memuat ancaman"
+   },
+   {
+    "key": "B",
+    "text": "Membiarkan karena hanya obrolan warga"
+   },
+   {
+    "key": "C",
+    "text": "Keluar dari grup tanpa berkomentar"
+   },
+   {
+    "key": "D",
+    "text": "Ikut membalas dengan narasi yang sama agar tidak merasa sendirian"
+   },
+   {
+    "key": "E",
+    "text": "Meminta admin menghentikan penyebaran konten tersebut"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 2,
+   "C": 3,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Kebencian terhadap kelompok harus dihentikan, bukan dibiarkan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Meluruskan, menawarkan fakta, dan melapor. |\n| B | 2 | Mengabaikan potensi bahaya. |\n| C | 3 | Menghindar. |\n| D | 1 | Ikut menyebarkan kebencian. |\n| E | 4 | Menyerahkan penyelesaian kepada admin. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-003",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan mulai tertutup dan menyebut pegawai yang berbeda tafsir keagamaan sebagai kafir, bahkan menolak bekerja sama dengan mereka. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menjaga jarak agar tidak terpengaruh"
+   },
+   {
+    "key": "B",
+    "text": "Mengajak rekan itu berbicara secara pribadi dengan empati, mengingatkan nilai kerja sama dan keberagaman, dan melibatkan atasan atau pembina bila sikapnya berlanjut dan mengganggu pekerjaan"
+   },
+   {
+    "key": "C",
+    "text": "Berdebat keras di depan rekan lain agar ia malu"
+   },
+   {
+    "key": "D",
+    "text": "Ikut menjauhi pegawai yang disebut kafir demi menghindari konflik"
+   },
+   {
+    "key": "E",
+    "text": "Melaporkan rekan itu ke atasan tanpa berbicara terlebih dulu"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 5,
+   "C": 2,
+   "D": 1,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Dialog dan pembinaan lebih dulu, eskalasi bila mengganggu.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Menghindar. |\n| B | 5 | Merangkul dan melibatkan pihak berwenang secara bertahap. |\n| C | 2 | Mempermalukan dan memperkeras sikap. |\n| D | 1 | Ikut mendiskriminasi. |\n| E | 4 | Melapor, tetapi tidak merangkul. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-004",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Sebuah organisasi mahasiswa mengajak Anda mendukung gerakan untuk mengganti dasar negara dengan ideologi lain melalui tekanan massa. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mendukung gerakan itu karena kecewa terhadap pemerintah"
+   },
+   {
+    "key": "B",
+    "text": "Hadir sebagai pengamat untuk mengetahui rencana mereka"
+   },
+   {
+    "key": "C",
+    "text": "Menolak dan menjelaskan bahwa Anda tidak tertarik"
+   },
+   {
+    "key": "D",
+    "text": "Menolak, menjelaskan alasan menerima Pancasila sebagai dasar negara, mengajak berdiskusi tentang perbaikan yang dapat ditempuh melalui jalur konstitusional, dan melaporkan bila ada rencana kekerasan"
+   },
+   {
+    "key": "E",
+    "text": "Bersikap netral karena setiap orang berhak berpendapat"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 3,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Perbaikan ditempuh lewat konstitusi, bukan penggantian dasar negara dengan tekanan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menyalurkan kecewa lewat jalan yang salah. |\n| B | 3 | Berisiko terseret. |\n| C | 4 | Menolak tanpa dialog. |\n| D | 5 | Menolak, berdialog, dan menunjuk jalur yang sah. |\n| E | 2 | Mengabaikan penolakan terhadap dasar negara. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-005",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Anda menemukan akun media sosial yang membagikan video kekerasan ideologis dan mengajak orang bergabung dalam perjuangan bersenjata. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Memberi komentar menentang tanpa melapor"
+   },
+   {
+    "key": "B",
+    "text": "Membagikan video itu dengan peringatan agar orang waspada"
+   },
+   {
+    "key": "C",
+    "text": "Membagikannya untuk menunjukkan bahaya kelompok tersebut kepada banyak orang"
+   },
+   {
+    "key": "D",
+    "text": "Tidak membagikan dan mengabaikan akun itu"
+   },
+   {
+    "key": "E",
+    "text": "Tidak membagikan konten itu, melaporkan akun kepada platform dan pihak berwenang, serta mengingatkan orang terdekat agar tidak terpengaruh"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 2,
+   "C": 1,
+   "D": 4,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Konten kekerasan tidak dibagikan, tetapi dilaporkan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Menentang, tetapi tidak menghentikan penyebaran. |\n| B | 2 | Tetap menyebarkan konten berbahaya. |\n| C | 1 | Memperluas jangkauan konten kekerasan. |\n| D | 4 | Aman bagi diri, tetapi tidak melapor. |\n| E | 5 | Melapor dan mencegah penyebaran. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-006",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Tetangga baru Anda menolak hormat bendera dan mengatakan bahwa hormat kepada negara adalah syirik, lalu mengajak warga menolak kegiatan kenegaraan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengabaikan karena itu keyakinan pribadinya"
+   },
+   {
+    "key": "B",
+    "text": "Menyapa dengan ramah, memahami alasannya, menjelaskan bahwa hormat bendera adalah bentuk penghormatan simbol negara, bukan penyembahan, dan mengajak berdiskusi bersama tokoh masyarakat"
+   },
+   {
+    "key": "C",
+    "text": "Menyampaikan kepada ketua RT agar dibina"
+   },
+   {
+    "key": "D",
+    "text": "Menegur dengan keras di depan warga agar tidak berbicara demikian lagi"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak warga lain mengucilkannya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 5,
+   "C": 4,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Pendekatan ramah dan dialog lebih efektif daripada pengucilan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Mengabaikan dampak pada warga. |\n| B | 5 | Mendengarkan, meluruskan, dan melibatkan tokoh. |\n| C | 4 | Melibatkan pihak lain tanpa dialog. |\n| D | 2 | Mempermalukan. |\n| E | 1 | Diskriminatif dan memperkeras sikap. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-007",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Kantor Anda berencana mengundang penceramah yang diketahui sering memprovokasi kebencian terhadap kelompok lain pada acara pembinaan pegawai. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menghadiri acara itu dan menyimak dengan kritis"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan kekhawatiran kepada atasan secara lisan"
+   },
+   {
+    "key": "C",
+    "text": "Menyampaikan kepada panitia, dengan contoh konkret rekam jejak penceramah, bahwa konten tersebut berpotensi memecah belah, dan mengusulkan pembicara alternatif yang kredibel dan menyejukkan"
+   },
+   {
+    "key": "D",
+    "text": "Tidak menghadiri acara itu tanpa memberi tahu alasannya"
+   },
+   {
+    "key": "E",
+    "text": "Mendukung undangan itu karena penceramah populer"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 2,
+   "E": 1
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Cegah dengan data, tawarkan alternatif.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Pasif. |\n| B | 4 | Melapor, tetapi tanpa bukti dan alternatif. |\n| C | 5 | Mencegah dengan data dan menawarkan alternatif. |\n| D | 2 | Menghindar. |\n| E | 1 | Mengabaikan potensi bahaya. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-008",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Teman Anda mengajak berdonasi ke yayasan yang tidak jelas legalitasnya dan menyebut dana akan dipakai untuk berjihad melawan musuh, tanpa penjelasan rinci. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menanyakan legalitas dan pengelolaan dana, menolak berdonasi bila tidak jelas, menyarankan donasi lewat lembaga resmi yang transparan, dan melapor bila ada indikasi pendanaan kekerasan"
+   },
+   {
+    "key": "B",
+    "text": "Menanyakan kepada teman lain apakah mereka berdonasi"
+   },
+   {
+    "key": "C",
+    "text": "Menolak berdonasi tanpa menjelaskan alasan"
+   },
+   {
+    "key": "D",
+    "text": "Berdonasi dalam jumlah besar karena percaya pada teman"
+   },
+   {
+    "key": "E",
+    "text": "Berdonasi sedikit agar tidak mengecewakan teman"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 2,
+   "C": 4,
+   "D": 1,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Donasi harus melalui lembaga resmi yang akuntabel.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Kritis, menawarkan jalur resmi, dan melapor. |\n| B | 2 | Mengikuti arus. |\n| C | 4 | Menghindari risiko, tetapi tidak meluruskan. |\n| D | 1 | Mengabaikan akuntabilitas. |\n| E | 3 | Berisiko mendukung hal yang tidak jelas. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-009",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam keluarga, seorang kerabat muda mulai mengajak anggota keluarga menolak aturan negara dan menyebut hanya hukum kelompoknya yang benar. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menunggu sampai ia lebih dewasa dan berubah sendiri"
+   },
+   {
+    "key": "B",
+    "text": "Mengancam mengeluarkannya dari keluarga bila tidak berhenti"
+   },
+   {
+    "key": "C",
+    "text": "Menasihatinya sekali dengan tegas dan tidak membahasnya lagi"
+   },
+   {
+    "key": "D",
+    "text": "Menjauhi kerabat itu dalam pertemuan keluarga"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak kerabat itu berbicara dengan tenang, mendengarkan sumber pengaruhnya, menjelaskan hubungan hukum negara dengan nilai bersama, dan melibatkan tokoh keluarga atau pembina agama yang moderat"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 2,
+   "E": 5
+  },
+  "explanation": "**Jawaban terbaik: E**\n\n**Cara menilai:** Pendekatan keluarga yang hangat lebih mungkin mengubah sikap.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Pasif. |\n| B | 1 | Tidak solutif dan memperkeras sikap. |\n| C | 4 | Menasihati, tetapi tidak berkelanjutan. |\n| D | 2 | Menghindar. |\n| E | 5 | Merangkul dan melibatkan figur yang dihormati. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-010",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang rekan menyebarkan teori yang menyatakan negara sudah tidak sah dan pegawai pemerintah adalah pelayan penjajah, lalu mengajak pegawai lain menolak aturan. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Menyampaikan kepada atasan agar rekan itu dibina"
+   },
+   {
+    "key": "B",
+    "text": "Mengejek rekan itu di depan pegawai lain"
+   },
+   {
+    "key": "C",
+    "text": "Menanggapi dengan data dan penjelasan tentang dasar hukum negara, mengingatkan sumpah dan kewajiban sebagai ASN, serta melaporkan kepada atasan bila ia terus mengajak pegawai lain melanggar aturan"
+   },
+   {
+    "key": "D",
+    "text": "Ikut menyebarkan teori itu dengan alasan kebebasan berpendapat"
+   },
+   {
+    "key": "E",
+    "text": "Mengabaikan karena pendapat itu tidak masuk akal"
+   }
+  ],
+  "tkp_scores": {
+   "A": 4,
+   "B": 2,
+   "C": 5,
+   "D": 1,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Kebebasan berpendapat tidak membenarkan ajakan melanggar hukum.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 4 | Melapor, tetapi tidak meluruskan. |\n| B | 2 | Mempermalukan. |\n| C | 5 | Meluruskan dengan data, mengingatkan kewajiban, dan melapor bila perlu. |\n| D | 1 | Ikut menyebarkan delegitimasi negara. |\n| E | 3 | Meremehkan pengaruhnya. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-011",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Dalam diskusi daring, seseorang yang tidak Anda kenal terus-menerus menyerang Anda dengan kata-kata kasar karena Anda berbeda pandangan tentang peran agama dalam bernegara. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membalas dengan keras agar ia berhenti menyerang"
+   },
+   {
+    "key": "B",
+    "text": "Mencari tahu identitas dan alamat orang itu untuk memberi peringatan"
+   },
+   {
+    "key": "C",
+    "text": "Menghentikan diskusi dan memblokir akun tanpa menanggapi"
+   },
+   {
+    "key": "D",
+    "text": "Menanggapi dengan tenang sekali atau dua kali dengan argumen yang santun, menghentikan diskusi bila ia terus menyerang, dan melaporkan akunnya bila ada ancaman"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak teman-teman membalas serangan bersama-sama"
+   }
+  ],
+  "tkp_scores": {
+   "A": 3,
+   "B": 1,
+   "C": 4,
+   "D": 5,
+   "E": 2
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Berdiskusi dengan santun, tetapi punya batas dan jalur pelaporan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 3 | Memperpanjang konflik. |\n| B | 1 | Melanggar privasi dan berpotensi membahayakan. |\n| C | 4 | Melindungi diri, tetapi tidak berdialog. |\n| D | 5 | Tetap santun, menetapkan batas, dan melapor bila perlu. |\n| E | 2 | Memperluas konflik. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-012",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Atasan meminta Anda membantu membina seorang pegawai muda yang tampak terpengaruh paham intoleran dan sering mengunggah ujaran kebencian. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mendekati pegawai itu dengan empati, mendengarkan kekhawatirannya, mengenalkan sudut pandang yang beragam melalui kegiatan bersama, dan memberi masukan tentang batas etika bermedia sosial bagi ASN"
+   },
+   {
+    "key": "B",
+    "text": "Menyampaikan hasil pengamatan Anda kepada atasan dan menyerahkan penanganannya"
+   },
+   {
+    "key": "C",
+    "text": "Mengumumkan temuan itu kepada rekan lain agar mereka berhati-hati"
+   },
+   {
+    "key": "D",
+    "text": "Menunggu pegawai itu berubah seiring waktu"
+   },
+   {
+    "key": "E",
+    "text": "Memberi peringatan tertulis tentang ketentuan disiplin pegawai"
+   }
+  ],
+  "tkp_scores": {
+   "A": 5,
+   "B": 3,
+   "C": 1,
+   "D": 2,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: A**\n\n**Cara menilai:** Pembinaan efektif memadukan empati dan batasan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 5 | Membina dengan empati dan aturan yang jelas. |\n| B | 3 | Melapor, tetapi tidak membina. |\n| C | 1 | Mempermalukan dan tidak prosedural. |\n| D | 2 | Pasif. |\n| E | 4 | Tegas, tetapi tanpa pendekatan manusiawi. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-013",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Pada sebuah forum, seorang rekan mengkritik kebijakan pemerintah dengan data dan usulan perbaikan, sementara rekan lain menyebut kritik itu sebagai bentuk kebencian terhadap negara. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mendukung kritik itu tetapi menyebut pemerintah sebagai musuh rakyat"
+   },
+   {
+    "key": "B",
+    "text": "Tidak berkomentar karena topik politik sensitif"
+   },
+   {
+    "key": "C",
+    "text": "Menjelaskan perbedaan antara kritik berbasis data yang sah dan ujaran kebencian atau ajakan kekerasan, serta mendorong forum membahas isi kritik secara substantif"
+   },
+   {
+    "key": "D",
+    "text": "Mendukung rekan yang menuduh karena khawatir kritik melemahkan pemerintah"
+   },
+   {
+    "key": "E",
+    "text": "Mengajak kedua pihak menenangkan diri dan mengakhiri diskusi"
+   }
+  ],
+  "tkp_scores": {
+   "A": 1,
+   "B": 2,
+   "C": 5,
+   "D": 3,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: C**\n\n**Cara menilai:** Kritik yang sah berbeda dari ujaran kebencian dan ajakan kekerasan.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 1 | Menggeser kritik menjadi kebencian. |\n| B | 2 | Menghindari penjelasan. |\n| C | 5 | Membedakan kritik yang sah dari kebencian. |\n| D | 3 | Mencampuradukkan kritik dengan kebencian. |\n| E | 4 | Meredakan, tetapi tidak meluruskan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-014",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Seorang anak sekolah di lingkungan Anda diajak sekelompok orang dewasa mengikuti kegiatan rutin yang mengajarkan bahwa orang yang berbeda keyakinan adalah musuh. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Mengabaikan karena itu urusan keluarga lain"
+   },
+   {
+    "key": "B",
+    "text": "Menegur kelompok dewasa itu dengan keras di depan umum"
+   },
+   {
+    "key": "C",
+    "text": "Menyampaikan keprihatinan kepada tetangga lain"
+   },
+   {
+    "key": "D",
+    "text": "Berbicara dengan orang tua anak itu, menjelaskan kekhawatiran dengan santun, melibatkan guru atau tokoh masyarakat, dan melaporkan kepada pihak berwenang bila terdapat indikasi pembinaan kekerasan"
+   },
+   {
+    "key": "E",
+    "text": "Menyarankan anak itu tidak ikut tanpa membahas dengan orang tuanya"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 1,
+   "C": 3,
+   "D": 5,
+   "E": 4
+  },
+  "explanation": "**Jawaban terbaik: D**\n\n**Cara menilai:** Perlindungan anak dilakukan lewat keluarga, tokoh, dan pihak berwenang.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Mengabaikan perlindungan anak. |\n| B | 1 | Konfrontatif dan berpotensi memicu konflik. |\n| C | 3 | Berbagi kekhawatiran tanpa tindakan. |\n| D | 5 | Melindungi anak lewat orang tua, tokoh, dan pihak berwenang. |\n| E | 4 | Menolong anak, tetapi tidak melibatkan keluarga. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ },
+ {
+  "id": "tkp-antiradikal-015",
+  "subtest": "TKP",
+  "kategori": "Anti radikalisme",
+  "difficulty": 3,
+  "official_format": true,
+  "body": "Menjelang peringatan Hari Kemerdekaan, seorang rekan menolak ikut upacara dengan alasan ideologis dan mengajak pegawai lain melakukan hal yang sama. Anda ....",
+  "body_svg": null,
+  "options": [
+   {
+    "key": "A",
+    "text": "Membahas penolakan itu dengan rekan lain untuk menekannya agar ikut"
+   },
+   {
+    "key": "B",
+    "text": "Mengajak rekan itu berdiskusi tentang alasannya, mengingatkan kewajiban ASN dan makna upacara sebagai penghormatan pada perjuangan bangsa, serta menyampaikan kepada atasan bila ia tetap mengajak pegawai lain menolak"
+   },
+   {
+    "key": "C",
+    "text": "Ikut menolak upacara agar tidak berselisih dengan rekan itu"
+   },
+   {
+    "key": "D",
+    "text": "Melaporkan rekan itu kepada atasan tanpa berbicara terlebih dahulu"
+   },
+   {
+    "key": "E",
+    "text": "Tetap mengikuti upacara dan tidak membahas penolakan rekan itu"
+   }
+  ],
+  "tkp_scores": {
+   "A": 2,
+   "B": 5,
+   "C": 1,
+   "D": 4,
+   "E": 3
+  },
+  "explanation": "**Jawaban terbaik: B**\n\n**Cara menilai:** Kewajiban kenegaraan ASN tidak bisa ditawar, tetapi pendekatannya dialog.\n\n| Opsi | Skor | Alasan |\n|---|---|---|\n| A | 2 | Menekan lewat kelompok. |\n| B | 5 | Meluruskan dengan dialog, mengingatkan kewajiban, dan melapor bila perlu. |\n| C | 1 | Mengikuti ajakan yang salah. |\n| D | 4 | Melapor, tetapi tidak berdialog. |\n| E | 3 | Menjalankan kewajiban, tetapi membiarkan ajakan. |\n\n> **Trik cepat:** Pola jawaban terbaik: tegas menolak kekerasan, kebencian, dan pemaksaan ideologi, tetap menghormati orangnya, merangkul dengan dialog, dan melapor ke pihak berwenang bila ada ancaman nyata."
+ }
+]
